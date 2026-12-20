@@ -36,6 +36,8 @@
     var selSalvar = el("select", { id: "nsf-modo-salvar", "aria-label": "Modo de salvar" }, [el("option", { value: "auto", text: "Automático" }), el("option", { value: "manual", text: "Manual" })]);
     selSalvar.addEventListener("change", function () {
         if (!S.doc) return; S.doc.saveMode = selSalvar.value;
+        var topo = document.getElementById("nsf-msg-topo");
+        if (topo && topo.textContent.indexOf("Ficha " + S.docId + " aberta.") === 0) msg(avisoAberta(), "nsf-ok");
         if (!S.somenteLeitura) U.marcarSujo(); U.mostrarEstadoSalvar();
     });
 
@@ -349,6 +351,9 @@
             abrirDoc(id, doc, true);
         } catch (e) { console.error(e); msg("Não foi possível criar a ficha: " + (e.message || e), "nsf-erro"); }
     }
+    function avisoAberta() {
+        return "Ficha " + S.docId + " aberta. As alterações são salvas " + (S.doc && S.doc.saveMode === "manual" ? "quando você usar \"Salvar agora\"." : "automaticamente.");
+    }
     function abrirDoc(id, doc, edita) {
         U.completarDocumento(doc);
         esconderSenha();
@@ -360,7 +365,7 @@
         topoDoc.hidden = false; wrapAbas.hidden = false; form.hidden = false;
         Object.keys(btns).forEach(function (k) { if (["layout", "exportT", "exportA", "puxar"].indexOf(k) < 0) btns[k].disabled = S.somenteLeitura; });
         btns.mudarId.disabled = S.somenteLeitura || especial(id);
-        msg("Ficha " + id + " aberta. As alterações são salvas " + (doc.saveMode === "manual" ? "quando você usar \"Salvar agora\"." : "automaticamente."), "nsf-ok");
+        msg(avisoAberta(), "nsf-ok");
         renderAbas(); U.renderListas(); U.atualizar(null, true); U.mostrarEstadoSalvar();
     }
 
