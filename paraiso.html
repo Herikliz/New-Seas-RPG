@@ -13,54 +13,52 @@
 
     <div id="calculadora-rota-container"></div>
 
-    <div style="position: fixed; bottom: 80px; right: 20px; z-index: 9999;">
-        <button id="toggle-all-btn" class="copy-btn" style="box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);">Retrair Tudo</button>
-    </div>
-
     <main class="main-content">
         <div class="content-wrapper">
             <section class="content-section text-center">
-                <h1 class="title-quantico" style="font-size: 42px; color: var(--accent-color);">PARAÍSO</h1>
+                <h1 class="title-quantico sx105">PARAÍSO</h1>
             </section>
 
-            <section class="content-section text-center" style="margin-bottom: 40px;">
-                <div style="max-width: 800px; margin: 0 auto;">
+            <section class="content-section text-center sx133">
+                <div class="sx227">
                     <div style="display: flex; justify-content: flex-end; margin-bottom: 10px;">
-                        <button onclick="const img = document.getElementById('mapa-paraiso'); if(img.src.includes('Rota')){ img.src = 'assets/imagens/Mapas/Paraíso.png'; this.innerHTML = '🗺️Mostrar Rotas'; } else { img.src = 'assets/imagens/Mapas/Paraíso - Rota.png'; this.innerHTML = '🗺️Esconder Rotas'; }" class="btn-toggle-nav" style="background: var(--sidebar-bg); border-color: var(--accent-color); color: var(--accent-color); font-weight: bold; cursor: pointer;">🗺️Mostrar Rotas</button>
+                        <button data-mapa-rotas="mapa-paraiso" data-mapa-base="assets/imagens/Mapas/Paraíso.png" data-mapa-rota="assets/imagens/Mapas/Paraíso - Rota.png" class="btn-toggle-nav sx488">🗺️Mostrar Rotas</button>
                     </div>
                     <div class="map-container">
-                        <img id="mapa-paraiso" src="assets/imagens/Mapas/Paraíso.png" alt="Paraíso" style="width: 100%; height: auto; display: block; transition: all 0.3s ease;">
+                        <img id="mapa-paraiso" src="assets/imagens/Mapas/Paraíso.png" alt="Paraíso" class="sx489">
                         <div class="grid-overlay" data-group="paraiso-page" data-index="0"></div>
                     </div>
                 </div>
             </section>
 
-            <section class="content-section" style="max-width: 800px; margin: 0 auto 40px auto;">
-                <div class="info-box" style="text-align: left; padding: 20px; border-left: 4px solid var(--accent-color); background-color: rgba(0, 0, 0, 0.2); border-radius: 4px;">
-                    <h3 class="highlight-text" style="font-size: 20px; margin-bottom: 10px;">Entrada no Paraíso (Regra do d4)</h3>
-                    <p style="margin-bottom: 15px; font-size: 14px; color: var(--text-color);">Ao entrar no Paraíso cruzando a Red Line com um Log Pose, a primeira ilha de destino não pode ser escolhida livremente. As rotas magnéticas iniciais apontam para quatro ilhas específicas. O jogador deverá girar um <strong>d4</strong> no grupo de rolagens para definir o seu destino inicial na Grand Line:</p>
-                    <ul style="margin-left: 20px; margin-bottom: 0; font-size: 14px; color: var(--text-color);">
-                        <li style="margin-bottom: 5px;"><strong>1:</strong> Cactus</li>
-                        <li style="margin-bottom: 5px;"><strong>2:</strong> Kyuka</li>
-                        <li style="margin-bottom: 5px;"><strong>3:</strong> Namakura</li>
-                        <li style="margin-bottom: 5px;"><strong>4:</strong> Nanimonai</li>
+            <section class="content-section sx490">
+                <div class="info-box sx491">
+                    <h3 class="highlight-text sx107">Entrada no Paraíso (Regra do d4)</h3>
+                    <p class="sx492">Ao entrar no Paraíso cruzando a Red Line com um Log Pose, a primeira ilha de destino não pode ser escolhida livremente. As rotas magnéticas iniciais apontam para quatro ilhas específicas. O jogador deverá girar um <strong>d4</strong> no grupo de rolagens para definir o seu destino inicial na Grand Line:</p>
+                    <ul class="sx349">
+                        <li class="sx112"><strong>1:</strong> Cactus</li>
+                        <li class="sx112"><strong>2:</strong> Kyuka</li>
+                        <li class="sx112"><strong>3:</strong> Namakura</li>
+                        <li class="sx112"><strong>4:</strong> Nanimonai</li>
                     </ul>
                 </div>
             </section>
 
-            <section class="content-section" style="max-width: 600px; margin: 0 auto 40px auto; text-align: center;">
+            <section class="content-section sx122">
                 <div class="input-group">
-                    <label for="island-sorter" style="font-family: 'Quantico', sans-serif; font-size: 18px; color: var(--accent-color); margin-bottom: 10px; display: block;">Organizar Ilhas Por:</label>
-                    <select id="island-sorter" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; cursor: pointer; transition: border-color 0.3s ease;">
+                    <label for="island-sorter" class="sx123">Organizar Ilhas Por:</label>
+                    <select id="island-sorter" class="sx124">
                         <option value="alphabetical">Ordem Alfabética</option>
                         <option value="faction">Afiliação / Organização</option>
                     </select>
                 </div>
             </section>
 
-            <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
+            <hr class="sx44">
 
             <div id="island-container" data-mar="Paraíso"></div>
+
+            <div id="niveis-ilhas-container"></div>
         </div>
     </main>
 

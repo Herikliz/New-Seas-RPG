@@ -11,9 +11,6 @@
     <button id="theme-toggle" class="theme-toggle-btn">🎨</button>
     <div id="sidebar-container"></div>
 
-    <div style="position: fixed; bottom: 80px; right: 20px; z-index: 9999;">
-        <button id="toggle-all-btn" class="copy-btn" style="box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);">Retrair Tudo</button>
-    </div>
 
     <main class="main-content">
         <div class="content-wrapper">
@@ -23,547 +20,702 @@
 
             <section class="content-section intro-text">
                 <p class="highlight-text">
-                    <a href="https://herikliz.github.io/New-Seas-RPG-Ficha/" target="_blank" style="color: inherit; text-decoration: none;">CLIQUE AQUI PARA TER ACESSO À FICHA AUTOMÁTICA</a>
+                    <a href="ficha.html" class="sx8">CLIQUE AQUI PARA TER ACESSO À FICHA AUTOMÁTICA</a>
                 </p>
-                <p style="margin-bottom: 15px;">Só é possível começar tendo Habilidades se fizer parte de <a href="linhagens.html">Linhagem</a> ou <a href="racas.html">Raça Exclusiva</a>. Fora isso, só ganha em eventos.</p>
+                <p class="sx37">Só é possível começar tendo Habilidades se fizer parte de <a href="linhagens.html">Linhagem</a> ou <a href="racas.html">Raça Exclusiva</a>. Fora isso, só ganha em eventos.</p>
                 <p><strong>Aviso:</strong> Os buffs citados substituem uns aos outros ao passar de nível.</p>
+                <p><strong>Pontos Base:</strong> Os níveis são liberados pelos <u>pontos base</u> do personagem (a soma dos pontos de Força, Destreza, Resistência e Velocidade, sem contar buffs, Haki, Espírito nem Akuma no Mi), e não pela pontuação total. Entre um nível e o seguinte, a diferença é sempre de 10.000 pontos base.</p>
+                <p><strong>Atenção:</strong> Habilidades com pré-requisitos só podem ser adquiridas por quem cumpre os pré-requisitos, sem NENHUMA exceção. Elas NÃO podem ser obtidas como recompensa de eventos, experimentos científicos, treinos nem qualquer coisa do tipo: só é possível tê-las se a raça ou a linhagem do personagem as conceder.</p>
             </section>
 
-            <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
+            <hr class="sx44">
 
             <section class="content-section">
-                <h2 class="title-quantico toggle-title" style="font-size: 32px; text-align: center; color: var(--accent-color); margin-bottom: 25px; cursor: pointer;">
+                <h2 class="title-quantico toggle-title sx43">
                     Arte da Esgrima <span class="toggle-icon">▼</span>
                 </h2>
                 
                 <div class="toggle-content">
-                    <p style="margin-bottom: 15px;">Um estilo refinado focado em precisão, leitura de combate e economia de movimento.</p>
+                    <p class="sx37">Um estilo refinado focado em precisão, leitura de combate e economia de movimento.</p>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Básico (5.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">+10% em Destreza (passivo);</li>
-                            <li style="margin-bottom: 8px;">Ataques com espada possuem maior precisão e -20% gasto de Estamina;</li>
-                            <li style="margin-bottom: 8px;">Pode aparar ataques físicos com armas brancas.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Básico (5.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+10% em Destreza (passivo);</li>
+                            <li class="sx101">Ataques com espada possuem maior precisão e -20% gasto de Estamina;</li>
+                            <li class="sx101">Pode aparar ataques físicos com armas brancas.</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Intermediário (10.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">+15% em Destreza (passivo);</li>
-                            <li style="margin-bottom: 8px;">Após observar 2 golpes do oponente, recebe +10% de chance de acerto contra ele;</li>
-                            <li style="margin-bottom: 8px;">Aparos bem-sucedidos reduzem em 20% o dano recebido.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Intermediário (15.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+15% em Destreza (passivo);</li>
+                            <li class="sx101">Após observar 2 golpes do oponente, recebe +10% de chance de acerto contra ele;</li>
+                            <li class="sx101">Aparos bem-sucedidos reduzem em 20% o dano recebido.</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Avançado (15.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">+20% em Destreza (passivo);</li>
-                            <li style="margin-bottom: 8px;">O primeiro ataque após um aparo perfeito causa +20% de Dano;</li>
-                            <li style="margin-bottom: 8px;">Pode redirecionar golpes inimigos, forçando o oponente a sofrer penalidade de –15% em Velocidade no turno seguinte.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Avançado (25.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+20% em Destreza (passivo);</li>
+                            <li class="sx101">O primeiro ataque após um aparo perfeito causa +20% de Dano;</li>
+                            <li class="sx101">Pode redirecionar golpes inimigos, forçando o oponente a sofrer penalidade de –15% em Velocidade no turno seguinte.</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
+            <hr class="sx44">
 
             <section class="content-section">
-                <h2 class="title-quantico toggle-title" style="font-size: 32px; text-align: center; color: var(--accent-color); margin-bottom: 25px; cursor: pointer;">
+                <h2 class="title-quantico toggle-title sx43">
                     Batedor de Carteiras <span class="toggle-icon">▼</span>
                 </h2>
                 
                 <div class="toggle-content">
-                    <p style="margin-bottom: 15px;">Os descendentes da família Capone herdaram uma destreza quase sobrenatural, fruto de gerações vivendo entre sombras e disfarces. Sua habilidade em manipular armas pequenas, esconder intenções e agir em silêncio os torna mestres do furto e da trapaça. Mesmo diante do olhar mais atento, suas mãos parecem dançar sem deixar rastros.</p>
+                    <p class="sx37">Os descendentes da família Capone herdaram uma destreza quase sobrenatural, fruto de gerações vivendo entre sombras e disfarces. Sua habilidade em manipular armas pequenas, esconder intenções e agir em silêncio os torna mestres do furto e da trapaça. Mesmo diante do olhar mais atento, suas mãos parecem dançar sem deixar rastros.</p>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Básico (5.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">Capacidade de ocultar armas pequenas sob a roupa sem ser percebido. Realiza furtos simples (bolsos, bolsas, documentos) com quase nenhuma chance de detecção fora de combate;</li>
-                            <li style="margin-bottom: 8px;">+15% em Destreza (passivo).</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Básico (5.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">Capacidade de ocultar armas pequenas sob a roupa sem ser percebido. Realiza furtos simples (bolsos, bolsas, documentos) com quase nenhuma chance de detecção fora de combate;</li>
+                            <li class="sx101">+15% em Destreza (passivo).</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Intermediário (10.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">Pode desarmar inimigos em curta distância com movimentos rápidos e sutis (a Velocidade do usuário precisa ser igual ou superior ao Reflexo do oponente);</li>
-                            <li style="margin-bottom: 8px;">Furtos realizados durante combate ou distração possuem 75% de chance de sucesso;</li>
-                            <li style="margin-bottom: 8px;">Pode esconder até duas armas leves (adagas, pistolas, lâminas curtas) sem comprometer a mobilidade;</li>
-                            <li style="margin-bottom: 8px;">+20% em Destreza (passivo).</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Intermediário (15.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">Pode desarmar inimigos em curta distância com movimentos rápidos e sutis (a Velocidade do usuário precisa ser igual ou superior ao Reflexo do oponente);</li>
+                            <li class="sx101">Furtos realizados durante combate ou distração possuem 75% de chance de sucesso;</li>
+                            <li class="sx101">Pode esconder até duas armas leves (adagas, pistolas, lâminas curtas) sem comprometer a mobilidade;</li>
+                            <li class="sx101">+20% em Destreza (passivo).</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Avançado (15.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">Suas mãos tornam-se um borrão aos olhos comuns: pode furtar ou trocar objetos em meio à luta sem ser notado;</li>
-                            <li style="margin-bottom: 8px;">Pode ocultar armamentos de porte médio com técnicas de disfarce ou manipulação de roupas;</li>
-                            <li style="margin-bottom: 8px;">O primeiro ataque com arma oculta causa +20% de Dano;</li>
-                            <li style="margin-bottom: 8px;">Furtos contra NPCs importantes ou inimigos do mesmo nível só podem ser percebidos se o alvo tiver +30% de Reflexo a mais que a Velocidade do usuário;</li>
-                            <li style="margin-bottom: 8px;">+25% em Destreza (passivo).</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Avançado (25.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">Suas mãos tornam-se um borrão aos olhos comuns: pode furtar ou trocar objetos em meio à luta sem ser notado;</li>
+                            <li class="sx101">Pode ocultar armamentos de porte médio com técnicas de disfarce ou manipulação de roupas;</li>
+                            <li class="sx101">O primeiro ataque com arma oculta causa +20% de Dano;</li>
+                            <li class="sx101">Furtos contra NPCs importantes ou inimigos do mesmo nível só podem ser percebidos se o alvo tiver +30% de Reflexo a mais que a Velocidade do usuário;</li>
+                            <li class="sx101">+25% em Destreza (passivo).</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
+            <hr class="sx44">
 
             <section class="content-section">
-                <h2 class="title-quantico toggle-title" style="font-size: 32px; text-align: center; color: var(--accent-color); margin-bottom: 25px; cursor: pointer;">
+                <h2 class="title-quantico toggle-title sx43">
                     Caminho do Atirador <span class="toggle-icon">▼</span>
                 </h2>
                 
                 <div class="toggle-content">
-                    <p style="margin-bottom: 15px;">Quem trilha esse caminho abandona o combate convencional e vive pela mira, pelo tempo e pela precisão.</p>
+                    <p class="sx37">Quem trilha esse caminho abandona o combate convencional e vive pela mira, pelo tempo e pela precisão.</p>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Básico (5.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">Domínio completo de pistolas e mosquetes;</li>
-                            <li style="margin-bottom: 8px;">+5% em Destreza (passivo);</li>
-                            <li style="margin-bottom: 8px;">+10% em Destreza ao atirar com armas de fogo;</li>
-                            <li style="margin-bottom: 8px;">Reduz em 50% o tempo de recarga de pistolas.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Básico (5.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">Domínio completo de pistolas e mosquetes;</li>
+                            <li class="sx101">+5% em Destreza (passivo);</li>
+                            <li class="sx101">+10% em Destreza ao atirar com armas de fogo;</li>
+                            <li class="sx101">Reduz em 50% o tempo de recarga de pistolas.</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Intermediário (10.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">+10% em Destreza (passivo);</li>
-                            <li style="margin-bottom: 8px;">+15% em Destreza ao atirar com armas de fogo;</li>
-                            <li style="margin-bottom: 8px;">A recarga torna-se instantânea entre disparos;</li>
-                            <li style="margin-bottom: 8px;">Pode realizar uma Intercepção Improvável uma vez por cena — reagindo a um ataque à distância inimigo com seu próprio disparo. Se o disparo do usuário for superior, o ataque inimigo é anulado;</li>
-                            <li style="margin-bottom: 8px;">O primeiro tiro de cada confronto causa +15% de Dano.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Intermediário (15.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+10% em Destreza (passivo);</li>
+                            <li class="sx101">+15% em Destreza ao atirar com armas de fogo;</li>
+                            <li class="sx101">A recarga torna-se instantânea entre disparos;</li>
+                            <li class="sx101">Pode realizar uma Intercepção Improvável uma vez por cena — reagindo a um ataque à distância inimigo com seu próprio disparo. Se o disparo do usuário for superior, o ataque inimigo é anulado;</li>
+                            <li class="sx101">O primeiro tiro de cada confronto causa +15% de Dano.</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Avançado (20.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">+15% em Destreza (passivo);</li>
-                            <li style="margin-bottom: 8px;">+20% em Destreza ao atirar com armas de fogo;</li>
-                            <li style="margin-bottom: 8px;">Pode realizar duas Intercepções Improváveis por cena, sem penalidade;</li>
-                            <li style="margin-bottom: 8px;">Após mirar por 1 turno completo, o próximo disparo é considerado um Tiro Infalível — um golpe crítico garantido que ignora armaduras e bloqueios. Esse disparo exige um curto período de recuperação de 2 turnos.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Avançado (25.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+15% em Destreza (passivo);</li>
+                            <li class="sx101">+20% em Destreza ao atirar com armas de fogo;</li>
+                            <li class="sx101">Pode realizar duas Intercepções Improváveis por cena, sem penalidade;</li>
+                            <li class="sx101">Após mirar por 1 turno completo, o próximo disparo é considerado um Tiro Infalível — um golpe crítico garantido que ignora armaduras e bloqueios. Esse disparo exige um curto período de recuperação de 2 turnos.</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
+            <hr class="sx44">
 
             <section class="content-section">
-                <h2 class="title-quantico toggle-title" style="font-size: 32px; text-align: center; color: var(--accent-color); margin-bottom: 25px; cursor: pointer;">
+                <h2 class="title-quantico toggle-title sx43">
+                    Constituição Demoníaca <span class="toggle-icon">▼</span>
+                </h2>
+                
+                <div class="toggle-content">
+                    <p class="sx37"><strong>Pré-Requisito:</strong> Ser um Oni.</p>
+                    <p class="sx37">Os Onis possuem uma constituição física naturalmente superior, resultado de sua fisiologia robusta e de uma resistência corporal excepcional. Seus corpos são capazes de suportar grandes impactos, adaptar-se a situações extremas e continuar lutando mesmo após sofrer ferimentos consideráveis. A habilidade apresenta um desenvolvimento progressivo conforme o indivíduo amadurece e aprimora suas capacidades físicas.</p>
+
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Estágio I — Herança Oni (liberado desde o início)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+5% em Força (passivo);</li>
+                            <li class="sx101">+5% em Resistência (passivo).</li>
+                        </ul>
+                    </div>
+
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Estágio II — Despertar Demoníaco (10.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+10% em Força (passivo);</li>
+                            <li class="sx101">+10% em Resistência (passivo);</li>
+                            <li class="sx101">Reduz em 5% os danos físicos recebidos.</li>
+                        </ul>
+                    </div>
+
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Estágio III — Constituição Ancestral (20.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+15% em Força (passivo);</li>
+                            <li class="sx101">+15% em Resistência (passivo);</li>
+                            <li class="sx101">Reduz em 10% os danos físicos recebidos.</li>
+                        </ul>
+                    </div>
+
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Estágio IV — Oni Primordial (30.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+20% em Força (passivo);</li>
+                            <li class="sx101">+20% em Resistência (passivo);</li>
+                            <li class="sx101">Reduz em 15% os danos físicos recebidos.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <hr class="sx44">
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title sx43">
                     Constituição Única <span class="toggle-icon">▼</span>
                 </h2>
                 
                 <div class="toggle-content">
-                    <p style="margin-bottom: 15px;">Uma anomalia genética rara em humanos, que torna os músculos mais resistentes e poderosos que o normal. O usuário se torna um verdadeiro monstro em força e resistência física.</p>
-                    <ul style="margin-left: 40px; margin-bottom: 35px;">
-                        <li style="margin-bottom: 8px;"><strong>Buffs:</strong> +10% de Força e +15% de Resistência.</li>
+                    <p class="sx37">Uma anomalia genética rara em humanos, que torna os músculos mais resistentes e poderosos que o normal. O usuário se torna um verdadeiro monstro em força e resistência física.</p>
+                    <ul class="sx239">
+                        <li class="sx101"><strong>Buffs:</strong> +10% de Força e +15% de Resistência.</li>
                     </ul>
                 </div>
             </section>
 
-            <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
+            <hr class="sx44">
 
             <section class="content-section">
-                <h2 class="title-quantico toggle-title" style="font-size: 32px; text-align: center; color: var(--accent-color); margin-bottom: 25px; cursor: pointer;">
+                <h2 class="title-quantico toggle-title sx43">
                     Contração Muscular <span class="toggle-icon">▼</span>
                 </h2>
                 
                 <div class="toggle-content">
-                    <p style="margin-bottom: 15px;">Permite ao usuário contrair os músculos para estancar sangramentos ou conter órgãos internos. Não funciona em áreas sem articulações (como coxas ou antebraços).</p>
+                    <p class="sx37">Permite ao usuário contrair os músculos para estancar sangramentos ou conter órgãos internos. Não funciona em áreas sem articulações (como coxas ou antebraços).</p>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Básico (5.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">+10% de Força e Resistência (passivo);</li>
-                            <li style="margin-bottom: 8px;">Pode estancar sangramentos e resistir a ferimentos leves e médios.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Básico (5.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+10% de Força e Resistência (passivo);</li>
+                            <li class="sx101">Pode estancar sangramentos e resistir a ferimentos leves e médios.</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Intermediário (10.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">+20% de Força e Resistência (passivo);</li>
-                            <li style="margin-bottom: 8px;">Ignora ferimentos leves;</li>
-                            <li style="margin-bottom: 8px;">O inimigo só escapa se tiver 20% a mais de Força que o usuário;</li>
-                            <li style="margin-bottom: 8px;">Pode lutar com órgãos travados por até 2 turnos;</li>
-                            <li style="margin-bottom: 8px;">Pode prender inimigos com músculos contraídos, recebendo +25% de Força para segurar;</li>
-                            <li style="margin-bottom: 8px;">Reduz pela metade os debuffs de ferimentos médios.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Intermediário (15.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+20% de Força e Resistência (passivo);</li>
+                            <li class="sx101">Ignora ferimentos leves;</li>
+                            <li class="sx101">O inimigo só escapa se tiver 20% a mais de Força que o usuário;</li>
+                            <li class="sx101">Pode lutar com órgãos travados por até 2 turnos;</li>
+                            <li class="sx101">Pode prender inimigos com músculos contraídos, recebendo +25% de Força para segurar;</li>
+                            <li class="sx101">Reduz pela metade os debuffs de ferimentos médios.</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
+            <hr class="sx44">
 
             <section class="content-section">
-                <h2 class="title-quantico toggle-title" style="font-size: 32px; text-align: center; color: var(--accent-color); margin-bottom: 25px; cursor: pointer;">
+                <h2 class="title-quantico toggle-title sx43">
                     Espírito Contagiante <span class="toggle-icon">▼</span>
                 </h2>
 
                 <div class="toggle-content">
-                    <p style="margin-bottom: 15px;">Uma determinação invejável que transborda do coração do usuário, servindo de exemplo, escudo e combustível para os aliados ao redor. Sua presença em campo altera o ânimo da equipe, transformando o desespero em resiliência. <i>As habilidades que dizem influenciar os aliados também influenciam o usuário.</i></p>
+                    <p class="sx37">Uma determinação invejável que transborda do coração do usuário, servindo de exemplo, escudo e combustível para os aliados ao redor. Sua presença em campo altera o ânimo da equipe, transformando o desespero em resiliência. <i>As habilidades que dizem influenciar os aliados também influenciam o usuário.</i></p>
                     
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Básico (5.000 pontos)</h4>
-                        <p style="margin-bottom: 15px;">Você desperta uma aura de segurança que afasta o medo, permitindo que seus companheiros mantenham o foco mesmo feridos.</p>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">Aliados ignoram debuffs ocasionados por ferimentos leves e médios;</li>
-                            <li style="margin-bottom: 8px;">Aliados recebem um bônus passivo de +5% em todos os atributos;</li>
-                            <li style="margin-bottom: 8px;">Aliados gastam -10% de Estamina.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Básico (5.000 pontos base)</h4>
+                        <p class="sx37">Você desperta uma aura de segurança que afasta o medo, permitindo que seus companheiros mantenham o foco mesmo feridos.</p>
+                        <ul class="sx115">
+                            <li class="sx101">Aliados ignoram debuffs ocasionados por ferimentos leves e médios;</li>
+                            <li class="sx101">Aliados recebem um bônus passivo de +5% em todos os atributos;</li>
+                            <li class="sx101">Aliados gastam -10% de Estamina.</li>
                         </ul>
                     </div>
                     
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Intermediário (10.000 pontos)</h4>
-                        <p style="margin-bottom: 15px;">A confiança irradiada pelo líder se torna um escudo emocional, fazendo com que a equipe recupere o fôlego nos momentos mais críticos da batalha.</p>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">Aliados recebem um bônus passivo de +10% em todos os atributos;</li>
-                            <li style="margin-bottom: 8px;">Aliados tornam-se imunes a medo, pânico ou desespero não aplicados por forças maiores como Haki do Rei ou Akuma no Mi;</li>
-                            <li style="margin-bottom: 8px;">Você ganha +10% de Resistência, absorvendo a responsabilidade de proteger e guiar os companheiros.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Intermediário (15.000 pontos base)</h4>
+                        <p class="sx37">A confiança irradiada pelo líder se torna um escudo emocional, fazendo com que a equipe recupere o fôlego nos momentos mais críticos da batalha.</p>
+                        <ul class="sx115">
+                            <li class="sx101">Aliados recebem um bônus passivo de +10% em todos os atributos;</li>
+                            <li class="sx101">Aliados tornam-se imunes a medo, pânico ou desespero não aplicados por forças maiores como Haki do Rei ou Akuma no Mi;</li>
+                            <li class="sx101">Você ganha +10% de Resistência, absorvendo a responsabilidade de proteger e guiar os companheiros.</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Avançado (15.000 pontos)</h4>
-                        <p style="margin-bottom: 15px;">No auge de sua influência, o usuário se torna uma verdadeira bandeira viva. Sua voz e seus atos empurram os companheiros para além de seus limites corporais.</p>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">Aliados recebem um bônus passivo de +15% em todos os atributos;</li>
-                            <li style="margin-bottom: 8px;">Você ganha +10% de Redução de Dano.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Avançado (25.000 pontos base)</h4>
+                        <p class="sx37">No auge de sua influência, o usuário se torna uma verdadeira bandeira viva. Sua voz e seus atos empurram os companheiros para além de seus limites corporais.</p>
+                        <ul class="sx115">
+                            <li class="sx101">Aliados recebem um bônus passivo de +15% em todos os atributos;</li>
+                            <li class="sx101">Você ganha +10% de Redução de Dano.</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
+            <hr class="sx44">
 
             <section class="content-section">
-                <h2 class="title-quantico toggle-title" style="font-size: 32px; text-align: center; color: var(--accent-color); margin-bottom: 25px; cursor: pointer;">
+                <h2 class="title-quantico toggle-title sx43">
+                    Estoque Negro <span class="toggle-icon">▼</span>
+                </h2>
+                
+                <div class="toggle-content">
+                    <p class="sx37"><strong>Pré-Requisito:</strong> Ser um Humano da linhagem Tenryūbito, da Família Donquixote.</p>
+                    <p class="sx37">Os Donquixote são os únicos capazes de adquirir mais de uma Akuma no Mi e guardá-las consigo, sem perdê-las mesmo após muito tempo sem consumi-las. O limite é de até duas Frutas em estoque (isso se o usuário já tiver comido uma). Além disso, são os únicos capazes de comprar uma Akuma no Mi fora da ilha onde ela foi sorteada.</p>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Descontos no Mercado Negro (Submundo):</h4>
+                        <ul class="sx115">
+                            <li class="sx101">Akuma no Mi entre ฿1.000.000.000 e ฿1.999.999.999: 30% de desconto;</li>
+                            <li class="sx101">Akuma no Mi entre ฿2.000.000.000 e ฿2.999.999.999: 25% de desconto;</li>
+                            <li class="sx101">Akuma no Mi de ฿3.000.000.000 ou mais: 20% de desconto;</li>
+                            <li class="sx101">Akuma no Mi que custem menos de ฿1.000.000.000 não recebem desconto;</li>
+                            <li class="sx101">Itens da loja que não sejam Akuma no Mi: 10% de desconto.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <hr class="sx44">
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title sx43">
                     Favoritismo Armista <span class="toggle-icon">▼</span>
                 </h2>
 
                 <div class="toggle-content">
-                    <p style="margin-bottom: 15px;">A família Kozuki é famosa por seu manuseio de armas. Dela surgiram inúmeros guerreiros poderosos graças ao laço que forjam com suas armas, além de ferreiros lendários, detentores de um conhecimento aprofundado sobre sua forja e manutenção. É uma família responsável por preservar a tradição da excelência na forja e formar usuários extraordinários.</p>
+                    <p class="sx37">A família Kozuki é famosa por seu manuseio de armas. Dela surgiram inúmeros guerreiros poderosos graças ao laço que forjam com suas armas, além de ferreiros lendários, detentores de um conhecimento aprofundado sobre sua forja e manutenção. É uma família responsável por preservar a tradição da excelência na forja e formar usuários extraordinários.</p>
                     
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Básico (5.000 pontos)</h4>
-                        <p style="margin-bottom: 15px;">Você pode escolher uma arma como sua favorita. Ao empunhá-la, poderá revelar sua verdadeira força, utilizando uma arma à qual seu corpo já está adaptado. No entanto, qualquer outra arma se torna sem graça para você. Você pode trocar sua arma favorita uma única vez. Armas iniciais contam como armas favoritas até serem substituídas e não entram na contagem do limite de trocas.</p>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">Empunhar sua arma favorita concede +10% em Força ou Destreza e Resistência;</li>
-                            <li style="margin-bottom: 8px;">Criação e reparo de armas com o dobro de eficiência (metade das cenas);</li>
-                            <li style="margin-bottom: 8px;">Você causa -10% de dano final com qualquer arma que não seja sua favorita.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Básico (5.000 pontos base)</h4>
+                        <p class="sx37">Você pode escolher uma arma como sua favorita. Ao empunhá-la, poderá revelar sua verdadeira força, utilizando uma arma à qual seu corpo já está adaptado. No entanto, qualquer outra arma se torna sem graça para você. Você pode trocar sua arma favorita uma única vez. Armas iniciais contam como armas favoritas até serem substituídas e não entram na contagem do limite de trocas.</p>
+                        <ul class="sx115">
+                            <li class="sx101">Empunhar sua arma favorita concede +10% em Força ou Destreza e Resistência;</li>
+                            <li class="sx101">Criação e reparo de armas com o dobro de eficiência (metade das cenas);</li>
+                            <li class="sx101">Você causa -10% de dano final com qualquer arma que não seja sua favorita.</li>
                         </ul>
                     </div>
                     
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Intermediário (10.000 pontos)</h4>
-                        <p style="margin-bottom: 15px;">O vínculo com sua arma favorita torna-se sensorial. Você sabe exatamente onde sua arma favorita está.</p>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">Ao empunhar suas criações: +10% em Força ou Destreza, Resistência e Velocidade;</li>
-                            <li style="margin-bottom: 8px;">Empunhar sua arma favorita concede +10% em Força ou Destreza e Resistência;</li>
-                            <li style="margin-bottom: 8px;">Armas criadas possuem +25% de durabilidade e concedem +10% em Força ou Destreza.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Intermediário (15.000 pontos base)</h4>
+                        <p class="sx37">O vínculo com sua arma favorita torna-se sensorial. Você sabe exatamente onde sua arma favorita está.</p>
+                        <ul class="sx115">
+                            <li class="sx101">Ao empunhar suas criações: +10% em Força ou Destreza, Resistência e Velocidade;</li>
+                            <li class="sx101">Empunhar sua arma favorita concede +10% em Força ou Destreza e Resistência;</li>
+                            <li class="sx101">Armas criadas possuem +25% de durabilidade e concedem +10% em Força ou Destreza.</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Avançado (15.000 pontos)</h4>
-                        <p style="margin-bottom: 15px;"><strong>Ao empunhar sua arma favorita:</strong> +15% em Resistência e Velocidade, +10% de dano total e +10% de redução de dano recebido.</p>
-                        <p style="margin-bottom: 15px;"><strong>Ao empunhar suas criações:</strong> +20% em Resistência e Velocidade, +15% de dano total e +15% de redução de dano recebido.</p>
-                        <p style="margin-bottom: 15px;"><strong>Ao empunhar uma criação sua que também seja sua arma favorita:</strong> +25% em Resistência e Velocidade, +20% de dano total e +20% de redução de dano recebido.</p>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">Qualquer outra arma o repele. Você não pode empunhar nenhuma arma que não seja sua arma favorita ou uma criação sua. Caso o faça, recebe -90% em todos os atributos;</li>
-                            <li style="margin-bottom: 8px;">Armas já existentes, mas modificadas pelas mãos de um Kozuki, passam a contar como criações, afinal, sua concepção foi ressignificada.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Avançado (25.000 pontos base)</h4>
+                        <p class="sx37"><strong>Ao empunhar sua arma favorita:</strong> +15% em Resistência e Velocidade, +10% de dano total e +10% de redução de dano recebido.</p>
+                        <p class="sx37"><strong>Ao empunhar suas criações:</strong> +20% em Resistência e Velocidade, +15% de dano total e +15% de redução de dano recebido.</p>
+                        <p class="sx37"><strong>Ao empunhar uma criação sua que também seja sua arma favorita:</strong> +25% em Resistência e Velocidade, +20% de dano total e +20% de redução de dano recebido.</p>
+                        <ul class="sx115">
+                            <li class="sx101">Qualquer outra arma o repele. Você não pode empunhar nenhuma arma que não seja sua arma favorita ou uma criação sua. Caso o faça, recebe -90% em todos os atributos;</li>
+                            <li class="sx101">Armas já existentes, mas modificadas pelas mãos de um Kozuki, passam a contar como criações, afinal, sua concepção foi ressignificada.</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
+            <hr class="sx44">
 
             <section class="content-section">
-                <h2 class="title-quantico toggle-title" style="font-size: 32px; text-align: center; color: var(--accent-color); margin-bottom: 25px; cursor: pointer;">
+                <h2 class="title-quantico toggle-title sx43">
                     Filho do Mar <span class="toggle-icon">▼</span>
                 </h2>
                 
                 <div class="toggle-content">
-                    <p style="margin-bottom: 15px;">Nascidos e abençoados pelas marés, esses lutadores possuem uma afinidade predatória com o oceano. Seus movimentos são fluidos e difíceis de prever, e, quando estão em seu habitat aquático, tornam-se verdadeiros monstros usando o fluxo e a pressão da água a seu favor.</p>
+                    <p class="sx37">Nascidos e abençoados pelas marés, esses lutadores possuem uma afinidade predatória com o oceano. Seus movimentos são fluidos e difíceis de prever, e, quando estão em seu habitat aquático, tornam-se verdadeiros monstros usando o fluxo e a pressão da água a seu favor.</p>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Básico (5.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">+5% em Reflexo e Resistência (passivo);</li>
-                            <li style="margin-bottom: 8px;">Em ambientes aquáticos ou sob chuva, seus ataques ganham +5% de Dano Final, pois ele usa o próprio fluxo da água para impulsionar o golpe.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Básico (5.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+5% em Reflexo e Resistência (passivo);</li>
+                            <li class="sx101">Em ambientes aquáticos ou sob chuva, seus ataques ganham +5% de Dano Final, pois ele usa o próprio fluxo da água para impulsionar o golpe.</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Intermediário (10.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">+10% em Reflexo e Resistência (passivo);</li>
-                            <li style="margin-bottom: 8px;">Acostumado com a pressão esmagadora do fundo do mar, seu corpo suporta impactos pesados. Reduz passivamente em 10% o Dano Final recebido por ataques de impacto contundente (socos, clavas, etc.). Se estiver debaixo d'água, essa redução sobe para 20%.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Intermediário (15.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+10% em Reflexo e Resistência (passivo);</li>
+                            <li class="sx101">Acostumado com a pressão esmagadora do fundo do mar, seu corpo suporta impactos pesados. Reduz passivamente em 10% o Dano Final recebido por ataques de impacto contundente (socos, clavas e outros). Se estiver debaixo d'água, essa redução sobe para 20%.</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Avançado (15.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">+15% em Reflexo e Resistência (passivo);</li>
-                            <li style="margin-bottom: 8px;">Enquanto estiver total ou parcialmente submerso (ou sob chuva torrencial), o usuário ganha +15% de Força e ignora 10% da Resistência do alvo.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Avançado (25.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+15% em Reflexo e Resistência (passivo);</li>
+                            <li class="sx101">Enquanto estiver total ou parcialmente submerso (ou sob chuva torrencial), o usuário ganha +15% de Força e ignora 10% da Resistência do alvo.</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
+            <hr class="sx44">
 
             <section class="content-section">
-                <h2 class="title-quantico toggle-title" style="font-size: 32px; text-align: center; color: var(--accent-color); margin-bottom: 25px; cursor: pointer;">
+                <h2 class="title-quantico toggle-title sx43">
                     Flexibilidade <span class="toggle-icon">▼</span>
                 </h2>
                 
                 <div class="toggle-content">
-                    <p style="margin-bottom: 15px;">Permite que o corpo seja torcido e manipulado sem sofrer danos físicos, prevenindo deslocamentos e torções. Oferece agilidade e resistência a ferimentos estruturais.</p>
+                    <p class="sx37">Permite que o corpo seja torcido e manipulado sem sofrer danos físicos, prevenindo deslocamentos e torções. Oferece agilidade e resistência a ferimentos estruturais.</p>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Básico (5.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">Envolve apenas membros, abdômen e costas;</li>
-                            <li style="margin-bottom: 8px;">Permite realizar movimentos difíceis sem complicações;</li>
-                            <li style="margin-bottom: 8px;">+10% em Velocidade (passivo).</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Básico (5.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">Envolve apenas membros, abdômen e costas;</li>
+                            <li class="sx101">Permite realizar movimentos difíceis sem complicações;</li>
+                            <li class="sx101">+10% em Velocidade (passivo).</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Intermediário (10.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">Compressão muscular total para atravessar espaços minúsculos;</li>
-                            <li style="margin-bottom: 8px;">Permite manipular praticamente qualquer região superficial do corpo, incluindo o pescoço;</li>
-                            <li style="margin-bottom: 8px;">Pode torcer o corpo em ângulos de até 180°;</li>
-                            <li style="margin-bottom: 8px;">+20% em Velocidade (passivo).</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Intermediário (15.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">Compressão muscular total para atravessar espaços minúsculos;</li>
+                            <li class="sx101">Permite manipular praticamente qualquer região superficial do corpo, incluindo o pescoço;</li>
+                            <li class="sx101">Pode torcer o corpo em ângulos de até 180°;</li>
+                            <li class="sx101">+20% em Velocidade (passivo).</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
+            <hr class="sx44">
 
             <section class="content-section">
-                <h2 class="title-quantico toggle-title" style="font-size: 32px; text-align: center; color: var(--accent-color); margin-bottom: 25px; cursor: pointer;">
+                <h2 class="title-quantico toggle-title sx43">
                     Fúria Ardente <span class="toggle-icon">▼</span>
                 </h2>
                 
                 <div class="toggle-content">
-                    <p style="margin-bottom: 15px;">Um estado de transe focado na raiva. Diferente do descontrole de um berserker, a Fúria Ardente é um combustível que o lutador queima para superar a dor e bater mais forte à medida que o combate fica mais difícil.</p>
+                    <p class="sx37">Um estado de transe focado na raiva. Diferente do descontrole de um berserker, a Fúria Ardente é um combustível que o lutador queima para superar a dor e bater mais forte à medida que o combate fica mais difícil.</p>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Básico (5.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">+5% em Destreza ou Força (passivo);</li>
-                            <li style="margin-bottom: 8px;">Toda vez que receber dano, seu próximo ataque no turno seguinte recebe +5% de Dano.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Básico (5.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+5% em Destreza ou Força (passivo);</li>
+                            <li class="sx101">Toda vez que receber dano, seu próximo ataque no turno seguinte recebe +5% de Dano.</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Intermediário (10.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">+10% em Destreza ou Força (passivo);</li>
-                            <li style="margin-bottom: 8px;">Se um aliado cair desmaiado no campo de visão do usuário, recebe um bônus de +10% em Velocidade por 2 turnos para tentar vingá-lo. Se ele cair morto, o buff se torna +20%.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Intermediário (15.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+10% em Destreza ou Força (passivo);</li>
+                            <li class="sx101">Se um aliado cair desmaiado no campo de visão do usuário, recebe um bônus de +10% em Velocidade por 2 turnos para tentar vingá-lo. Se ele cair morto, o buff se torna +20%.</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Avançado (15.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">+15% em Destreza ou Força (passivo);</li>
-                            <li style="margin-bottom: 8px;">Ao cair abaixo de 50% de Vida, entra em estado de ebulição. Nesse estado, seus golpes causam um impacto explosivo que empurra inimigos do mesmo tamanho ou menores para trás, e recebe +10% de Resistência contra dano físico contundente.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Avançado (25.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+15% em Destreza ou Força (passivo);</li>
+                            <li class="sx101">Ao cair abaixo de 50% de Vida, entra em estado de ebulição. Nesse estado, seus golpes causam um impacto explosivo que empurra inimigos do mesmo tamanho ou menores para trás, e recebe +10% de Resistência contra dano físico contundente.</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
+            <hr class="sx44">
 
             <section class="content-section">
-                <h2 class="title-quantico toggle-title" style="font-size: 32px; text-align: center; color: var(--accent-color); margin-bottom: 25px; cursor: pointer;">
+                <h2 class="title-quantico toggle-title sx43">
+                    Herança Celestial <span class="toggle-icon">▼</span>
+                </h2>
+                
+                <div class="toggle-content">
+                    <p class="sx37"><strong>Pré-Requisito:</strong> Ser um Lunariano.</p>
+                    <p class="sx37">Os Lunarianos possuem uma linhagem ancestral marcada por características físicas excepcionais, resultado de sua herança racial. Sua constituição permite desenvolver força, agilidade e resistência acima dos padrões comuns, apresentando um equilíbrio entre capacidades ofensivas, defensivas e mobilidade corporal.</p>
+
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Estágio Único — Legado Lunarian (20.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+10% em Força ou Destreza, à escolha do usuário (passivo);</li>
+                            <li class="sx101">+15% em Resistência (passivo);</li>
+                            <li class="sx101">+15% em Velocidade Corporal (passivo).</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <hr class="sx44">
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title sx43">
+                    Herança dos Gigantes <span class="toggle-icon">▼</span>
+                </h2>
+                
+                <div class="toggle-content">
+                    <p class="sx37"><strong>Pré-Requisito:</strong> Ser um Bucaneiro.</p>
+                    <p class="sx37">Os Bucaneiros carregam em sua linhagem características herdadas dos gigantes, manifestadas principalmente em sua estrutura corporal, força física e resistência. Essa herança proporciona um desenvolvimento físico superior, permitindo que seus corpos suportem esforços e impactos de grande intensidade. A habilidade apresenta uma evolução progressiva conforme o indivíduo desenvolve sua herança sanguínea e aprimora suas capacidades físicas.</p>
+
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Estágio I — Sangue Ancestral (liberado desde o início)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+5% em Força (passivo);</li>
+                            <li class="sx101">+5% em Resistência (passivo).</li>
+                        </ul>
+                    </div>
+
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Estágio II — Herança Despertada (10.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+10% em Força (passivo);</li>
+                            <li class="sx101">+10% em Resistência (passivo);</li>
+                            <li class="sx101">+5% de HP.</li>
+                        </ul>
+                    </div>
+
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Estágio III — Legado dos Gigantes (20.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+15% em Força (passivo);</li>
+                            <li class="sx101">+20% em Resistência (passivo);</li>
+                            <li class="sx101">+10% de HP.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <hr class="sx44">
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title sx43">
                     O Escolhido <span class="toggle-icon">▼</span>
                 </h2>
                 
                 <div class="toggle-content">
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Básico (5.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">+5% nos três tipos de Haki;</li>
-                            <li style="margin-bottom: 8px;">Pequena chance narrativa de manifestar o Haki do Rei;</li>
-                            <li style="margin-bottom: 8px;">Inimigos com Vontade inferior sofrem –5% em Velocidade.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Básico (5.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+5% nos três tipos de Haki;</li>
+                            <li class="sx101">Pequena chance narrativa de manifestar o Haki do Rei;</li>
+                            <li class="sx101">Inimigos com Vontade inferior sofrem –5% em Velocidade.</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Intermediário (10.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">+10% nos três tipos de Haki;</li>
-                            <li style="margin-bottom: 8px;">Pode dobrar o efeito de um Haki ativo por 2 turnos (recarga: 3 turnos);</li>
-                            <li style="margin-bottom: 8px;">Resistência natural ao Haki do Rei de inimigos até 20% superiores.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Intermediário (15.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+10% nos três tipos de Haki;</li>
+                            <li class="sx101">Pode dobrar o efeito de um Haki ativo por 2 turnos (recarga: 3 turnos);</li>
+                            <li class="sx101">Resistência natural ao Haki do Rei de inimigos até 20% superiores.</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Avançado (20.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">+15% nos três tipos de Haki;</li>
-                            <li style="margin-bottom: 8px;">Ativa o Estado do Escolhido por 3 turnos: concede +25% na eficácia de todos os Hakis. Após o término, o usuário sofre –10% em todos os atributos por 3 turnos.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Avançado (25.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+15% nos três tipos de Haki;</li>
+                            <li class="sx101">Ativa o Estado do Escolhido por 3 turnos: concede +25% na eficácia de todos os Hakis. Após o término, o usuário sofre –10% em todos os atributos por 3 turnos.</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
+            <hr class="sx44">
 
             <section class="content-section">
-                <h2 class="title-quantico toggle-title" style="font-size: 32px; text-align: center; color: var(--accent-color); margin-bottom: 25px; cursor: pointer;">
+                <h2 class="title-quantico toggle-title sx43">
                     Pensamento Acelerado <span class="toggle-icon">▼</span>
                 </h2>
                 
                 <div class="toggle-content">
-                    <p style="margin-bottom: 15px;">Capacidade de raciocínio e reação extremamente acelerada, útil tanto em combate quanto no dia a dia.</p>
+                    <p class="sx37">Capacidade de raciocínio e reação extremamente acelerada, útil tanto em combate quanto no dia a dia.</p>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Básico (5.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">+20% em Reflexo;</li>
-                            <li style="margin-bottom: 8px;">Após analisar 5 técnicas inimigas, entende seus padrões e pontos fracos;</li>
-                            <li style="margin-bottom: 8px;">Pode desviar instintivamente de golpes mesmo possuindo até 10% a menos de Velocidade Corporal que o oponente.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Básico (5.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+20% em Reflexo;</li>
+                            <li class="sx101">Após analisar 5 técnicas inimigas, entende seus padrões e pontos fracos;</li>
+                            <li class="sx101">Pode desviar instintivamente de golpes mesmo possuindo até 10% a menos de Velocidade Corporal que o oponente.</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Perfeito (10.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">+25% em Reflexo;</li>
-                            <li style="margin-bottom: 8px;">O corpo reage instintivamente a golpes de inimigos com até 20% mais Velocidade Corporal;</li>
-                            <li style="margin-bottom: 8px;">Precisa analisar apenas 2 técnicas inimigas.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Perfeito (15.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+25% em Reflexo;</li>
+                            <li class="sx101">O corpo reage instintivamente a golpes de inimigos com até 20% mais Velocidade Corporal;</li>
+                            <li class="sx101">Precisa analisar apenas 2 técnicas inimigas.</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
+            <hr class="sx44">
 
             <section class="content-section">
-                <h2 class="title-quantico toggle-title" style="font-size: 32px; text-align: center; color: var(--accent-color); margin-bottom: 25px; cursor: pointer;">
+                <h2 class="title-quantico toggle-title sx43">
+                    Potencial Extraordinário <span class="toggle-icon">▼</span>
+                </h2>
+                
+                <div class="toggle-content">
+                    <p class="sx37"><strong>Pré-Requisito:</strong> Ser um Tontatta da linhagem Shinryoku.</p>
+                    <p class="sx37">Alguns Tontattas nascem com uma aptidão física excepcional, apresentando uma capacidade incomum de superar seus próprios limites. Esse talento permite que desenvolvam atributos físicos com maior facilidade, tornando-se indivíduos excepcionalmente talentosos em sua especialidade.</p>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Efeitos:</h4>
+                        <ul class="sx115">
+                            <li class="sx101">Escolhe um atributo físico (Força, Destreza, Resistência ou Velocidade) para receber +10% permanentemente;</li>
+                            <li class="sx101">Pode ultrapassar em até 5% o limite máximo passivo desse atributo;</li>
+                            <li class="sx101">Durante situações de extremo esforço físico, pode receber +5% ativo temporário no atributo escolhido, uma vez por combate.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <hr class="sx44">
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title sx43">
                     QI Avançado <span class="toggle-icon">▼</span>
                 </h2>
                 
                 <div class="toggle-content">
-                    <p style="margin-bottom: 15px;">O usuário possui uma mente que opera em múltiplas camadas simultaneamente, permitindo analisar batalhas, prever ações e manipular o campo como um verdadeiro estrategista. Ele consegue decifrar pistas, possui uma bela memória fotográfica e ainda possui um talento nato na batalha. Pode ler movimentos, perceber armadilhas sutis, assim como detalhes que normalmente não se podem descobrir.</p>
-                    <ul style="margin-left: 40px; margin-bottom: 35px;">
-                        <li style="margin-bottom: 8px;">Gasta apenas 50% de Estamina;</li>
-                        <li style="margin-bottom: 8px;">Caso o usuário consiga durar mais de três turnos na batalha, seu Reflexo é ampliado em +5%.</li>
+                    <p class="sx37">O usuário possui uma mente que opera em múltiplas camadas simultaneamente, permitindo analisar batalhas, prever ações e manipular o campo como um verdadeiro estrategista. Ele consegue decifrar pistas, possui uma bela memória fotográfica e ainda possui um talento nato na batalha. Pode ler movimentos, perceber armadilhas sutis, assim como detalhes que normalmente não se podem descobrir.</p>
+                    <ul class="sx239">
+                        <li class="sx101">Gasta apenas 50% de Estamina;</li>
+                        <li class="sx101">Caso o usuário consiga durar mais de três turnos na batalha, seu Reflexo é ampliado em +5%.</li>
                     </ul>
                 </div>
             </section>
 
-            <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
+            <hr class="sx44">
 
             <section class="content-section">
-                <h2 class="title-quantico toggle-title" style="font-size: 32px; text-align: center; color: var(--accent-color); margin-bottom: 25px; cursor: pointer;">
+                <h2 class="title-quantico toggle-title sx43">
                     Treinamento de Cavaleiro <span class="toggle-icon">▼</span>
                 </h2>
                 
                 <div class="toggle-content">
-                    <p style="margin-bottom: 15px;">Um caminho de honra focado no domínio de equipamentos pesados, combate montado e na proteção inabalável de seus ideais e aliados.</p>
+                    <p class="sx37">Um caminho de honra focado no domínio de equipamentos pesados, combate montado e na proteção inabalável de seus ideais e aliados.</p>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Básico (5.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">Escolha um atributo físico para focar (Força, Destreza, Resistência ou Velocidade). Você recebe +10% neste atributo (passivo);</li>
-                            <li style="margin-bottom: 8px;">Devido ao treinamento cuidando de montarias, qualquer montaria que o jogador esteja usando recebe +10% de Velocidade Corporal enquanto estiver montado.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Básico (5.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">Escolha um atributo físico para focar (Força, Destreza, Resistência ou Velocidade). Você recebe +10% neste atributo (passivo);</li>
+                            <li class="sx101">Devido ao treinamento cuidando de montarias, qualquer montaria que o jogador esteja usando recebe +10% de Velocidade Corporal enquanto estiver montado.</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Intermediário (10.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">O atributo escolhido no nível Básico sobe para +15% (passivo);</li>
-                            <li style="margin-bottom: 8px;">Pode escolher uma especialização: <strong>Ofensiva</strong> (ataques com armas brancas custam -20% de Estamina) ou <strong>Defensiva</strong> (bloqueios com escudos ou armas absorvem +15% de dano adicional);</li>
-                            <li style="margin-bottom: 8px;"><strong>Defesa dos Fracos:</strong> Uma vez por combate, pode saltar na frente de um ataque direcionado a um aliado próximo, recebendo o golpe no lugar dele com uma redução automática de 30% do dano final.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Intermediário (15.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">O atributo escolhido no nível Básico sobe para +15% (passivo);</li>
+                            <li class="sx101">Pode escolher uma especialização: <strong>Ofensiva</strong> (ataques com armas brancas custam -20% de Estamina) ou <strong>Defensiva</strong> (bloqueios com escudos ou armas absorvem +15% de dano adicional);</li>
+                            <li class="sx101"><strong>Defesa dos Fracos:</strong> Uma vez por combate, pode saltar na frente de um ataque direcionado a um aliado próximo, recebendo o golpe no lugar dele com uma redução automática de 30% do dano final.</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Avançado (15.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">O atributo base escolhido sobe para +20% (passivo);</li>
-                            <li style="margin-bottom: 8px;"><strong>Pela Honra:</strong> Ao testemunhar um aliado ser ferido ou a sua honra ser manchada, o usuário pode ativar este estado por 3 turnos. Durante o efeito, ele recebe +15% em dois atributos físicos escolhidos no momento do uso e torna-se imune a habilidades de medo, intimidação ou intimidação por Haki do Rei de inimigos com até 5.000 pontos a mais de diferença de Espírito.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Avançado (25.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">O atributo base escolhido sobe para +20% (passivo);</li>
+                            <li class="sx101"><strong>Pela Honra:</strong> Ao testemunhar um aliado ser ferido ou a sua honra ser manchada, o usuário pode ativar este estado por 3 turnos. Durante o efeito, ele recebe +15% em dois atributos físicos escolhidos no momento do uso e torna-se imune a habilidades de medo ou intimidação, inclusive pelo Haki do Rei, de inimigos com até 5.000 pontos a mais de diferença de Espírito.</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
+            <hr class="sx44">
 
             <section class="content-section">
-                <h2 class="title-quantico toggle-title" style="font-size: 32px; text-align: center; color: var(--accent-color); margin-bottom: 25px; cursor: pointer;">
+                <h2 class="title-quantico toggle-title sx43">
                     Último Recurso <span class="toggle-icon">▼</span>
                 </h2>
                 
                 <div class="toggle-content">
-                    <p style="margin-bottom: 15px;">Capacidade de liberar todas as forças restantes em um único movimento decisivo. Emana uma aura ameaçadora e concentra tudo em um golpe final.</p>
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Por 1 turno:</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">+15% de Dano;</li>
-                            <li style="margin-bottom: 8px;">+10% de Velocidade;</li>
-                            <li style="margin-bottom: 8px;">Ignora a dor de ferimentos que enfraqueceriam o usuário.</li>
+                    <p class="sx37">Capacidade de liberar todas as forças restantes em um único movimento decisivo. Emana uma aura ameaçadora e concentra tudo em um golpe final.</p>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Por 1 turno:</h4>
+                        <ul class="sx115">
+                            <li class="sx101">+15% de Dano;</li>
+                            <li class="sx101">+10% de Velocidade;</li>
+                            <li class="sx101">Ignora a dor de ferimentos que enfraqueceriam o usuário.</li>
                         </ul>
                     </div>
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Após o uso:</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">O usuário desmaia por 1 dia, ficando incapaz de se mover.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Após o uso:</h4>
+                        <ul class="sx115">
+                            <li class="sx101">O usuário desmaia por 1 dia, ficando incapaz de se mover.</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
+            <hr class="sx44">
 
             <section class="content-section">
-                <h2 class="title-quantico toggle-title" style="font-size: 32px; text-align: center; color: var(--accent-color); margin-bottom: 25px; cursor: pointer;">
+                <h2 class="title-quantico toggle-title sx43">
                     Vontade Inabalável <span class="toggle-icon">▼</span>
                 </h2>
                 
                 <div class="toggle-content">
-                    <p style="margin-bottom: 15px;">Quem nasce com esse trejeito parece abençoado e amaldiçoado ao mesmo tempo. Nunca se dobra diante da morte, mesmo ferido além do limite. Sua presença inspira aliados e oprime inimigos.</p>
+                    <p class="sx37">Quem nasce com esse trejeito parece abençoado e amaldiçoado ao mesmo tempo. Nunca se dobra diante da morte, mesmo ferido além do limite. Sua presença inspira aliados e oprime inimigos.</p>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Básico (5.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">Ignora 100% dos debuffs de ferimentos leves e médios e 50% dos debuffs de ferimentos graves;</li>
-                            <li style="margin-bottom: 8px;">Ao cair abaixo de 45% da Estamina ou Vida, recebe +25% de Resistência até o fim da cena;</li>
-                            <li style="margin-bottom: 8px;">Sofre 50% a menos de efeitos do Haki do Rei de inimigos do mesmo nível;</li>
-                            <li style="margin-bottom: 8px;">Pequena chance narrativa de ter lampejos de Haki do Rei em momentos de grande risco.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Básico (5.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">Ignora 100% dos debuffs de ferimentos leves e médios e 50% dos debuffs de ferimentos graves;</li>
+                            <li class="sx101">Ao cair abaixo de 45% da Estamina ou Vida, recebe +25% de Resistência até o fim da cena;</li>
+                            <li class="sx101">Sofre 50% a menos de efeitos do Haki do Rei de inimigos do mesmo nível;</li>
+                            <li class="sx101">Pequena chance narrativa de ter lampejos de Haki do Rei em momentos de grande risco.</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Intermediário (10.000 pontos)</h4>
-                        <p style="margin-bottom: 15px;">Ao cair em 30% ou menos de Estamina ou Vida, ativa o Estado Inabalável por 2 turnos: +10% de Força ou Destreza e +10% de Resistência ou Velocidade. Continua lutando mesmo com 0 de Estamina.</p>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">Ao atingir esse estado, recebe +35% da Estamina total, que só pode ser usada para sobreviver — seja para fugir de uma batalha ou finalizar como último recurso. Após usar essa Estamina extra, o indivíduo fica exausto, incapaz de lutar por horas ou dias, dependendo do quanto se forçou.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Intermediário (15.000 pontos base)</h4>
+                        <p class="sx37">Ao cair em 30% ou menos de Estamina ou Vida, ativa o Estado Inabalável por 2 turnos: +10% de Força ou Destreza e +10% de Resistência ou Velocidade. Continua lutando mesmo com 0 de Estamina.</p>
+                        <ul class="sx115">
+                            <li class="sx101">Ao atingir esse estado, recebe +35% da Estamina total, que só pode ser usada para sobreviver — seja para fugir de uma batalha ou finalizar como último recurso. Após usar essa Estamina extra, o indivíduo fica exausto, incapaz de lutar por horas ou dias, dependendo do quanto se forçou.</li>
                         </ul>
                     </div>
 
-                    <div style="margin-bottom: 30px;">
-                        <h4 class="highlight-text" style="margin-bottom: 15px;">Nível Avançado (15.000 pontos)</h4>
-                        <ul style="margin-left: 40px;">
-                            <li style="margin-bottom: 8px;">O Estado Inabalável agora dura até 3 turnos mesmo com 0 de Estamina. Ao ativá-lo, uma onda de presença é liberada;</li>
-                            <li style="margin-bottom: 8px;">Resistência ao Haki do Rei: Apenas inimigos com +100% de superioridade conseguem derrubar o usuário pela pressão.</li>
+                    <div class="sx41">
+                        <h4 class="highlight-text sx37">Nível Avançado (25.000 pontos base)</h4>
+                        <ul class="sx115">
+                            <li class="sx101">O Estado Inabalável agora dura até 3 turnos mesmo com 0 de Estamina. Ao ativá-lo, uma onda de presença é liberada;</li>
+                            <li class="sx101">Resistência ao Haki do Rei: Apenas inimigos com +100% de superioridade conseguem derrubar o usuário pela pressão.</li>
                         </ul>
                     </div>
                 </div>

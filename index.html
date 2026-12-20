@@ -12,7 +12,7 @@
     <div id="sidebar-container"></div>
 
     <main class="main-content">
-        <img src="assets\imagens\Banner.png" alt="Banner do New Seas RPG" class="hero-image">
+        <img src="assets/imagens/Banner.png" alt="Banner do New Seas RPG" class="hero-image">
         
         <div class="content-wrapper">
             <section class="content-section text-center">
@@ -45,13 +45,13 @@
                 </ul>
             </section>
 
-            <section class="content-section" style="margin-top: 40px;">
-                <div style="background: var(--sidebar-bg); border: 2px solid var(--sidebar-border); border-radius: 12px; padding: 25px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
-                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
-                        <h3 style="font-family: 'Quantico', sans-serif; color: var(--accent-color); margin: 0;">SPAM DO RPG</h3>
-                        <button onclick="copiarTextoBox()" style="background: var(--accent-color); color: var(--sidebar-bg); border: none; padding: 8px 20px; border-radius: 6px; font-family: 'Quantico', sans-serif; font-weight: bold; font-size: 14px; cursor: pointer; transition: all 0.3s ease;">Copiar</button>
+            <section class="content-section sx401">
+                <div class="sx402">
+                    <div class="sx222">
+                        <h3 class="sx223">SPAM DO RPG</h3>
+                        <button id="btn-copiar-box" class="sx224">Copiar</button>
                     </div>
-                    <div id="caixa-texto-informativa" style="background: var(--bg-color); border-radius: 8px; padding: 20px; border: 1px solid var(--sidebar-border); font-family: 'Comfortaa', sans-serif; font-size: 15px; line-height: 1.8; color: var(--text-color); white-space: pre-wrap; word-wrap: break-word; min-height: 120px;">ﮩ٨ـﮩﮩ٨ــㅤ
+                    <div id="caixa-texto-informativa" class="sx225">ﮩ٨ـﮩﮩ٨ــㅤ
 
 
 
@@ -70,7 +70,7 @@
 ㅤ 𐚁ֽ̱֝👒⋆𝐒tαtus
 ㅤ┈ׁ─ֽ─ׁ─ Aberto, mı́nımo de 10 lınhαs por Cenα.
 ㅤ 𐚁ֽ̱֝👒⋆𝐓emάtıcα
-ㅤ┈ׁ─ֽ─ׁ─ fıcçα̃o, αçα̃o, αventurα, suspense, lıberdαde, αmızαde, romαnce, sonhos, perseverαnçα, etc.ㅤ
+ㅤ┈ׁ─ֽ─ׁ─ fıcçα̃o, αçα̃o, αventurα, suspense, lıberdαde, αmızαde, romαnce, sonhos, perseverαnçα e outros.ㅤ
     𐚁ֽ̱֝👒⋆𝐍úcleo
 ㅤ┈ׁ─ֽ─ׁ─ O ıncrı́vel mundo de one pıece αpós α morte do Reı dos pırαtαs.
 ㅤ 𐚁ֽ̱֝👒⋆Ḷı̈ṅḳ
@@ -118,49 +118,6 @@
     </main>
 
     <script src="assets/js/script.js"></script>
-    <script>
-        function copiarTextoBox() {
-            const div = document.getElementById('caixa-texto-informativa');
-            const texto = div.innerText || div.textContent;
-            if (!texto) return;
-            if (navigator.clipboard && window.isSecureContext) {
-                navigator.clipboard.writeText(texto).then(() => {
-                    const btn = document.querySelector('button[onclick="copiarTextoBox()"]');
-                    const original = btn.textContent;
-                    btn.textContent = '✅ Copiado!';
-                    btn.style.backgroundColor = '#4caf50';
-                    setTimeout(() => {
-                        btn.textContent = original;
-                        btn.style.backgroundColor = '';
-                    }, 1500);
-                }).catch(() => fallbackCopy(texto));
-            } else {
-                fallbackCopy(texto);
-            }
-        }
-
-        function fallbackCopy(texto) {
-            const textarea = document.createElement('textarea');
-            textarea.value = texto;
-            textarea.style.position = 'fixed';
-            textarea.style.top = '0';
-            textarea.style.left = '0';
-            textarea.style.opacity = '0';
-            document.body.appendChild(textarea);
-            textarea.select();
-            try {
-                document.execCommand('copy');
-                const btn = document.querySelector('button[onclick="copiarTextoBox()"]');
-                const original = btn.textContent;
-                btn.textContent = '✅ Copiado!';
-                btn.style.backgroundColor = '#4caf50';
-                setTimeout(() => {
-                    btn.textContent = original;
-                    btn.style.backgroundColor = '';
-                }, 1500);
-            } catch (err) {}
-            document.body.removeChild(textarea);
-        }
-    </script>
+    <script src="assets/js/index.js"></script>
 </body>
 </html>

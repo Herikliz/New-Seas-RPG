@@ -1,4 +1,3 @@
-// Injeção Global de Favicon
 (function injectFavicon() {
     const link = document.createElement('link');
     link.rel = 'icon';
@@ -7,120 +6,7 @@
     document.head.appendChild(link);
 })();
 
-// Injeção Global de Estilos
 (function injectGlobalStyles() {
-    const globalStyles = `
-/* ==========================================
-   ESTILOS GERAIS (Injetados via JS)
-   ========================================== */
-.bounty-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 30px; padding: 20px 15px; justify-items: center; }
-.bounty-card { background: var(--sidebar-bg); border: 2px solid var(--sidebar-border); border-radius: 12px; overflow: hidden; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease; width: 100%; max-width: 350px; }
-.bounty-card:hover { transform: translateY(-10px) scale(1.02); box-shadow: 0 15px 30px rgba(211, 47, 47, 0.3); border-color: var(--accent-color); }
-.bounty-image { width: 100%; aspect-ratio: 3184 / 4160; object-fit: cover; display: block; border-bottom: 2px solid var(--sidebar-border); }
-    .bounty-copy-icon { opacity: 0; cursor: pointer; transition: opacity 0.2s ease, color 0.2s ease; font-size: 16px; position: absolute; right: -25px; top: 50%; transform: translateY(-50%); }
-    .bounty-name:hover .bounty-copy-icon, .bounty-value:hover .bounty-copy-icon, .gallery-title:hover .bounty-copy-icon, .gallery-subtitle:hover .bounty-copy-icon { opacity: 1; }
-.bounty-info { padding: 15px; text-align: center; }
-.bounty-name { font-family: 'Quantico', sans-serif; font-size: 20px; color: var(--accent-color); margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.bounty-controls { text-align: center; margin-bottom: 20px; }
-.bounty-sort-select { padding: 10px 15px; border-radius: 8px; border: 1px solid var(--sidebar-border); background: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; font-size: 16px; outline: none; cursor: pointer; transition: all 0.3s ease; }
-.bounty-sort-select:focus { border-color: var(--accent-color); }
-.bounty-value { font-family: 'Quantico', sans-serif !important; font-size: 20px; color: red !important; margin: 10px 0 0 0; font-weight: bold; }
-
-
-/* ========================================== */
-.toggle-content { display: block; overflow: hidden; }
-.toggle-content.collapsed { display: none; }
-.toggle-icon { display: inline-block; font-size: 0.8em; vertical-align: middle; transition: transform 0.3s ease; margin-left: 10px; }
-.toggle-title { cursor: pointer; }
-.toggle-title.collapsed .toggle-icon { transform: rotate(-90deg); }
-.rank-box { border: 2px solid var(--sidebar-border); border-radius: var(--border-radius); padding: 30px; margin-bottom: 30px; background-color: var(--sidebar-bg); box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); }
-body.dark-mode .rank-box { box-shadow: 0 4px 15px rgba(156, 39, 176, 0.15); }
-.rank-title { padding-bottom: 10px; border-bottom: 1px solid var(--sidebar-border); font-size: 32px !important; text-align: center; color: var(--accent-color); margin-bottom: 25px; }
-.box-content { border-top: 1px dashed var(--sidebar-border); padding-top: 30px; margin-top: 30px; }
-.contador-textarea { background-color: var(--bg-color); color: var(--text-color); border: 2px solid var(--sidebar-border); border-radius: var(--border-radius); padding: 15px; width: 100%; font-size: 14px; box-sizing: border-box; font-family: 'Comfortaa', sans-serif; resize: vertical; text-align: justify; line-height: 1.6; transition: all 0.3s ease; }
-.contador-textarea:focus { outline: none; border-color: var(--accent-color); box-shadow: 0 0 8px rgba(0,0,0,0.2); }
-.stats-bar { display: flex; justify-content: space-between; align-items: center; font-size: 16px; font-weight: bold; background: var(--bg-color); padding: 15px; border-radius: var(--border-radius); border: 2px solid var(--sidebar-border); margin-top: 15px; }
-.btn-copiar-contador { width: 100%; margin-top: 20px; padding: 15px; font-size: 16px; cursor: pointer; border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--accent-color); border: 2px solid var(--accent-color); font-family: 'Quantico', sans-serif; transition: all 0.3s ease; }
-.btn-copiar-contador:hover { background-color: var(--accent-color); color: var(--sidebar-bg); }
-
-.wg-emblem { font-size: 80px; text-align: center; color: var(--accent-color); margin-bottom: 10px; line-height: 1; }
-.wg-subtitle { text-align: center; font-size: 18px; opacity: 0.8; margin-bottom: 30px; }
-.highlight-text { color: var(--accent-color); font-weight: bold; font-family: 'Quantico', sans-serif; font-size: 18px; }
-
-.sub-attr { margin-left: 40px; padding-left: 20px; border-left: 3px solid var(--accent-color); margin-top: 15px; margin-bottom: 25px; }
-.sub-attr h3 { color: var(--accent-color); font-family: 'Quantico', sans-serif; font-size: 24px; margin-bottom: 12px; }
-.info-box { background: var(--bg-color); border: 1px dashed var(--sidebar-border); padding: 20px; border-radius: var(--border-radius); text-align: center; box-shadow: inset 0 0 10px rgba(0,0,0,0.05); margin-top: 20px; margin-bottom: 25px; }
-.impel-image { width: 100%; max-width: 800px; height: auto; border-radius: 8px; margin: 15px auto 25px auto; display: block; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); border: 2px solid var(--sidebar-border); }
-.level-title { font-size: 32px; text-align: center; color: var(--accent-color); margin-bottom: 5px; text-transform: uppercase; cursor: pointer; }
-.verificador-box { background-color: rgba(0,0,0,0.05); border: 2px solid var(--sidebar-border); padding: 20px; border-radius: var(--border-radius); margin-bottom: 30px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
-body.dark-mode .verificador-box { background-color: rgba(0,0,0,0.2); box-shadow: 0 4px 10px rgba(0,0,0,0.3); }
-.verificador-title { font-family: 'Quantico', sans-serif; font-size: 20px; font-weight: bold; text-align: center; text-transform: uppercase; margin-bottom: 15px; border-bottom: 1px dashed var(--sidebar-border); padding-bottom: 10px; color: var(--accent-color); }
-.verificador-box textarea:disabled { background-color: rgba(0,0,0,0.1); color: #888; cursor: not-allowed; border-color: var(--sidebar-border); }
-.checkbox-group { display: flex; gap: 15px; margin-top: 5px; flex-wrap: wrap; }
-.checkbox-group label { font-family: 'Comfortaa', sans-serif; text-transform: none; font-weight: bold; font-size: 14px; display: flex; align-items: center; gap: 5px; cursor: pointer; }
-#resultado { margin-top: 15px; padding: 15px; border-radius: var(--border-radius); text-align: justify; line-height: 1.5; font-size: 14px; font-weight: bold; min-height: 50px; transition: all 0.3s ease; display: none; }
-#resultado.active { display: block; }
-.job-type-container { margin-bottom: 20px; padding: 15px; border: none; border-left: 4px solid var(--accent-color); background-color: rgba(0,0,0,0.02); border-radius: 0 8px 8px 0; }
-body.dark-mode .job-type-container { background-color: rgba(255,255,255,0.02); }
-.job-type-container h3 { color: var(--accent-color); margin-top: 0; font-family: 'Quantico', sans-serif; font-size: 18px; border-bottom: none; padding-bottom: 0; margin-bottom: 10px; }
-.job-type-container ul { margin-left: 20px; margin-top: 10px; }
-.job-type-container li { margin-bottom: 5px; }
-.calc-box { border: 2px solid var(--sidebar-border); border-radius: var(--border-radius); padding: 25px; margin-bottom: 30px; background-color: var(--sidebar-bg); box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); }
-body.dark-mode .calc-box { box-shadow: 0 4px 15px rgba(156, 39, 176, 0.15); }
-.calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 25px; }
-.info-box { background: var(--bg-color); border: 1px dashed var(--sidebar-border); padding: 15px; border-radius: var(--border-radius); text-align: center; font-size: 16px; margin-top: 20px; }
-.rank-info-label { font-weight: bold; color: var(--accent-color); display: block; width: 100%; font-family: 'Quantico', sans-serif; font-size: 18px; margin-top: 20px; margin-bottom: 10px; }
-.btn-toggle-nav { background: none; border: 1px solid var(--sidebar-border); color: var(--text-color); font-family: 'Comfortaa', sans-serif; font-size: 14px; padding: 8px 15px; cursor: pointer; border-radius: 4px; transition: all 0.3s ease; }
-.btn-toggle-nav:hover { background: var(--accent-color); color: var(--bg-color); border-color: var(--accent-color); }
-
-.admin-generator-box { background-color: var(--bg-color); border: 2px solid var(--sidebar-border); border-radius: var(--border-radius); padding: 20px; margin-top: 20px; }
-.admin-generator-box .input-group { margin-bottom: 20px; }
-.admin-generator-box label { display: block; margin-bottom: 8px; font-weight: bold; color: var(--accent-color); font-family: 'Quantico', sans-serif; }
-.admin-generator-box input[type="text"], .admin-generator-box select { width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; box-sizing: border-box; transition: all 0.3s ease; }
-.admin-generator-box input[type="text"]:focus, .admin-generator-box select:focus { outline: none; border-color: var(--accent-color); box-shadow: 0 0 8px rgba(0,0,0,0.2); }
-.admin-checkbox-group { display: flex; gap: 20px; margin-bottom: 20px; flex-wrap: wrap; }
-.admin-checkbox-group label { display: flex; align-items: center; font-weight: normal; cursor: pointer; color: var(--text-color); font-family: 'Comfortaa', sans-serif; }
-.admin-checkbox-group input[type="checkbox"], .admin-checkbox-group input[type="radio"] { margin-right: 8px; cursor: pointer; accent-color: var(--accent-color); }
-.output-container { background-color: var(--sidebar-bg); padding: 20px; border-radius: var(--border-radius); border: 1px solid var(--sidebar-border); margin-top: 20px; }
-.output-container pre { white-space: pre-wrap; word-wrap: break-word; font-family: monospace; color: var(--text-color); margin: 0; }
-
-.btn-admin { width: 100%; padding: 15px; background-color: var(--sidebar-bg); color: var(--accent-color); border: 2px solid var(--accent-color); border-radius: var(--border-radius); cursor: pointer; font-size: 16px; font-weight: bold; font-family: 'Quantico', sans-serif; transition: all 0.3s ease; margin-top: 15px; }
-.btn-admin:hover { background-color: var(--accent-color); color: var(--sidebar-bg); }
-.btn-clear-admin { width: 100%; padding: 15px; background-color: var(--sidebar-bg); color: #d32f2f; border: 2px solid #d32f2f; border-radius: var(--border-radius); cursor: pointer; margin-top: 15px; font-size: 16px; font-weight: bold; font-family: 'Quantico', sans-serif; transition: all 0.3s ease; }
-.btn-clear-admin:hover { background-color: #d32f2f; color: var(--sidebar-bg); }
-
-
-
-.calculator-box { margin-top: 15px; padding: 20px; background-color: rgba(103, 58, 183, 0.05); border: 1px solid var(--accent-color); border-radius: 8px; }
-.calculator-box h4 { color: var(--accent-color); margin-bottom: 15px; font-family: 'Quantico', sans-serif; }
-.calculator-box label { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; font-weight: bold; color: var(--text-color); font-family: 'Comfortaa', sans-serif; font-size: 16px; }
-.calculator-box input { margin-left: 10px; padding: 12px; border: 2px solid var(--sidebar-border); border-radius: 8px; background-color: var(--bg-color); color: var(--text-color); font-family: 'Quantico', sans-serif; font-size: 16px; width: 140px; outline: none; transition: all 0.3s ease; text-align: center; }
-.calculator-box input:focus { box-shadow: 0 0 8px var(--accent-color); }
-.math-box { background-color: rgba(103, 58, 183, 0.05); border-left: 4px solid var(--accent-color); padding: 15px; margin-top: 15px; border-radius: 4px; }
-.input-group { margin-bottom: 15px; }
-.input-group label { display: block; font-family: 'Quantico', sans-serif; font-weight: bold; color: var(--text-color); margin-bottom: 8px; }
-.input-group input, .input-group select { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid var(--sidebar-border); background-color: var(--bg-color); color: var(--text-color); font-size: 16px; font-family: 'Comfortaa', sans-serif; transition: all 0.3s ease; outline: none; }
-.input-group input:focus, .input-group select:focus { box-shadow: 0 0 8px var(--accent-color); }
-.calc-input-group { display: flex; flex-direction: column; }
-.calc-input-group label { color: var(--accent-color); font-weight: bold; margin-bottom: 8px; font-family: 'Quantico', sans-serif; }
-.calc-input-group input { padding: 12px; border-radius: 8px; border: 2px solid var(--sidebar-border); background: var(--sidebar-bg); color: inherit; font-family: 'Quantico', sans-serif; font-size: 16px; outline: none; transition: border-color 0.3s ease; }
-.calc-input-group input:focus { border-color: var(--accent-color); }
-.result-display { background-color: var(--sidebar-border); color: var(--bg-color); padding: 15px; border-radius: 8px; font-size: 20px; font-family: 'Quantico', sans-serif; text-align: center; margin-top: 20px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
-
-.btn-alternar-img { position: absolute; bottom: 8px; right: 8px; background: var(--sidebar-bg); color: var(--accent-color); border: 1px solid var(--accent-color); border-radius: 4px; padding: 4px 8px; cursor: pointer; font-size: 12px; font-family: 'Quantico', sans-serif; box-shadow: 0 2px 4px rgba(0,0,0,0.5); transition: all 0.3s ease; z-index: 10; }
-.btn-alternar-img:hover { background: var(--accent-color); color: var(--bg-color); }
-.gallery-img-container img.secundaria { display: none !important; }
-.map-container.show-coords .grid-cell::after { content: attr(data-coord); position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: rgba(255, 255, 255, 0.9); font-size: min(35cqw, 10px); font-weight: bold; font-family: 'Quantico', monospace; pointer-events: none; text-shadow: 1px 1px 1px #000, -1px -1px 1px #000, 1px -1px 1px #000, -1px 1px 1px #000; z-index: 2; }
-.grid-cell { position: relative; container-type: inline-size; }
-
-@media (max-width: 768px) { 
-    .stats-bar { flex-direction: column; gap: 10px; text-align: center; } 
-    .calc-grid { grid-template-columns: 1fr; }
-}
-`;
-    const styleEl = document.createElement('style');
-    styleEl.innerHTML = globalStyles;
-    document.head.appendChild(styleEl);
     document.addEventListener('DOMContentLoaded', () => {
         document.querySelectorAll('.bounty-value').forEach(el => {
             if (!el.textContent.includes('฿')) {
@@ -130,7 +16,6 @@ body.dark-mode .calc-box { box-shadow: 0 4px 15px rgba(156, 39, 176, 0.15); }
     });
 })();
 
-// Função Global de Cópia
 window.copiarTextoUniversal = function(texto) {
     return new Promise((resolve, reject) => {
         function fallbackCopy() {
@@ -170,36 +55,41 @@ window.copiarTextoUniversal = function(texto) {
         }
 
         if (navigator.clipboard && window.isSecureContext) {
-            window.copiarTextoUniversal(texto).then(resolve).catch(() => fallbackCopy());
+            navigator.clipboard.writeText(texto).then(resolve).catch(() => fallbackCopy());
         } else {
             fallbackCopy();
         }
     });
 };
 
-// Inicialização
+const paginasSemRetrairTudo = ['alcunhas.html', 'aparencias.html', 'criacao-de-personagem.html', 'emprestimos.html', 'escudos.html', 'extra-narrada.html', 'imperadores-dos-mares.html', 'index.html', 'jornais-promocionais.html', 'jornal.html', 'pirata.html', 'procurados.html', 'tripulacoes.html'];
+const paginaAtual = location.pathname.split('/').pop() || 'index.html';
+if (!paginasSemRetrairTudo.includes(paginaAtual) && !document.getElementById('toggle-all-btn')) {
+    const wrapperToggleAll = document.createElement('div');
+    wrapperToggleAll.className = 'toggle-all-wrapper';
+    wrapperToggleAll.innerHTML = '<button id="toggle-all-btn" class="copy-btn">Retrair Tudo</button>';
+    document.body.appendChild(wrapperToggleAll);
+}
+
 if (history.scrollRestoration) {
     history.scrollRestoration = 'manual';
 }
 window.scrollTo(0, 0);
 
-// Entrada direta sem senha: area-restrita.html#Ben10
-if ((window.location.pathname.endsWith('area-restrita.html') || window.location.pathname.includes('area-restrita')) && window.location.hash !== '#Ben10') {
+const ehFichaAdm = window.location.pathname.includes('ficha-adm');
+if ((window.location.pathname.endsWith('area-restrita.html') || window.location.pathname.includes('area-restrita') || ehFichaAdm) && window.location.hash !== '#Ben10') {
     const childNodes = Array.from(document.body.children);
     childNodes.forEach(child => child.style.display = 'none');
     const overlay = document.createElement('div');
     overlay.innerHTML = `
-        <style>
-            #senha-input::-ms-reveal { display: none !important; }
-        </style>
-        <div style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: #121212; z-index: 100000; display: flex; justify-content: center; align-items: center;">
-            <div style="background: var(--sidebar-bg); padding: 40px; border-radius: 8px; border: 2px solid var(--accent-color); text-align: center; box-shadow: 0 8px 16px rgba(0,0,0,0.8); max-width: 400px; width: 90%;">
-                <h2 style="color: var(--accent-color); font-family: 'Quantico', sans-serif; margin-bottom: 20px; font-size: 26px;">ACESSO RESTRITO</h2>
-                <div style="position: relative; margin-bottom: 20px; width: 100%;">
-                    <input type="password" id="senha-input" placeholder="Digite a senha..." autocomplete="new-password" style="width: 100%; padding: 12px 40px 12px 12px; border: 1px solid var(--sidebar-border); border-radius: 4px; background: rgba(0,0,0,0.5); color: #ffffff; font-family: 'Comfortaa', sans-serif; font-size: 16px; outline: none; text-align: center; box-sizing: border-box;">
-                    <button id="toggle-senha-btn" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); background: none; border: none; color: var(--text-color); cursor: pointer; font-size: 18px; padding: 0; outline: none;">👁️</button>
+        <div class="sx1">
+            <div class="sx2">
+                <h2 class="sx3">ACESSO RESTRITO</h2>
+                <div class="sx4">
+                    <input type="password" id="senha-input" placeholder="Digite a senha..." autocomplete="new-password" class="sx5">
+                    <button id="toggle-senha-btn" class="sx6">👁️</button>
                 </div>
-                <button id="senha-btn" style="background: var(--accent-color); color: #000000; border: none; padding: 12px 24px; font-family: 'Quantico', sans-serif; font-weight: bold; font-size: 18px; border-radius: 4px; cursor: pointer; width: 100%;">ENTRAR</button>
+                <button id="senha-btn" class="sx7">ENTRAR</button>
             </div>
         </div>
     `;
@@ -223,6 +113,7 @@ if ((window.location.pathname.endsWith('area-restrita.html') || window.location.
         }
         document.getElementById('senha-btn').addEventListener('click', () => {
             if (document.getElementById('senha-input').value === 'Ben10') {
+                if (ehFichaAdm) { window.location.href = 'ficha.html#Ben10'; return; }
                 overlay.remove();
                 childNodes.forEach(child => child.style.display = '');
             } else {
@@ -237,7 +128,6 @@ if ((window.location.pathname.endsWith('area-restrita.html') || window.location.
     }, 0);
 }
 
-// Temas
 const presetThemes = {
     claro: { bg: '#f0f8ff', text: '#2d3748', sidebar: '#ffffff', border: '#e2e8f0', link: '#4a5568', hoverBg: '#edf2f7', accent: '#d32f2f', btnText: '#ffffff', areaBg: '#ffffff', areaBorder: '#cbd5e0', subMenu: '#f8fafc' },
     escuro: { bg: '#121212', text: '#e0e0e0', sidebar: '#1e1e1e', border: '#333333', link: '#b0b0b0', hoverBg: '#2d3748', accent: '#f1c40f', btnText: '#121212', areaBg: '#1a1a1a', areaBorder: '#4a5568', subMenu: '#1a1a1a' },
@@ -251,7 +141,6 @@ const presetThemes = {
     ouro: { bg: '#000000', text: '#fef08a', sidebar: '#1a1a1a', border: '#ca8a04', link: '#fde047', hoverBg: '#333333', accent: '#eab308', btnText: '#000000', areaBg: '#000000', areaBorder: '#a16207', subMenu: '#1a1a1a' }
 };
 
-// Carregamento de Temas
 function applyTheme(themeObj) {
     const root = document.documentElement;
     root.style.setProperty('--bg-color', themeObj.bg);
@@ -281,7 +170,6 @@ function loadSavedTheme() {
 }
 loadSavedTheme();
 
-// Menu de Navegação
 document.addEventListener('DOMContentLoaded', function() {
     window.scrollTo(0, 0);
 
@@ -291,16 +179,16 @@ document.addEventListener('DOMContentLoaded', function() {
     <button id="sidebar-toggle" class="sidebar-toggle-btn">☰</button>
     <aside class="sidebar">
         <div class="logo-container">
-            <div class="logo-text"><a href="index.html" style="color: inherit; text-decoration: none;">New Seas OP</a></div>
+            <div class="logo-text"><a href="index.html" class="sx8">New Seas OP</a></div>
         </div>
-        <div class="search-container" style="padding: 10px 20px;">
-            <input type="text" id="menu-search" placeholder="Pesquisar no menu..." style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--sidebar-border); background: var(--bg-color); color: var(--text-color); font-family: 'Comfortaa', sans-serif; outline: none; transition: border-color 0.3s ease;">
+        <div class="search-container sx9">
+            <input type="text" id="menu-search" placeholder="Pesquisar no menu..." class="sx10">
         </div>
         <ul class="nav-links">
             <li>
                 <li>
                     <a href="index.html" class="toggle-btn">INÍCIO <span class="arrow">▼</span></a>
-                    <ul class="sub-menu" style="margin-left: 10px; background-color: rgba(0,0,0,0.05);">
+                    <ul class="sub-menu sx11">
                         <li><a href="como-jogar.html">COMO JOGAR O RPG?</a></li>
                     </ul>
                 </li>
@@ -311,34 +199,36 @@ document.addEventListener('DOMContentLoaded', function() {
                 <a href="criacao-de-personagem.html" class="toggle-btn">CRIAÇÃO DE PERSONAGEM <span class="arrow">▼</span></a>
                 <ul class="sub-menu">
                     <li><a href="aparencias.html">APARÊNCIAS</a></li>
+                    <li><a href="alcunhas.html">ALCUNHAS</a></li>
                     <li><a href="classes.html">CLASSES</a></li>
                     <li>
                         <a href="estilos-de-luta.html" class="toggle-btn">ESTILOS DE LUTA <span class="arrow">▼</span></a>
-                        <ul class="sub-menu" style="margin-left: 10px; background-color: rgba(0,0,0,0.05);">
+                        <ul class="sub-menu sx11">
                             <li><a href="tecnicas.html">TÉCNICAS</a></li>
                         </ul>
                     </li>
                     <li><a href="habilidades-unicas.html">HABILIDADES ÚNICAS</a></li>
                     <li><a href="linhagens.html">LINHAGENS</a></li>
                     <li><a href="racas.html">RAÇAS</a></li>
-                    <li><a href="https://herikliz.github.io/New-Seas-RPG-Ficha/" target="_blank">SALVAR FICHA</a></li>
+                    <li><a href="ficha.html">FICHA AUTOMÁTICA</a></li>
                 </ul>
             </li>
             <li>
-                <a href="#" class="toggle-btn">ORGANIZAÇÕES <span class="arrow">▼</span></a>
+                <a href="organizacoes.html" class="toggle-btn">ORGANIZAÇÕES <span class="arrow">▼</span></a>
                 <ul class="sub-menu">
                     <li><a href="governo-mundial.html">GOVERNO MUNDIAL</a></li>
                     <li><a href="marinha.html">MARINHA</a></li>
-                    <li><a href="pirata.html">PIRATA</a></li>
+                    <li><a href="pirata.html">PIRATA &amp; CAÇADOR DE RECOMPENSA</a></li>
                     <li><a href="vanguarda-popular-revolucionaria.html">VANGUARDA POPULAR REVOLUCIONÁRIA</a></li>
                     <li><a href="tripulacoes.html">TRIPULAÇÕES</a></li>
+                    <li><a href="emprestimos.html">EMPRÉSTIMOS</a></li>
                 </ul>
             </li>
             <li>
                 <a href="#" class="toggle-btn">FORÇA VITAL <span class="arrow">▼</span></a>
                 <ul class="sub-menu">
                     <li><a href="atributos.html">ATRIBUTOS</a></li>
-                    <li><a href="atributos-akuma-no-mi.html">AKUMA NO MI</a></li>
+                    <li><a href="atributos-akuma-no-mi.html">ATRIBUTOS DE AKUMA NO MI</a></li>
                     <li><a href="estamina.html">ESTAMINA</a></li>
                     <li><a href="haki.html">HAKI</a></li>
                 </ul>
@@ -377,7 +267,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <li><a href="loja-especial.html">LOJA ESPECIAL</a></li>
                     <li>
                         <a href="loja-de-ferreiros.html" class="toggle-btn">LOJA DE FERREIROS <span class="arrow">▼</span></a>
-                        <ul class="sub-menu" style="margin-left: 10px; background-color: rgba(0,0,0,0.05);">
+                        <ul class="sub-menu sx11">
                             <li><a href="escudos.html">ESCUDOS</a></li>
                         </ul>
                     </li>
@@ -385,7 +275,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <li><a href="loja-de-meitos.html">LOJA DE MEITŌS</a></li>
                     <li>
                         <a href="submundo.html" class="toggle-btn">SUBMUNDO <span class="arrow">▼</span></a>
-                        <ul class="sub-menu" style="margin-left: 10px; background-color: rgba(0,0,0,0.05);">
+                        <ul class="sub-menu sx11">
                             <li><a href="akuma-no-mi.html">AKUMA NO MI</a></li>
                         </ul>
                     </li>
@@ -412,8 +302,8 @@ document.addEventListener('DOMContentLoaded', function() {
                     <li><a href="criacao-de-meitos.html">CRIAÇÃO DE MEITŌS</a></li>
                     <li><a href="descoberta-de-artefatos.html">DESCOBERTA DE ARTEFATOS</a></li>
                     <li><a href="dominacoes.html">DOMINAÇÕES</a></li>
+                    <li><a href="medicos.html">FERIMENTOS E MEDICINA</a></li>
                     <li><a href="investimento.html">INVESTIMENTO</a></li>
-                    <li><a href="medicos.html">MÉDICOS</a></li>
                     <li><a href="sangue.html">SANGUE</a></li>
                 </ul>
             </li>
@@ -425,7 +315,8 @@ document.addEventListener('DOMContentLoaded', function() {
     const menuSearch = document.getElementById('menu-search');
     if (menuSearch) {
         menuSearch.addEventListener('input', function() {
-            const term = this.value.toLowerCase().trim();
+            const normalizar = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+            const term = normalizar(this.value).trim();
             const allListItems = document.querySelectorAll('.nav-links li');
 
             if (term === '') {
@@ -443,7 +334,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
             allListItems.forEach(li => {
                 const link = li.querySelector('a');
-                if (link && link.textContent.toLowerCase().includes(term)) {
+                if (link && normalizar(link.textContent).includes(term)) {
                     li.style.display = '';
                     
                     let parent = li.parentElement.closest('li');
@@ -463,7 +354,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const themeModalHTML = `
     <div id="theme-modal-overlay" class="theme-modal-overlay">
         <div class="theme-modal">
-            <h2 class="title-quantico" style="font-size: 20px; text-align: center; margin-bottom: 20px;">ESCOLHA SEU TEMA</h2>
+            <h2 class="title-quantico sx12">ESCOLHA SEU TEMA</h2>
             <div class="theme-btn-grid">
                 <button class="theme-btn" data-theme="claro">Claro</button>
                 <button class="theme-btn" data-theme="escuro">Escuro</button>
@@ -477,61 +368,61 @@ document.addEventListener('DOMContentLoaded', function() {
                 <button class="theme-btn" data-theme="ouro">Ouro</button>
             </div>
             <div class="custom-theme-section">
-                <h3 style="margin-bottom: 15px; font-size: 16px; text-align: center;">TEMA PERSONALIZADO</h3>
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px;">
+                <h3 class="sx13">TEMA PERSONALIZADO</h3>
+                <div class="sx14">
                     <div>
-                        <label style="display: block; margin-bottom: 5px; font-size: 14px; font-family: 'Comfortaa', sans-serif;">Cor de Fundo</label>
-                        <input type="color" id="custom-bg" value="#ffffff" style="width: 100%; height: 40px; padding: 0; border: 1px solid var(--sidebar-border); border-radius: 8px; cursor: pointer; background: none; box-sizing: border-box; outline: none;">
+                        <label class="sx15">Cor de Fundo</label>
+                        <input type="color" id="custom-bg" value="#ffffff" class="sx16">
                     </div>
                     <div>
-                        <label style="display: block; margin-bottom: 5px; font-size: 14px; font-family: 'Comfortaa', sans-serif;">Cor do Menu</label>
-                        <input type="color" id="custom-sidebar" value="#f8fafc" style="width: 100%; height: 40px; padding: 0; border: 1px solid var(--sidebar-border); border-radius: 8px; cursor: pointer; background: none; box-sizing: border-box; outline: none;">
+                        <label class="sx15">Cor do Menu</label>
+                        <input type="color" id="custom-sidebar" value="#f8fafc" class="sx16">
                     </div>
                     <div>
-                        <label style="display: block; margin-bottom: 5px; font-size: 14px; font-family: 'Comfortaa', sans-serif;">Cor do Texto</label>
-                        <input type="color" id="custom-text" value="#2d3748" style="width: 100%; height: 40px; padding: 0; border: 1px solid var(--sidebar-border); border-radius: 8px; cursor: pointer; background: none; box-sizing: border-box; outline: none;">
+                        <label class="sx15">Cor do Texto</label>
+                        <input type="color" id="custom-text" value="#2d3748" class="sx16">
                     </div>
                     <div>
-                        <label style="display: block; margin-bottom: 5px; font-size: 14px; font-family: 'Comfortaa', sans-serif;">Cor de Destaque</label>
-                        <input type="color" id="custom-accent" value="#d32f2f" style="width: 100%; height: 40px; padding: 0; border: 1px solid var(--sidebar-border); border-radius: 8px; cursor: pointer; background: none; box-sizing: border-box; outline: none;">
+                        <label class="sx15">Cor de Destaque</label>
+                        <input type="color" id="custom-accent" value="#d32f2f" class="sx16">
                     </div>
                     <div>
-                        <label style="display: block; margin-bottom: 5px; font-size: 14px; font-family: 'Comfortaa', sans-serif;">Cor das Bordas</label>
-                        <input type="color" id="custom-border" value="#e2e8f0" style="width: 100%; height: 40px; padding: 0; border: 1px solid var(--sidebar-border); border-radius: 8px; cursor: pointer; background: none; box-sizing: border-box; outline: none;">
+                        <label class="sx15">Cor das Bordas</label>
+                        <input type="color" id="custom-border" value="#e2e8f0" class="sx16">
                     </div>
                 </div>
-                <div style="margin-bottom: 10px;">
-                    <label style="display: flex; align-items: center; gap: 8px; font-size: 14px; font-family: 'Comfortaa', sans-serif; cursor: pointer;">
-                        <input type="checkbox" id="toggle-advanced-theme" style="accent-color: var(--accent-color); cursor: pointer;"> Personalização Avançada
+                <div class="sx17">
+                    <label class="sx18">
+                        <input type="checkbox" id="toggle-advanced-theme" class="sx19"> Personalização Avançada
                     </label>
                 </div>
                 <div id="advanced-theme-fields" style="display: none; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px;">
                     <div>
-                        <label style="display: block; margin-bottom: 5px; font-size: 14px; font-family: 'Comfortaa', sans-serif;">Cor do Link</label>
-                        <input type="color" id="custom-link" value="#2d3748" style="width: 100%; height: 40px; padding: 0; border: 1px solid var(--sidebar-border); border-radius: 8px; cursor: pointer; background: none; box-sizing: border-box; outline: none;">
+                        <label class="sx15">Cor do Link</label>
+                        <input type="color" id="custom-link" value="#2d3748" class="sx16">
                     </div>
                     <div>
-                        <label style="display: block; margin-bottom: 5px; font-size: 14px; font-family: 'Comfortaa', sans-serif;">Fundo de Hover</label>
-                        <input type="color" id="custom-hoverBg" value="#e2e8f0" style="width: 100%; height: 40px; padding: 0; border: 1px solid var(--sidebar-border); border-radius: 8px; cursor: pointer; background: none; box-sizing: border-box; outline: none;">
+                        <label class="sx15">Fundo de Hover</label>
+                        <input type="color" id="custom-hoverBg" value="#e2e8f0" class="sx16">
                     </div>
                     <div>
-                        <label style="display: block; margin-bottom: 5px; font-size: 14px; font-family: 'Comfortaa', sans-serif;">Texto do Botão</label>
-                        <input type="color" id="custom-btnText" value="#ffffff" style="width: 100%; height: 40px; padding: 0; border: 1px solid var(--sidebar-border); border-radius: 8px; cursor: pointer; background: none; box-sizing: border-box; outline: none;">
+                        <label class="sx15">Texto do Botão</label>
+                        <input type="color" id="custom-btnText" value="#ffffff" class="sx16">
                     </div>
                     <div>
-                        <label style="display: block; margin-bottom: 5px; font-size: 14px; font-family: 'Comfortaa', sans-serif;">Fundo da Área</label>
-                        <input type="color" id="custom-areaBg" value="#ffffff" style="width: 100%; height: 40px; padding: 0; border: 1px solid var(--sidebar-border); border-radius: 8px; cursor: pointer; background: none; box-sizing: border-box; outline: none;">
+                        <label class="sx15">Fundo da Área</label>
+                        <input type="color" id="custom-areaBg" value="#ffffff" class="sx16">
                     </div>
                     <div>
-                        <label style="display: block; margin-bottom: 5px; font-size: 14px; font-family: 'Comfortaa', sans-serif;">Borda da Área</label>
-                        <input type="color" id="custom-areaBorder" value="#e2e8f0" style="width: 100%; height: 40px; padding: 0; border: 1px solid var(--sidebar-border); border-radius: 8px; cursor: pointer; background: none; box-sizing: border-box; outline: none;">
+                        <label class="sx15">Borda da Área</label>
+                        <input type="color" id="custom-areaBorder" value="#e2e8f0" class="sx16">
                     </div>
                     <div>
-                        <label style="display: block; margin-bottom: 5px; font-size: 14px; font-family: 'Comfortaa', sans-serif;">Submenu</label>
-                        <input type="color" id="custom-subMenu" value="#f8fafc" style="width: 100%; height: 40px; padding: 0; border: 1px solid var(--sidebar-border); border-radius: 8px; cursor: pointer; background: none; box-sizing: border-box; outline: none;">
+                        <label class="sx15">Submenu</label>
+                        <input type="color" id="custom-subMenu" value="#f8fafc" class="sx16">
                     </div>
                 </div>
-                <button id="apply-custom-theme" class="theme-btn" style="width: 100%; margin-top: 5px; border-color: var(--accent-color);">Aplicar Personalizado</button>
+                <button id="apply-custom-theme" class="theme-btn sx20">Aplicar Personalizado</button>
             </div>
             <button id="close-theme-modal" class="close-modal-btn">Fechar</button>
         </div>
@@ -671,7 +562,6 @@ document.addEventListener('DOMContentLoaded', function() {
     allLinks.forEach(link => {
         link.addEventListener('click', function(e) {
             const href = this.getAttribute('href');
-            const pageName = this.textContent.replace('▼', '').trim();
             const isIndexFile = window.location.pathname.endsWith('index.html') || window.location.pathname.endsWith('/') || window.location.pathname === '';
             const isCriacaoFile = window.location.pathname.endsWith('criacao-de-personagem.html');
 
@@ -689,35 +579,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 document.querySelectorAll('.nav-links a').forEach(l => l.classList.remove('active'));
                 this.classList.add('active');
 
-                const existingDynamic = document.getElementById('dynamic-page-content');
-                if (existingDynamic) {
-                    existingDynamic.remove();
-                }
-
-                if ((pageName === 'INÍCIO' && isIndexFile) || (pageName === 'CRIAÇÃO DE PERSONAGEM' && isCriacaoFile)) {
-                    originalElements.forEach(el => el.style.display = '');
-                } else {
-                    originalElements.forEach(el => {
-                        if (el.tagName !== 'SCRIPT') {
-                            el.style.display = 'none';
-                        }
-                    });
-
-                    const dynamicWrapper = document.createElement('div');
-                    dynamicWrapper.id = 'dynamic-page-content';
-                    dynamicWrapper.className = 'content-wrapper';
-
-                    const section = document.createElement('section');
-                    section.className = 'content-section text-center';
-
-                    const title = document.createElement('h1');
-                    title.className = 'title-quantico';
-                    title.textContent = pageName;
-
-                    section.appendChild(title);
-                    dynamicWrapper.appendChild(section);
-                    mainContent.appendChild(dynamicWrapper);
-                }
+                originalElements.forEach(el => el.style.display = '');
             }
         });
     });
@@ -737,9 +599,9 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-// Funções Auxiliares para Cálculos
 function formatCalcInput(inputField) {
     if (inputField.tagName.toLowerCase() !== 'input' || inputField.type !== 'text') return;
+    if (inputField.classList.contains('percent-input')) return;
     let val = inputField.value.replace(/\D/g, '');
     if (val === '') {
         inputField.value = '';
@@ -749,7 +611,6 @@ function formatCalcInput(inputField) {
     inputField.value = num.toLocaleString('pt-BR');
 }
 
-// Cálculo de Atributos
 function getCalcVal(elementId) {
     let el = document.getElementById(elementId);
     if (!el) return 0;
@@ -786,7 +647,7 @@ function runAtributosCalc() {
     if (diffLabel && statusLabel) {
         if (esqDef === 0 && esqAtk === 0) {
             diffLabel.innerText = "0%";
-            diffLabel.style.color = "#ffeb3b";
+            diffLabel.style.color = "var(--text-color)";
             statusLabel.innerText = "Igualdade ou Valores Parelhos. Combate equilibrado. A esquiva é plenamente possível de forma coerente.";
         } else if (esqDef === 0 && esqAtk > 0) {
             diffLabel.innerText = "∞ (Incalculável)";
@@ -860,6 +721,8 @@ function runAtributosCalc() {
         let outProjVel = document.getElementById('out-proj-vel');
         let outProjDist = document.getElementById('out-proj-dist');
         if (outProjVel) outProjVel.innerText = pVel.toLocaleString('pt-BR');
+        let outProjVelUn = document.getElementById('out-proj-vel-un');
+        if (outProjVelUn) outProjVelUn.innerText = pVel === 1 ? 'ponto' : 'pontos';
         if (outProjDist) outProjDist.innerText = pDist.toLocaleString('pt-BR');
     }
     
@@ -900,7 +763,6 @@ function runAtributosCalc() {
     }
 }
 
-// Cálculo de Estamina
 function runEstaminaCalc() {
     if (!document.getElementById('calc-res')) return;
 
@@ -932,6 +794,7 @@ function runEstaminaCalc() {
     if (selArm) {
         if (selArm.value === 'invisivel') percHaki += 5;
         else if (selArm.value === 'visivel') percHaki += 10;
+        else if (selArm.value === 'imbuicao') percHaki += 15;
         else if (selArm.value === 'emissao') percHaki += 25;
         else if (selArm.value === 'avancado') percHaki += 50;
         else if (selArm.value === 'fullbody') percHaki += 75;
@@ -1013,76 +876,6 @@ document.addEventListener('DOMContentLoaded', () => {
     runEstaminaCalc();
 });
 
-// Sistema de Cenas
-function updateSceneStats(textarea) {
-    if (!textarea) return;
-    let sceneTxt = textarea.value;
-    let sChars = sceneTxt.length;
-    let sParas = sceneTxt.trim() === "" ? 0 : sceneTxt.split(/\n+/).filter(p => p.trim().length > 0).length;
-    
-    let wrapper = textarea.closest('.box-content');
-    if(!wrapper) return;
-
-    let minChars = parseInt(textarea.getAttribute('data-min-chars')) || 12000;
-    
-    let charsEl = wrapper.querySelector('.scene-chars');
-    let parasEl = wrapper.querySelector('.scene-paras');
-    let statusEl = wrapper.querySelector('.scene-status');
-    
-    if(charsEl) charsEl.textContent = sChars.toLocaleString('pt-BR');
-    if(parasEl) parasEl.textContent = sParas.toLocaleString('pt-BR');
-    
-    if(statusEl) {
-        if (sChars >= minChars) { 
-            statusEl.textContent = `(✔️ Alcançou o mínimo de ${minChars.toLocaleString('pt-BR')})`; 
-            statusEl.style.color = "#4caf50"; 
-        } else { 
-            let faltam = minChars - sChars;
-            statusEl.textContent = `(❌ Faltam ${faltam.toLocaleString('pt-BR')})`; 
-            statusEl.style.color = "#f44336"; 
-        }
-    }
-}
-
-document.addEventListener('DOMContentLoaded', () => {
-    const textareas = document.querySelectorAll('.contador-textarea');
-    textareas.forEach(ta => {
-        ta.addEventListener('input', function() {
-            updateSceneStats(this);
-        });
-        updateSceneStats(ta);
-    });
-
-    document.querySelectorAll('.btn-copiar-contador').forEach(btn => {
-        btn.addEventListener('click', function() {
-            let wrapper = this.closest('.box-content');
-            if(!wrapper) return;
-            let textarea = wrapper.querySelector('textarea');
-            if (!textarea || !textarea.value) return;
-            
-            if (this.dataset.copying) return;
-            this.dataset.copying = "true";
-            window.copiarTextoUniversal(textarea.value).then(() => {
-                let originalText = this.textContent;
-                let originalBg = this.style.backgroundColor;
-                let originalColor = this.style.color;
-
-                this.textContent = "Texto Copiado!";
-                this.style.backgroundColor = "#4caf50";
-                this.style.color = "#fff";
-                
-                setTimeout(() => {
-                    this.textContent = originalText;
-                    this.style.backgroundColor = originalBg;
-                    this.style.color = originalColor;
-                    delete this.dataset.copying;
-                }, 1000);
-            });
-        });
-    });
-});
-
-// Sistema de Trabalho
 function formatarEVerificar(el) {
     let valor = el.value.replace(/\D/g, "");
     el.value = valor.replace(/\B(?=(\d{3})+(?!\d))/g, ".");
@@ -1110,7 +903,7 @@ function verificarTrabalho() {
             resultadoEl.style.backgroundColor = "rgba(220, 53, 69, 0.1)";
             resultadoEl.style.border = "1px dashed var(--danger)";
             resultadoEl.style.color = "var(--danger)";
-            resultadoEl.innerHTML = "Você tem " + pontos.toLocaleString('pt-BR') + " " + palavraPonto + " de acordo com o que foi preenchido, não tem como ter feito o Trabalho Tipo " + feito + ", porque é necessário ter no mínimo " + reqPontosFormatados[feito] + " pontos pra fazer ele.";
+            resultadoEl.innerHTML = "Você tem " + pontos.toLocaleString('pt-BR') + " " + palavraPonto + " de acordo com o que foi preenchido, não tem como ter feito o Trabalho Tipo " + feito + ", porque é necessário ter no mínimo " + reqPontosFormatados[feito] + " pontos para fazê-lo.";
             resultadoEl.classList.add("active");
             if (textarea) {
                 textarea.disabled = true;
@@ -1168,7 +961,7 @@ function updateTextareaStats(textarea) {
     let sChars = sceneTxt.length;
     let sParas = sceneTxt.trim() === "" ? 0 : sceneTxt.split(/\n+/).filter(p => p.trim().length > 0).length;
     
-    let minC = parseInt(textarea.getAttribute('data-min-chars')) || 0;
+    let minC = parseInt(textarea.getAttribute('data-min-chars')) || (textarea.classList.contains('contador-textarea') ? 12000 : 0);
 
     const tipoDesejadoEl = document.getElementById('tipo-desejado');
     if (tipoDesejadoEl && textarea.id === 'info-sceneText') {
@@ -1176,23 +969,6 @@ function updateTextareaStats(textarea) {
         minC = typeMin[tipoDesejadoEl.value] || minC;
     }
 
-    const geoMarDestinoEl = document.getElementById('geo-mar-destino');
-    const geoIsNavegadorEl = document.getElementById('geo-is-navegador');
-    if (geoMarDestinoEl && geoIsNavegadorEl && textarea.id === 'geo-sceneText') {
-        let minCharsGeo = 1200;
-        let mar = geoMarDestinoEl.value;
-        let nav = geoIsNavegadorEl.value;
-        
-        if (mar === 'blues') {
-            minCharsGeo = nav === 'sim' ? 720 : 1200;
-        } else if (mar === 'paraiso') {
-            minCharsGeo = nav === 'sim' ? 1440 : 2400;
-        } else if (mar === 'novomundo') {
-            minCharsGeo = nav === 'sim' ? 2400 : 3600;
-        }
-        minC = minCharsGeo;
-    }
-    
     let charsEl = wrapper.querySelector('.scene-chars');
     let parasEl = wrapper.querySelector('.scene-paras');
     let statusEl = wrapper.querySelector('.scene-status');
@@ -1225,13 +1001,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
         
         updateTextareaStats(ta);
-    });
-
-    document.querySelectorAll('.auto-calc-geo').forEach(select => {
-        select.addEventListener('change', () => {
-            let textarea = document.getElementById('geo-sceneText');
-            if (textarea) updateTextareaStats(textarea);
-        });
     });
 
     document.querySelectorAll('.btn-copiar-contador').forEach(btn => {
@@ -1268,7 +1037,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 });
 
-// Geografia e Navegação
 const mapGrids = document.querySelectorAll('.grid-overlay');
 if (mapGrids.length > 0) {
     const calcContainer = document.getElementById('calculadora-rota-container');
@@ -1290,22 +1058,28 @@ if (mapGrids.length > 0) {
             <input type="number" id="tempo-custom" placeholder="Horas por quadrado" min="1" style="display: none; margin-top: 10px; width: 100%; padding: 10px; border-radius: var(--border-radius); border: 1px solid var(--sidebar-border); background: var(--bg-color); color: var(--text-color); font-family: 'Comfortaa', sans-serif; box-sizing: border-box;">
         </div>
 
-        <div class="input-group checkbox-group" id="timoneiro-container" style="display: flex; align-items: center; gap: 8px;">
-            <input type="checkbox" id="timoneiro" style="width: auto; height: auto; padding: 0; margin: 0; cursor: pointer;">
-            <span style="font-family: 'Comfortaa', sans-serif; font-size: 14px; font-weight: bold; color: var(--text-color); cursor: default;">Com Timoneiro (-50% tempo)</span>
+        <div class="input-group" id="navegador-container">
+            <label>Redução de Tempo do Navegador</label>
+            <select id="navegador-reducao">
+                <option value="0" selected>Sem redução</option>
+                <option value="2">Marujo, Nível 1 (-2 horas)</option>
+                <option value="3">Timoneiro, Nível 3 (-3 horas)</option>
+                <option value="5">Capitão dos Ventos, Nível 4 (-5 horas)</option>
+                <option value="6">Navegador, Nível 5 (-6 horas)</option>
+            </select>
         </div>
 
-        <button id="btn-vale-nav" class="btn-toggle-nav" data-status="nao" style="width: 100%; margin-bottom: 10px;">Usar Vale Navegação</button>
+        <button id="btn-vale-nav" class="btn-toggle-nav sx21" data-status="nao">Usar Vale Navegação</button>
         <div id="vale-nav-container" style="display: none; margin-bottom: 10px; padding: 10px; border: 1px dashed var(--sidebar-border); border-radius: 8px;">
-            <label style="display: block; font-family: 'Quantico', sans-serif; font-size: 14px; color: var(--text-color); margin-bottom: 5px;">Quantidade de Vales</label>
-            <input type="number" id="qtd-vales" value="1" min="1" style="width: 100%; padding: 8px; border-radius: 8px; border: 1px solid var(--sidebar-border); background: var(--bg-color); color: var(--text-color); font-family: 'Comfortaa', sans-serif; box-sizing: border-box; margin-bottom: 10px;">
-            <div id="vales-selects-container" style="display: flex; flex-direction: column; gap: 8px;"></div>
+            <label class="sx22">Quantidade de Vales</label>
+            <input type="number" id="qtd-vales" value="1" min="1" class="sx23">
+            <div id="vales-selects-container" class="sx24"></div>
         </div>
 
         <div class="resultado-nav" id="resultadoTexto">Tempo Total: 0h</div>
 
-        <button class="btn-copy-relatorio" onclick="copiarRelatorio(this)">Copiar Relatório</button>
-        <button class="btn-clear" onclick="limparQuadrados()">Limpar Quadrados</button>
+        <button class="btn-copy-relatorio">Copiar Relatório</button>
+        <button class="btn-clear">Limpar Quadrados</button>
     </div>
         `;
     }
@@ -1520,8 +1294,8 @@ if (mapGrids.length > 0) {
             });
     }
     const tempoCustomInput = document.getElementById('tempo-custom');
-    const checkboxTimoneiro = document.getElementById('timoneiro');
-    const timoneiroContainer = document.getElementById('timoneiro-container');
+    const selectReducao = document.getElementById('navegador-reducao');
+    const navegadorContainer = document.getElementById('navegador-container');
     const resultadoTexto = document.getElementById('resultadoTexto');
     const cols = 21;
     const rows = 14;
@@ -1733,7 +1507,7 @@ if (mapGrids.length > 0) {
         const btnCoords = document.createElement('button');
         btnCoords.className = 'btn-toggle-nav';
         btnCoords.innerHTML = '📍Mostrar Coordenadas';
-        btnCoords.style.cssText = 'background: var(--sidebar-bg); border-color: var(--accent-color); color: var(--accent-color); font-weight: bold; cursor: pointer; padding: 4px 8px; font-size: 12px; margin-left: 5px;';
+        btnCoords.classList.add('sx86');
         
         btnCoords.onclick = function() {
             container.classList.toggle('show-coords');
@@ -1785,7 +1559,7 @@ if (mapGrids.length > 0) {
                 if (!badge) {
                     badge = document.createElement('span');
                     badge.className = 'cell-badge';
-                    badge.style.cssText = 'position: absolute; top: 0; right: 0; background: #d32f2f; color: #fff; font-size: min(45cqw, 12px); font-weight: bold; display: flex; align-items: center; justify-content: center; width: min(60%, 20px); height: min(60%, 20px); border-radius: 50%; z-index: 5; pointer-events: none; font-family: sans-serif; line-height: 1; box-shadow: 0 1px 3px rgba(0,0,0,0.5);';
+                    badge.classList.add('sx87');
                     cell.appendChild(badge);
                 }
                 badge.textContent = count;
@@ -1896,6 +1670,16 @@ if (mapGrids.length > 0) {
         }
     });
 
+    const niveisReducao = [2, 3, 5, 6];
+
+    function reducaoAplicavel(horasTotais, reducao) {
+        for (let i = niveisReducao.length - 1; i >= 0; i--) {
+            const nivel = niveisReducao[i];
+            if (nivel <= reducao && horasTotais >= nivel * 2) return nivel;
+        }
+        return 0;
+    }
+
     function calcularTempo() {
         window.calcularTempoObj = calcularTempo;
 
@@ -1913,10 +1697,10 @@ if (mapGrids.length > 0) {
         }
 
         if (isIndividual) {
-            timoneiroContainer.style.display = 'none';
-            checkboxTimoneiro.checked = false;
+            navegadorContainer.style.display = 'none';
+            selectReducao.value = '0';
         } else {
-            timoneiroContainer.style.display = 'flex';
+            navegadorContainer.style.display = '';
         }
 
         let ignoredSeas = [];
@@ -1972,9 +1756,9 @@ if (mapGrids.length > 0) {
 
             let horasTotais = squaresToCount * tempoPorQuadrado;
             
-            if (checkboxTimoneiro.checked) {
-                horasTotais = horasTotais / 2;
-            }
+            const reducao = parseInt(selectReducao.value, 10) || 0;
+            const reducaoAplicada = isIndividual ? 0 : reducaoAplicavel(horasTotais, reducao);
+            horasTotais -= reducaoAplicada;
 
             const agora = new Date();
             const dataChegada = new Date(agora.getTime() + (horasTotais * 60 * 60 * 1000));
@@ -1993,16 +1777,17 @@ if (mapGrids.length > 0) {
             const minuto = String(dataChegada.getMinutes()).padStart(2, '0');
             const stringChegada = `${hora}h${minuto} do dia ${dia}/${mes}/${ano}`;
 
-            const estaminaTotal = (quadrados * 2000).toLocaleString('pt-BR');
+            const estaminaTotal = (Math.max(quadrados - 1, 0) * 2000).toLocaleString('pt-BR');
             let nomeBarco = selectBarco.options[selectBarco.selectedIndex] ? selectBarco.options[selectBarco.selectedIndex].text : '';
             
             if (selectBarco.value === 'custom') {
                 nomeBarco = `Personalizado (${tempoPorQuadrado}h/q)`;
             }
 
+            const papeisNav = { 2: "Marujo", 3: "Timoneiro", 5: "Capitão dos Ventos", 6: "Navegador" };
             let papel = "Navegador";
-            if (!isIndividual && checkboxTimoneiro.checked) {
-                papel = "Timoneiro";
+            if (!isIndividual && papeisNav[reducao]) {
+                papel = papeisNav[reducao];
             }
 
             let nomeLocalInicio = "Alto-Mar";
@@ -2014,17 +1799,17 @@ if (mapGrids.length > 0) {
                 nomeLocalFim = window.obterNomeLocal(lastCell.dataset.group, lastCell.dataset.index, lastCell.dataset.coord);
             }
 
-            let relatorioVisual = `<div style="text-align: left; font-size: 14px; font-family: 'Comfortaa', sans-serif; line-height: 1.6; white-space: pre-wrap;">`;
+            let relatorioVisual = `<div class="sx25">`;
             relatorioVisual += `*Saindo de:* ${nomeLocalInicio} [${stringSaida}]\n`;
             relatorioVisual += `*Destino Final:* ${nomeLocalFim} [${stringChegada}]\n`;
             
             if (ignoredSeas.length > 0) {
                 let orderedIgnoredSeas = window.getMaresNaRota().filter(mar => ignoredSeas.includes(mar));
                 if (orderedIgnoredSeas.length === 1) {
-                    relatorioVisual += `\n<span style="color: #4caf50;">*Detalhe:* Vale Navegação usado no [${orderedIgnoredSeas[0]}]</span>\n`;
+                    relatorioVisual += `\n<span class="sx26">*Detalhe:* Vale Navegação usado no [${orderedIgnoredSeas[0]}]</span>\n`;
                 } else if (orderedIgnoredSeas.length > 1) {
                     let lastSea = orderedIgnoredSeas.pop();
-                    relatorioVisual += `\n<span style="color: #4caf50;">*Detalhe:* Vales Navegação usados no [${orderedIgnoredSeas.join('], [')}] e [${lastSea}]</span>\n`;
+                    relatorioVisual += `\n<span class="sx26">*Detalhe:* Vales Navegação usados no [${orderedIgnoredSeas.join('], [')}] e [${lastSea}]</span>\n`;
                 }
             }
             
@@ -2036,11 +1821,19 @@ if (mapGrids.length > 0) {
             
             relatorioVisual += `*${papel}:* \n`;
             relatorioVisual += `*Tripulantes:* \n`;
+            if (!isIndividual && reducao > 0 && reducaoAplicada !== reducao) {
+                const exigencia = `A viagem precisa ter no mínimo ${reducao * 2} horas`;
+                if (reducaoAplicada > 0) {
+                    relatorioVisual += `\n<span class="sx27">*Atenção:* redução de ${reducao} horas não aplicada. ${exigencia}. Foi aplicada a redução de ${reducaoAplicada} ${reducaoAplicada === 1 ? 'hora' : 'horas'} (${papeisNav[reducaoAplicada]}).</span>\n`;
+                } else {
+                    relatorioVisual += `\n<span class="sx27">*Atenção:* redução de ${reducao} horas não aplicada. ${exigencia}.</span>\n`;
+                }
+            }
             relatorioVisual += `</div>`;
 
             resultadoTexto.innerHTML = relatorioVisual;
         } else {
-            resultadoTexto.innerHTML = `<div style="text-align: center; font-size: 14px; font-family: 'Comfortaa', sans-serif;">Tempo Total: 0h (Você está parado)</div>`;
+            resultadoTexto.innerHTML = `<div class="sx28">Tempo Total: 0h (Você está parado)</div>`;
         }
     }
 
@@ -2119,9 +1912,8 @@ if (mapGrids.length > 0) {
         });
 
         let horasTotais = squaresToCount * tempoPorQuadrado;
-        if (!isIndividual && checkboxTimoneiro.checked) {
-            horasTotais = horasTotais / 2;
-        }
+        const reducao = parseInt(selectReducao.value, 10) || 0;
+        horasTotais -= isIndividual ? 0 : reducaoAplicavel(horasTotais, reducao);
 
         const agora = new Date();
         const dataChegada = new Date(agora.getTime() + (horasTotais * 60 * 60 * 1000));
@@ -2140,15 +1932,16 @@ if (mapGrids.length > 0) {
         const minuto = String(dataChegada.getMinutes()).padStart(2, '0');
         const stringChegada = `${hora}h${minuto} do dia ${dia}/${mes}/${ano}`;
 
-        const estaminaTotal = (quadrados * 2000).toLocaleString('pt-BR');
+        const estaminaTotal = (Math.max(quadrados - 1, 0) * 2000).toLocaleString('pt-BR');
         let nomeBarco = selectBarco.options[selectBarco.selectedIndex].text;
         if (selectBarco.value === 'custom') {
             nomeBarco = `Personalizado (${tempoPorQuadrado}h/q)`;
         }
 
+        const papeisNav = { 2: "Marujo", 3: "Timoneiro", 5: "Capitão dos Ventos", 6: "Navegador" };
         let papel = "Navegador";
-        if (!isIndividual && checkboxTimoneiro.checked) {
-            papel = "Timoneiro";
+        if (!isIndividual && papeisNav[reducao]) {
+            papel = papeisNav[reducao];
         }
 
         let nomeLocalInicio = "Alto-Mar";
@@ -2357,10 +2150,9 @@ if (mapGrids.length > 0) {
     if (tempoCustomInput) {
         tempoCustomInput.addEventListener('input', calcularTempo);
     }
-    checkboxTimoneiro.addEventListener('change', calcularTempo);
+    selectReducao.addEventListener('change', calcularTempo);
 }
 
-// Geo Writer
 function updateGeoWriterStats(box) {
     if (!box) return;
     let textarea = box.querySelector('textarea');
@@ -2495,32 +2287,32 @@ document.addEventListener('DOMContentLoaded', () => {
             "Calm Belt": []
         };
 
+        function atualizarLabels40kCacada() {
+            let isBlues = false;
+            const containerProcurados = document.getElementById('container-procurados');
+            if (containerProcurados) {
+                const rows = containerProcurados.querySelectorAll('.procurado-row');
+                rows.forEach(r => {
+                    const sel = r.querySelector('.select-procurado');
+                    if (sel && sel.value !== '' && sel.value !== 'manual') {
+                        const opt = sel.options[sel.selectedIndex];
+                        if (opt && opt.parentElement && opt.parentElement.label && opt.parentElement.label.includes('Blue')) {
+                            isBlues = true;
+                        }
+                    }
+                });
+            }
+            const text = isBlues ? "Tem 20.000 pontos ou mais?" : "Tem 40.000 pontos ou mais?";
+            const containerJogadoresCacada = document.getElementById('container-jogadores-cacada');
+            if (containerJogadoresCacada) {
+                containerJogadoresCacada.querySelectorAll('.lbl-40k-cacada').forEach(lbl => lbl.textContent = text);
+            }
+        }
+
         function atualizarEventosProcurado(row) {
             const select = row.querySelector('.select-procurado');
             const inputManual = row.querySelector('.input-procurado-manual');
             const inputValor = row.querySelector('.input-valor-manual');
-
-            function atualizarLabels40kCacada() {
-                let isBlues = false;
-                const containerProcurados = document.getElementById('container-procurados');
-                if (containerProcurados) {
-                    const rows = containerProcurados.querySelectorAll('.procurado-row');
-                    rows.forEach(r => {
-                        const sel = r.querySelector('.select-procurado');
-                        if (sel && sel.value !== '' && sel.value !== 'manual') {
-                            const opt = sel.options[sel.selectedIndex];
-                            if (opt && opt.parentElement && opt.parentElement.label && opt.parentElement.label.includes('Blue')) {
-                                isBlues = true;
-                            }
-                        }
-                    });
-                }
-                const text = isBlues ? "Tem 20.000 pontos ou mais?" : "Tem 40.000 pontos ou mais?";
-                const containerJogadoresCacada = document.getElementById('container-jogadores-cacada');
-                if (containerJogadoresCacada) {
-                    containerJogadoresCacada.querySelectorAll('.lbl-40k-cacada').forEach(lbl => lbl.textContent = text);
-                }
-            }
 
             select.addEventListener('change', function() {
                 if (this.value === 'manual') {
@@ -2598,6 +2390,16 @@ document.addEventListener('DOMContentLoaded', () => {
             select.appendChild(optionManual);
         }
 
+        function atualizarLabelsCacada() {
+            const qtdP = containerProcurados.querySelectorAll('.procurado-row').length;
+            const labelP = document.getElementById('label-procurados-cacados');
+            if (labelP) labelP.textContent = qtdP > 1 ? "Procurados Caçados" : "Procurado Caçado";
+
+            const qtdJ = containerJogadoresCacada.querySelectorAll('.jogador-row').length;
+            const labelJ = document.getElementById('label-jogadores-cacadores');
+            if (labelJ) labelJ.textContent = qtdJ > 1 ? "Jogadores Caçadores" : "Jogador Caçador";
+        }
+
         if (containerProcurados) {
             fetch('cacadas.html')
                 .then(response => response.text())
@@ -2647,40 +2449,14 @@ document.addEventListener('DOMContentLoaded', () => {
                     if (firstSelect) firstSelect.innerHTML = '<option value="" disabled selected>Erro ao carregar procurados</option>';
                 });
                 
-            if (btnAddProcurado) {
-                btnAddProcurado.addEventListener('click', () => {
-                    const novaRow = document.createElement('div');
-                    novaRow.className = 'procurado-row';
-                    novaRow.style.cssText = 'display: flex; gap: 10px;';
-                    novaRow.innerHTML = `
-                        <select class="select-procurado" style="flex: 2;"></select>
-                        <input type="text" class="input-procurado-manual" placeholder="Procurado (Manual)" style="flex: 2; display: none;">
-                        <input type="text" class="input-valor-manual" placeholder="Recompensa (฿)" style="flex: 1; display: none;">
-                    `;
-                    containerProcurados.appendChild(novaRow);
-                    popularSelect(novaRow.querySelector('.select-procurado'));
-                    atualizarEventosProcurado(novaRow);
-                    gerarTextoCacada();
-                });
-            }
-
-            function atualizarLabelsCacada() {
-                const qtdP = containerProcurados.querySelectorAll('.procurado-row').length;
-                const labelP = document.getElementById('label-procurados-cacados');
-                if (labelP) labelP.textContent = qtdP > 1 ? "Procurados Caçados" : "Procurado Caçado";
-
-                const qtdJ = containerJogadoresCacada.querySelectorAll('.jogador-row').length;
-                const labelJ = document.getElementById('label-jogadores-cacadores');
-                if (labelJ) labelJ.textContent = qtdJ > 1 ? "Jogadores Caçadores" : "Jogador Caçador";
-            }
 
             if (btnAddProcurado) {
                 btnAddProcurado.addEventListener('click', () => {
                     const novaRow = document.createElement('div');
                     novaRow.className = 'procurado-row';
-                    novaRow.style.cssText = 'display: flex; gap: 10px;';
+                    novaRow.classList.add('sx88');
                     novaRow.innerHTML = `
-                        <select class="select-procurado" style="flex: 2;"></select>
+                        <select class="select-procurado sx29"></select>
                         <input type="text" class="input-procurado-manual" placeholder="Procurado (Manual)" style="flex: 2; display: none;">
                         <input type="text" class="input-valor-manual" placeholder="Recompensa (฿)" style="flex: 1; display: none;">
                     `;
@@ -2710,25 +2486,51 @@ document.addEventListener('DOMContentLoaded', () => {
             row.querySelector('.check-haki-cacada').addEventListener('change', gerarTextoCacada);
             row.querySelector('.check-akuma-cacada').addEventListener('change', gerarTextoCacada);
             row.querySelector('.check-40k-cacada').addEventListener('change', gerarTextoCacada);
+            row.querySelector('.pct-cabeca-cacada').addEventListener('input', () => {
+                ajustarPctCabecaCacada(row);
+                gerarTextoCacada();
+            });
+        }
+
+        function ajustarPctCabecaCacada(rowAlterada) {
+            const campos = Array.from(containerJogadoresCacada.querySelectorAll('.pct-cabeca-cacada'));
+            if (rowAlterada) {
+                const campo = rowAlterada.querySelector('.pct-cabeca-cacada');
+                const outros = campos.filter(c => c !== campo).reduce((t, c) => t + (parseFloat(c.value) || 0), 0);
+                const limite = Math.max(0, 50 - outros);
+                let v = parseFloat(campo.value);
+                if (campo.value !== '' && (isNaN(v) || v < 0)) campo.value = 0;
+                else if (v > limite) campo.value = limite;
+            }
+            const total = campos.reduce((t, c) => t + (parseFloat(c.value) || 0), 0);
+            containerJogadoresCacada.querySelectorAll('.dica-pct-cabeca-cacada').forEach(d => {
+                d.textContent = 'Total distribuído: ' + total + '% de 50% (restam ' + (50 - total) + '%)';
+            });
         }
 
         if (btnAddJogadorCacada) {
             btnAddJogadorCacada.addEventListener('click', () => {
                 const novaRow = document.createElement('div');
                 novaRow.className = 'jogador-row';
-                novaRow.style.cssText = 'border: 1px dashed var(--sidebar-border); padding: 15px; border-radius: var(--border-radius);';
+                novaRow.classList.add('sx89');
                 novaRow.innerHTML = `
-                    <input type="text" class="nome-jogador-cacada" placeholder="Nome do Jogador" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; margin-bottom: 10px;">
-                    <div class="admin-checkbox-group" style="margin-bottom: 0;">
-                        <label><input type="checkbox" class="check-haki-cacada" style="width: auto; height: auto; padding: 0;"> Tem Haki?</label>
-                        <label><input type="checkbox" class="check-akuma-cacada" style="width: auto; height: auto; padding: 0;"> Tem Fruta?</label>
-                        <label><input type="checkbox" class="check-40k-cacada" style="width: auto; height: auto; padding: 0;"> <span class="lbl-40k-cacada">Tem 40.000 pontos ou mais?</span></label>
+                    <input type="text" class="nome-jogador-cacada sx30" placeholder="Nome do Jogador">
+                    <div class="admin-checkbox-group sx31">
+                        <label><input type="checkbox" class="check-haki-cacada sx32"> Tem Haki?</label>
+                        <label><input type="checkbox" class="check-akuma-cacada sx32"> Tem Fruta?</label>
+                        <label><input type="checkbox" class="check-40k-cacada sx32"> <span class="lbl-40k-cacada">Tem 40.000 pontos ou mais?</span></label>
+                    </div>
+                    <div class="input-group sx35">
+                        <label>Porcentagem da recompensa do procurado na cabeça (0 a 50)</label>
+                        <input type="number" class="pct-cabeca-cacada sx36" min="0" max="50" step="1" value="0">
+                        <small class="dica-pct-cabeca-cacada"></small>
                     </div>
                 `;
                 containerJogadoresCacada.appendChild(novaRow);
                 attachJogadorEvents(novaRow);
-                if (typeof atualizarLabelsCacada === 'function') atualizarLabelsCacada();
-                if (typeof atualizarLabels40kCacada === 'function') atualizarLabels40kCacada();
+                atualizarLabelsCacada();
+                atualizarLabels40kCacada();
+                ajustarPctCabecaCacada(null);
                 gerarTextoCacada();
             });
         }
@@ -2738,7 +2540,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 const rows = containerJogadoresCacada.querySelectorAll('.jogador-row');
                 if (rows.length > 1) {
                     containerJogadoresCacada.removeChild(rows[rows.length - 1]);
-                    if (typeof atualizarLabelsCacada === 'function') atualizarLabelsCacada();
+                    ajustarPctCabecaCacada(null);
+                    atualizarLabelsCacada();
                     gerarTextoCacada();
                 }
             });
@@ -2747,6 +2550,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (containerJogadoresCacada) {
             const firstRow = containerJogadoresCacada.querySelector('.jogador-row');
             if (firstRow) attachJogadorEvents(firstRow);
+            ajustarPctCabecaCacada(null);
         }
 
         function atualizarCamposNarradores() {
@@ -2765,14 +2569,14 @@ document.addEventListener('DOMContentLoaded', () => {
             } else {
                 for (let i = 1; i <= qtd; i++) {
                     containerNarradores.innerHTML += `
-                        <div style="display: flex; gap: 10px; margin-bottom: 15px;">
-                            <div class="input-group" style="flex: 2; margin-bottom: 0;">
+                        <div class="sx33">
+                            <div class="input-group sx34">
                                 <label for="nomeNarrador${i}">Nome do Narrador ${i}</label>
                                 <input type="text" id="nomeNarrador${i}" placeholder="Nome do Narrador" class="nome-narrador">
                             </div>
-                            <div class="input-group" style="flex: 1; margin-bottom: 0;">
+                            <div class="input-group sx35">
                                 <label for="qtdNarracoes${i}">Narrações Feitas</label>
-                                <input type="number" id="qtdNarracoes${i}" value="1" min="1" class="qtd-narracoes" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
+                                <input type="number" id="qtdNarracoes${i}" value="1" min="1" class="qtd-narracoes sx36">
                             </div>
                         </div>
                     `;
@@ -2825,10 +2629,12 @@ document.addEventListener('DOMContentLoaded', () => {
                     let hasHaki = row.querySelector('.check-haki-cacada').checked;
                     let hasAkuma = row.querySelector('.check-akuma-cacada').checked;
                     let is40k = row.querySelector('.check-40k-cacada').checked;
-                    jogadoresData.push({ nome, hasHaki, hasAkuma, is40k });
+                    let pctCabeca = parseFloat(row.querySelector('.pct-cabeca-cacada').value) || 0;
+                    pctCabeca = Math.min(50, Math.max(0, pctCabeca));
+                    jogadoresData.push({ nome, hasHaki, hasAkuma, is40k, pctCabeca });
                 });
             }
-            if (jogadoresData.length === 0) jogadoresData.push({ nome: "Jogador", hasHaki: false, hasAkuma: false, is40k: false });
+            if (jogadoresData.length === 0) jogadoresData.push({ nome: "Jogador", hasHaki: false, hasAkuma: false, is40k: false, pctCabeca: 0 });
             let numJogadores = jogadoresData.length;
 
             let qtdNarradores = parseInt(inputNarradores.value, 10) || 1;
@@ -2886,7 +2692,6 @@ document.addEventListener('DOMContentLoaded', () => {
                     let restoBerries = rec % numJogadores;
 
                     let textoBloco = `\`\`\`Recompensas pela Caçada contra ${nomeProcurado}:\n`;
-                    let pontosTotaisDessaCacadaParaNarradores = 0;
                     
                     let maiorPtsJogador = 0;
                     jogadoresData.forEach(j => {
@@ -2906,7 +2711,7 @@ document.addEventListener('DOMContentLoaded', () => {
                             let berNarrador = Math.floor(rec * porcentagem);
                             
                             textoBloco += `Recompensas da Narração (${narrador.nome}):\n`;
-                            textoBloco += `- ${formatarNum(ptsNarrador)} pontos livres e ฿${formatarNum(berNarrador)}`;
+                            textoBloco += `- ${formatarNum(ptsNarrador)} ${ptsNarrador === 1 ? 'ponto livre' : 'pontos livres'} e ฿${formatarNum(berNarrador)}`;
                             
                             if (index < dadosNarradores.length - 1) textoBloco += "\n\n";
                         });
@@ -2916,7 +2721,6 @@ document.addEventListener('DOMContentLoaded', () => {
                             if (j.hasHaki) ptsJogador += bonusHakiAkuma;
                             if (j.hasAkuma) ptsJogador += bonusHakiAkuma;
                             
-                            pontosTotaisDessaCacadaParaNarradores += ptsJogador;
 
                             let berriesDeste = berriesPorJogador;
                             if (index === 0) berriesDeste += restoBerries;
@@ -2946,7 +2750,9 @@ document.addEventListener('DOMContentLoaded', () => {
                                 if (j.hasHaki) textoBloco += `Pontos de Haki: ${formatarNum(bonusHakiAkuma)}\n`;
                                 if (j.hasAkuma) textoBloco += `Pontos de Akuma no Mi: ${formatarNum(bonusHakiAkuma)}\n`;
                             }
-                            textoBloco += `Berries: ฿${formatarNum(berriesDeste)}\n\n`;
+                            textoBloco += `Berries: ฿${formatarNum(berriesDeste)}\n`;
+                            if (j.pctCabeca > 0) textoBloco += `Recompensa pela Cabeça: +฿${formatarNum(Math.floor(rec * j.pctCabeca / 100))}\n`;
+                            textoBloco += `\n`;
                         });
 
                         dadosNarradores.forEach((narrador, index) => {
@@ -2958,8 +2764,8 @@ document.addEventListener('DOMContentLoaded', () => {
                             let berOpc3 = Math.floor(rec * porcentagem);
                             
                             textoBloco += `Recompensas da Narração (${narrador.nome}):\nPode escolher entre\n`;
-                            textoBloco += `- ${formatarNum(ptsOpc1)} pontos livres e ฿${formatarNum(berOpc1)}\n`;
-                            textoBloco += `- ${formatarNum(ptsOpc2)} pontos livres\n`;
+                            textoBloco += `- ${formatarNum(ptsOpc1)} ${ptsOpc1 === 1 ? 'ponto livre' : 'pontos livres'} e ฿${formatarNum(berOpc1)}\n`;
+                            textoBloco += `- ${formatarNum(ptsOpc2)} ${ptsOpc2 === 1 ? 'ponto livre' : 'pontos livres'}\n`;
                             textoBloco += `- ฿${formatarNum(berOpc3)}`;
                             
                             if (index < dadosNarradores.length - 1) textoBloco += "\n\n";
@@ -3224,13 +3030,13 @@ document.addEventListener('DOMContentLoaded', () => {
             btnAddJogadorDom.addEventListener('click', () => {
                 const novaRow = document.createElement('div');
                 novaRow.className = 'jogador-row-dom';
-                novaRow.style.cssText = 'border: 1px dashed var(--sidebar-border); padding: 15px; border-radius: var(--border-radius);';
+                novaRow.classList.add('sx89');
                 novaRow.innerHTML = `
-                    <input type="text" class="nome-jogador-dominacao" placeholder="Nome do Jogador" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; margin-bottom: 10px;">
-                    <div class="admin-checkbox-group" style="margin-bottom: 0;">
-                        <label><input type="checkbox" class="check-haki-dominacao" style="width: auto; height: auto; padding: 0;"> Tem Haki?</label>
-                        <label><input type="checkbox" class="check-akuma-dominacao" style="width: auto; height: auto; padding: 0;"> Tem Fruta?</label>
-                        <label><input type="checkbox" class="check-40k-dominacao" style="width: auto; height: auto; padding: 0;"> <span class="lbl-40k-dom">Tem 40.000 pontos ou mais?</span></label>
+                    <input type="text" class="nome-jogador-dominacao sx30" placeholder="Nome do Jogador">
+                    <div class="admin-checkbox-group sx31">
+                        <label><input type="checkbox" class="check-haki-dominacao sx32"> Tem Haki?</label>
+                        <label><input type="checkbox" class="check-akuma-dominacao sx32"> Tem Fruta?</label>
+                        <label><input type="checkbox" class="check-40k-dominacao sx32"> <span class="lbl-40k-dom">Tem 40.000 pontos ou mais?</span></label>
                     </div>
                 `;
                 containerJogadoresDom.appendChild(novaRow);
@@ -3273,14 +3079,14 @@ document.addEventListener('DOMContentLoaded', () => {
             } else {
                 for (let i = 1; i <= qtd; i++) {
                     containerNarradoresDom.innerHTML += `
-                        <div style="display: flex; gap: 10px; margin-bottom: 15px;">
-                            <div class="input-group" style="flex: 2; margin-bottom: 0;">
+                        <div class="sx33">
+                            <div class="input-group sx34">
                                 <label for="nomeNarradorDom${i}">Nome do Narrador ${i}</label>
                                 <input type="text" id="nomeNarradorDom${i}" placeholder="Nome do Narrador" class="nome-narrador-dom">
                             </div>
-                            <div class="input-group" style="flex: 1; margin-bottom: 0;">
+                            <div class="input-group sx35">
                                 <label for="qtdNarracoesDom${i}">Narrações Feitas</label>
-                                <input type="number" id="qtdNarracoesDom${i}" value="1" min="1" class="qtd-narracoes-dom" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
+                                <input type="number" id="qtdNarracoesDom${i}" value="1" min="1" class="qtd-narracoes-dom sx36">
                             </div>
                         </div>
                     `;
@@ -3345,7 +3151,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     jogadoresData.push({ nome, hasHaki, hasAkuma, is40k });
                 });
             }
-            if (jogadoresData.length === 0) jogadoresData.push({ nome: "Jogador", hasHaki: false, hasAkuma: false, is40k: false });
+            if (jogadoresData.length === 0) jogadoresData.push({ nome: "Jogador", hasHaki: false, hasAkuma: false, is40k: false, pctCabeca: 0 });
             let numJogadores = jogadoresData.length;
 
             let qtdNarradores = parseInt(inputNarradoresDom.value, 10) || 1;
@@ -3393,9 +3199,9 @@ document.addEventListener('DOMContentLoaded', () => {
                     
                     textoFinal += `Recompensas da Narração (${narrador.nome}):\n`;
                     if (mar === 'Calm Belt' && ber === 0 && inputBerriesDom.value.replace(/\D/g, '') === "") {
-                        textoFinal += `- ${formatarNum(ptsNarrador)} pontos livres e ฿Variável`;
+                        textoFinal += `- ${formatarNum(ptsNarrador)} ${ptsNarrador === 1 ? 'ponto livre' : 'pontos livres'} e ฿Variável`;
                     } else {
-                        textoFinal += `- ${formatarNum(ptsNarrador)} pontos livres e ฿${formatarNum(berNarrador)}`;
+                        textoFinal += `- ${formatarNum(ptsNarrador)} ${ptsNarrador === 1 ? 'ponto livre' : 'pontos livres'} e ฿${formatarNum(berNarrador)}`;
                     }
                     
                     if (index < dadosNarradores.length - 1) textoFinal += "\n\n";
@@ -3454,12 +3260,12 @@ document.addEventListener('DOMContentLoaded', () => {
                     textoFinal += `Recompensas da Narração (${narrador.nome}):\nPode escolher entre\n`;
                     
                     if (mar === 'Calm Belt' && ber === 0 && inputBerriesDom.value.replace(/\D/g, '') === "") {
-                        textoFinal += `- ${formatarNum(ptsOpc1)} pontos livres e ฿Variável\n`;
-                        textoFinal += `- ${formatarNum(ptsOpc2)} pontos livres\n`;
+                        textoFinal += `- ${formatarNum(ptsOpc1)} ${ptsOpc1 === 1 ? 'ponto livre' : 'pontos livres'} e ฿Variável\n`;
+                        textoFinal += `- ${formatarNum(ptsOpc2)} ${ptsOpc2 === 1 ? 'ponto livre' : 'pontos livres'}\n`;
                         textoFinal += `- ฿Variável`;
                     } else {
-                        textoFinal += `- ${formatarNum(ptsOpc1)} pontos livres e ฿${formatarNum(berOpc1)}\n`;
-                        textoFinal += `- ${formatarNum(ptsOpc2)} pontos livres\n`;
+                        textoFinal += `- ${formatarNum(ptsOpc1)} ${ptsOpc1 === 1 ? 'ponto livre' : 'pontos livres'} e ฿${formatarNum(berOpc1)}\n`;
+                        textoFinal += `- ${formatarNum(ptsOpc2)} ${ptsOpc2 === 1 ? 'ponto livre' : 'pontos livres'}\n`;
                         textoFinal += `- ฿${formatarNum(berOpc3)}`;
                     }
                     
@@ -3565,8 +3371,8 @@ document.addEventListener('DOMContentLoaded', () => {
             let valor = this.value.replace(/\D/g, '');
             if (valor !== '') {
                 let numero = parseInt(valor, 10);
-                if (numero > 3000) {
-                    numero = 3000;
+                if (numero > 2000) {
+                    numero = 2000;
                 }
                 this.value = formatarNum(numero);
             }
@@ -3641,144 +3447,142 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 });
 
-// Banco de Dados: Ilhas
 const bancoDeIlhas = {
     "East Blue": [
-        { nome: "Base da Marinha G-03", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma base flutuante da Marinha estrategicamente posicionada para patrulhar as águas próximas e responder rapidamente a ameaças piratas.</p>` },
-        { nome: "Clockwork", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Embora pequena em extensão, a ilha é dominada por uma imensa torre mecânica que sustenta uma cidade inteira no topo. Com um sistema de engrenagens e elevadores complexos, Clockwork é um testemunho da engenhosidade de seus habitantes, servindo como um centro comercial independente e lar de inventores e engenheiros excêntricos.</p>` },
-        { nome: "Conomi", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Um arquipélago de clima tropical, conhecido por suas vastas plantações de tangerinas e comunidades pesqueiras. Suas águas cristalinas e solos férteis sustentam vilas autossuficientes, onde os moradores levam uma vida simples, mas próspera. A paisagem é marcada por pequenas ilhas interligadas por barcos e pontes rústicas, com mercados vibrantes e festivais que celebram a cultura local. Antes pertencente à KYT, agora pertence à tripulação pirata Lótus de Ferro, antigamente tendo como capitão o finado Silvers Damir, quando a tripulação ainda se chamava Guerreiros da Libertação, tendo agora Astarion D. Emiri como capitã.</p><div style="margin-top: 30px; margin-bottom: 30px;"><h4 class="highlight-text" style="margin-bottom: 15px;">Vila Cocoyasi</h4><p style="margin-bottom: 15px; margin-left: 20px;"><strong>Afiliação:</strong> <i>Pirata</i></p><p style="margin-left: 20px;">Uma vila acolhedora cercada por plantações de tangerinas, onde as famílias se dedicam à agricultura e ao comércio. O porto é movimentado, com pescadores trazendo suas capturas diárias para vender na praça central.</p></div><div style="margin-bottom: 30px;"><h4 class="highlight-text" style="margin-bottom: 15px;">Vila Gosa</h4><p style="margin-bottom: 15px; margin-left: 20px;"><strong>Afiliação:</strong> <i>Pirata</i></p><p style="margin-left: 20px;">Uma vila tranquila, com casas de madeira espalhadas entre colinas suaves e campos cultiváveis. Apesar de seu tamanho modesto, possui um espírito comunitário forte, onde todos trabalham juntos para manter a paz e a ordem.</p></div>` },
-        { nome: "Cozia", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma ilha de importância estratégica, onde o Governo Mundial construiu uma fortaleza militar imponente para garantir a segurança e a ordem na região. Sua posição central a torna um ponto de apoio crucial para as rotas comerciais e uma base essencial para a Marinha. A cidade ao redor da base é bem estruturada, com ruas movimentadas, mercados prósperos e infraestrutura avançada, refletindo o poder e controle do Governo Mundial. A ilha é conhecida por sua população dedicada e pela forte presença militar que garante a paz e estabilidade na região.</p>` },
-        { nome: "Dawn", afiliacaoTexto: "Independente | Governo Mundial/Marinha", afiliacaoClasse: "misto", descricao: `<p style="margin-bottom: 15px;">Um território sob controle do Governo Mundial, conhecido por seu equilíbrio entre riqueza e pobreza. Enquanto as classes altas prosperam no Reino Goa, os menos favorecidos lutam pela sobrevivência em áreas negligenciadas como o Terminal Cinza, onde o povo predomina, criando um campo de guerra entre ambos os lados da ilha.</p><div style="margin-top: 30px; margin-bottom: 30px;"><h4 class="highlight-text" style="margin-bottom: 15px;">Reino Goa</h4><p style="margin-bottom: 15px; margin-left: 20px;"><strong>Afiliação:</strong> <i>Governo Mundial/Marinha</i></p><p style="margin-left: 20px;">Um dos reinos mais influentes do East Blue, com forte ligação ao Governo Mundial. Sua nobreza vê-se como a elite civilizada, mantendo rígido controle sobre seus domínios.</p></div><div style="margin-bottom: 30px;"><h4 class="highlight-text" style="margin-bottom: 15px;">Terminal Cinza</h4><p style="margin-bottom: 15px; margin-left: 20px;"><strong>Afiliação:</strong> <i>Independente</i></p><p style="margin-left: 20px;">Uma favela localizada na Ilha Dawn, onde os rejeitados da sociedade se reúnem em meio ao lixo e à miséria, ignorados pela nobreza do Reino Goa.</p></div><div style="margin-bottom: 30px;"><h4 class="highlight-text" style="margin-bottom: 15px;">Vila Foosha</h4><p style="margin-bottom: 15px; margin-left: 20px;"><strong>Afiliação:</strong> <i>Independente</i></p><p style="margin-left: 20px;">Uma pacata vila pesqueira na Ilha Dawn, isolada dos conflitos políticos e disputas territoriais da região.</p></div>` },
-        { nome: "Gecko", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Uma cadeia de ilhas autônomas, lar da pacífica Vila Syrup, conhecida por sua tranquilidade e pequenas frotas mercantes que evitam se envolver nos conflitos entre piratas e o Governo Mundial.</p><div style="margin-top: 30px; margin-bottom: 30px;"><h4 class="highlight-text" style="margin-bottom: 15px;">Vila Syrup</h4><p style="margin-bottom: 15px; margin-left: 20px;"><strong>Afiliação:</strong> <i>Independente</i></p><p style="margin-left: 20px;">Uma pequena e tranquila vila situada no Arquipélago Gecko, conhecida por sua serenidade e simplicidade. A vila é famosa por suas plantações e pela pesca em suas águas calmas, além de ser um centro de comércio pacífico, com pequenas frotas mercantes que cruzam os mares para vender seus produtos. Seus moradores, em sua maioria, são pessoas humildes que priorizam a paz e a vida tranquila, evitando envolvimento em conflitos externos. A arquitetura da vila é simples, com casas de madeira e ruas estreitas, rodeadas por belas paisagens naturais que a tornam um refúgio acolhedor para quem busca escapar da agitação do mundo exterior.</p></div>` },
-        { nome: "Goat", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Uma ilha pouco explorada e cercada de mistérios, raramente visitada devido à sua localização remota e à falta de recursos atrativos para colonizadores ou piratas.</p>` },
-        { nome: "Ilha dos Animais Raros", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Uma densa floresta repleta de criaturas únicas e bizarras, lar de híbridos de diferentes espécies. Seus perigos naturais afastam invasores, tornando-a um território praticamente intocado. Atualmente a ilha pertence a um grande grupo pirata.</p>` },
-        { nome: "Ilha Navio de Guerra", afiliacaoTexto: "Vanguarda Popular Revolucionária", afiliacaoClasse: "revolucionaria", descricao: `<p style="margin-bottom: 15px;">A ilha recebe esse nome por sua formação geográfica lembrar um imenso navio de guerra. É um local estratégico, mas também abriga um ninho de dragões lendários que emergem a cada mil anos, tornando-a um território de grande interesse para estudiosos e aventureiros.</p>` },
-        { nome: "Ilha Shimotsuki", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">A terra fértil e os rios cristalinos indicam que poderia ser um local propício para assentamento. Criaturas selvagens dominam a paisagem, e os ventos que cortam as encostas trazem consigo o silêncio de um lugar que ainda aguarda sua história ser escrita. Atualmente, a ilha pertence a Reh D'Nanryū e Yuu D'Couteau, da tripulação pirata Darkin.</p>` },
-        { nome: "Kumate", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Uma ilha exótica com formato semelhante a uma pata de urso, suas montanhas elevadas formam uma espécie de muralha natural. Pouco se sabe sobre sua população e cultura, mas lendas locais falam de tribos canibais isoladas do resto do mundo.</p>` },
-        { nome: "Mirrorball", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma ilha vibrante, famosa por sua cultura musical. O Governo Mundial mantém forte presença na região para garantir a segurança de suas rotas comerciais.</p>` },
-        { nome: "Organ", afiliacaoTexto: "Despovoada", afiliacaoClasse: "despovoada", descricao: `<p style="margin-bottom: 15px;">Um arquipélago completamente despovoado, frequentemente usado por piratas como ponto de descanso ou esconderijo temporário. Suas ilhas rochosas e de difícil acesso dificultam a presença da Marinha.</p>` },
-        { nome: "Oykot", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">O arquipélago Oykot é formado por diversas ilhas de clima tropical, com praias extensas, vegetação abundante e vilas costeiras que vivem principalmente da pesca e do comércio marítimo. Sua localização favorece rotas de navegação, tornando-o um ponto de parada comum para viajantes e tripulações que cruzam os mares.</p>` },
-        { nome: "Polestar", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Um dos arquipélagos mais movimentados do East Blue, lar da icônica cidade portuária de Loguetown, onde piratas e comerciantes se misturam em um dos maiores mercados da região.</p>` },
-        { nome: "Tequila Wolf", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma ilha marcada por um enorme projeto de construção que se estendia por séculos: uma ponte colossal, cuja construção foi iniciada há mais de 600 anos, ligando continentes. Trabalhadores forçados e prisioneiros são mantidos ali, sobre uma tortura e escravidão interminável.</p>` },
-        { nome: "Yotsuba", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma ilha de importância estratégica para a Marinha, onde se localiza Shells Town, um de seus postos mais conhecidos no East Blue.</p><div style="margin-top: 30px; margin-bottom: 30px;"><h4 class="highlight-text" style="margin-bottom: 15px;">Shells Town</h4><p style="margin-bottom: 15px; margin-left: 20px;"><strong>Afiliação:</strong> <i>Governo Mundial/Marinha</i></p><p style="margin-left: 20px;">Uma cidade costeira localizada em uma ilha estratégica no East Blue, onde a Marinha mantém um de seus postos de controle mais importantes. A cidade é caracterizada por sua arquitetura militar robusta, com torres de observação e fortificações que cercam a base principal. No centro da cidade, uma praça movimentada serve como ponto de encontro para os habitantes e militares, enquanto mercados e lojas atendem tanto à população local quanto aos viajantes. Shells Town é um local de transição, onde a ordem da Marinha é mantida com firmeza, mas também possui uma forte presença civil que busca se beneficiar da segurança proporcionada pela base militar. A cidade é um elo vital para a manutenção da paz e da estabilidade na região, sendo um marco no East Blue.</p></div>` }
+        { nome: "Base da Marinha G-03", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Clockwork", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Conomi", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Cozia", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Dawn", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "misto", descricao: `<p class="sx37">???</p>` },
+        { nome: "Gecko", nivel: 1, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Goat", nivel: 1, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Ilha dos Animais Raros", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Ilha Navio de Guerra", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "revolucionaria", descricao: `<p class="sx37">???</p>` },
+        { nome: "Ilha Shimotsuki", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Kumate", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Mirrorball", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Organ", nivel: 0, afiliacaoTexto: "???", afiliacaoClasse: "despovoada", descricao: `<p class="sx37">???</p>` },
+        { nome: "Oykot", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Polestar", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Tequila Wolf", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Yotsuba", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` }
     ],
     "South Blue": [
-        { nome: "Base da Marinha G-10", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">A Base da Marinha G-10 foi erguida como um ponto estratégico para vigiar e manter a ordem nas águas locais. A fortaleza militar foi equipada para operações táticas e de combate, servindo também como centro de treinamento rigoroso para marinheiros. Sua presença garantiu o poder do Governo Mundial na região, impondo respeito e controlando a segurança nas rotas comerciais.</p>` },
-        { nome: "Baterilla", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Baterilla é uma ilha isolada e pacífica, com vilarejos espalhados por uma terra montanhosa. Seus habitantes vivem de forma simples, dedicando-se à agricultura e à pesca, preservando suas tradições e cultura.</p>` },
-        { nome: "Briss", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">O Reino Briss é uma terra próspera, conhecida por sua poderosa frota e por sua cultura avançada em navegação e comércio. A ilha foi um ponto estratégico importante, mas sua independência foi perdida após a queda de sua ordem. Atualmente, Briss vive sob o domínio de forças externas, que destroem sua antiga glória. Os moradores agora lutam para sobreviver e tentar preservar o que resta de sua grandeza.</p>` },
-        { nome: "Centaurea", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Centaurea é uma ilha marcada pela luta constante pela liberdade. Com um terreno montanhoso e selvagem, seus habitantes enfrentam qualquer tentativa de dominação externa com coragem e resistência. A natureza proporciona uma defesa natural, e os moradores prezam pela autonomia, sem aceitar imposições de autoridades externas.</p>` },
-        { nome: "Karate", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">A Ilha Karate é um centro de treinamento dedicado ao aperfeiçoamento de técnicas de combate, especialmente o boxe. Com escolas e academias marciais espalhadas por toda a ilha, os guerreiros buscam desenvolver suas habilidades físicas e mentais. A disciplina e o treinamento rigoroso são aspectos essenciais da vida cotidiana. A ilha também é um local de encontros e competições entre lutadores habilidosos da região.</p>` },
-        { nome: "Kutsukku", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Irregular e fragmentada, Kutsukku parece ter sido quebrada e remontada de forma caótica. Suas formações naturais desafiam a lógica, criando caminhos estranhos e territórios que mudam com o tempo.</p>` },
-        { nome: "Reino Negro de Drum", afiliacaoTexto: "Vanguarda Popular Revolucionária", afiliacaoClasse: "revolucionaria", descricao: `<p style="margin-bottom: 15px;">Uma terra dominada pelo frio e pela opressão, onde montanhas cobertas de neve cercam cidades sombrias e silenciosas. O Reino Negro de Drum é marcado por um governo rígido e implacável, que mantém o controle absoluto sobre seus habitantes através do medo e da escassez. A medicina e o conhecimento são tratados como privilégios raros, concentrados nas mãos de poucos, enquanto o restante da população sobrevive em condições duras, sempre sob vigilância constante.</p>` },
-        { nome: "Roshwan", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Uma ilha de contrastes silenciosos, onde o vento percorre campos dourados. Roshwan é marcada por um clima melancólico, mas fértil.</p>` },
-        { nome: "Samba", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Vibrante e caótica, Samba pulsa com energia constante, como se a própria terra dançasse. Suas cidades são coloridas, cheias de música, comércio e conflitos rápidos, tornando cada esquina imprevisível e viva.</p>` },
-        { nome: "Samuwanai", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Uma ilha isolada de atmosfera inquietante, onde uma comunidade fechada vive em harmonia aparente com a natureza e seus próprios costumes peculiares. Campos, bosques e construções simples compõem um cenário quase acolhedor, mas há algo profundamente estranho na forma como tudo segue um padrão rígido e ritualístico. Tradições antigas são levadas ao extremo, e visitantes logo percebem que cada detalhe, dos gestos cotidianos às celebrações, parece fazer parte de algo maior e perturbador.</p>` },
-        { nome: "Sorbet", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Coberta por um frio constante, Sorbet é uma ilha de inverno. Nevascas frequentes escondem caminhos e perigos, enquanto suas paisagens geladas desafiam qualquer um que tente dominá-las.</p>` },
-        { nome: "Taya", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Marcada por vastas planícies e céus abertos, Taya transmite uma sensação de liberdade quase absoluta. No entanto, sua calmaria esconde perigos sutis, onde o maior inimigo pode ser aquilo que não se vê.</p>` },
-        { nome: "Torino", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">O Reino Torino é uma ilha montanhosa e selvagem, coberta por densas florestas e vales profundos. Sua população é composta por pessoas simples, porém habilidosas, que têm uma conexão profunda com a natureza ao seu redor. A medicina tradicional é praticada com base em ervas e remédios naturais, e os habitantes da ilha são conhecidos por sua habilidade em curar ferimentos e doenças com o que a terra oferece. O reino é um bastião de conhecimento sobre as propriedades curativas das plantas e a vida selvagem, com escolas e sábios locais transmitindo esse saber para as novas gerações. O território é auto-sustentável e, devido à sua localização isolada, o Reino Torino mantém uma política de não-interferência em assuntos externos, focando apenas no bem-estar de seu povo e na preservação do ambiente natural.</p>` },
-        { nome: "Tumi", afiliacaoTexto: "Despovoada | Governo Mundial/Marinha", afiliacaoClasse: "misto", descricao: `<p style="margin-bottom: 15px;">Uma ilha marcada por uma única cidade de aparência impecável, com ruas limpas, arquitetura elegante e uma beleza quase artificial. Por trás dessa fachada perfeita, no entanto, Tumi vive sob uma rígida ditadura militar, onde a ordem é mantida à força e qualquer desvio desaparece sem deixar vestígios.</p>` },
-        { nome: "Vespa", afiliacaoTexto: "Despovoada", afiliacaoClasse: "despovoada", descricao: `<p style="margin-bottom: 15px;">Densa e perigosa, Vespa é tomada por florestas fechadas e criaturas agressivas. O ar parece sempre carregado, como se a própria ilha estivesse em alerta, pronta para reagir a qualquer intruso.</p>` }
+        { nome: "Base da Marinha G-10", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Baterilla", nivel: 1, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Briss", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Centaurea", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Karate", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Kutsukku", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Reino Negro de Drum", nivel: 4, afiliacaoTexto: "???", afiliacaoClasse: "revolucionaria", descricao: `<p class="sx37">???</p>` },
+        { nome: "Roshwan", nivel: 1, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Samba", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Samuwanai", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Sorbet", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Taya", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Torino", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Tumi", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "misto", descricao: `<p class="sx37">???</p>` },
+        { nome: "Vespa", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "despovoada", descricao: `<p class="sx37">???</p>` }
     ],
     "West Blue": [
-        { nome: "Ballywood", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Um reino próspero, governado por um monarca cuja lealdade ao Governo Mundial garante estabilidade e recursos. Suas forças armadas são bem treinadas, e o país mantém relações estreitas com a Marinha, servindo como ponto estratégico para o controle dos mares próximos.</p>` },
-        { nome: "Base da Marinha G-12", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma base naval flutuante construída para reforçar a presença da Marinha em águas perigosas.</p>` },
-        { nome: "God Valley", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma ilha remota e misteriosa, ocasionalmente usada por nobres e oficiais do Governo Mundial para eventos privados.</p>` },
-        { nome: "Ilusia", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Um reino de influência considerável dentro do Governo Mundial, anteriormente regido por uma linhagem respeitada, agora sob a administração de um novo monarca ambicioso. Sua frota marítima desempenha um papel crucial na defesa das rotas comerciais, garantindo a prosperidade do país.</p>` },
-        { nome: "Kano", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Uma terra de guerreiros, conhecida por sua cultura marcial e pelo domínio das técnicas de combate desarmado. Um clã lendário se destaca como o mais temido e respeitado do reino, com sua linhagem forjada em batalhas e desafios de força. Clãs influentes disputam poder entre si, e mercadores de Kano são encontrados nos cantos mais remotos do mundo, espalhando sua arte e seus produtos. Mesmo com a grande diferença geográfica, Kano é rival de Wano, seu país "irmão".</p>` },
-        { nome: "Las Camp", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Antes controlada por um poderoso pirata, Las Camp era um refúgio seguro em meio aos mares turbulentos. Apesar de sua natureza criminosa, havia ordem absoluta, com crimes e conflitos internos severamente proibidos. Sob esse domínio, o local prosperou como um território neutro, onde comércio e negociações ocorriam sem medo de traições. No entanto, após a derrota e captura de seu líder pela Marinha, Las Camp mergulhou no caos. Sem uma liderança capaz, a ilha tornou-se um território sem lei, dominado por traições e miséria. Mais tarde, um homem desconhecido assumiu o controle e foi responsável por restaurar a ordem, ainda que de forma rígida e instável.</p>` },
-        { nome: "Ohara", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">O berço do conhecimento, lar dos maiores estudiosos da história e das civilizações antigas. Protegida pela majestosa Árvore do Conhecimento, a ilha é um farol para aqueles que buscam a verdade.</p>` },
-        { nome: "Soja", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma ilha rural de vastas plantações e vilas simples, onde a terra fértil sustenta uma produção abundante e constante. Apesar da aparência pacífica, há uma sensação de controle silencioso, com rotinas rígidas e pouca abertura para mudanças, como se tudo ali seguisse um propósito maior definido por poucos.</p>` },
-        { nome: "Thriller Bark", afiliacaoTexto: "Vanguarda Popular Revolucionária", afiliacaoClasse: "revolucionaria", descricao: `<p style="margin-bottom: 15px;">Uma ilha de arquitetura gótica, repleta de torres imponentes, corredores subterrâneos e salões ornamentados. Seus jardins bem cuidados contrastam com a atmosfera sombria, criando um ambiente tão enigmático quanto fascinante. Thriller Bark é conhecida por suas tradições peculiares e por atrair artesãos e navegadores curiosos em busca de seus segredos. A vida na ilha segue um ritmo próprio, distinto de qualquer outro lugar, enquanto seus habitantes preservam costumes únicos que perduram há gerações.</p>` },
-        { nome: "Toroa", afiliacaoTexto: "Vanguarda Popular Revolucionária", afiliacaoClasse: "revolucionaria", descricao: `<p style="margin-bottom: 15px;">Toroa foi governada por uma líder que acreditava que apenas os mais fortes mereciam reinar, sem leis ou restrições. A ilha refletia essa filosofia brutal: traições, duelos e saques não só eram comuns, como incentivados, tornando o território um campo de batalha constante entre criminosos e ambiciosos. Piratas sem lealdade, mercadores inescrupulosos e assassinos de aluguel vagavam pelas ruas, sempre atentos para não se tornarem a próxima vítima. A anarquia era vista como a forma mais pura de liberdade, em oposição a qualquer ordem imposta por líderes externos. Essa era chegou ao fim quando forças organizadas eliminaram todos os piratas da ilha, transformando Toroa em uma terra vazia. Posteriormente, uma organização passou a utilizar o local inóspito como base, e atualmente a Vanguarda Popular Revolucionária é dona dessa ilha, após ter sido conquistada por Dante Salvatore e Donquixote Druig.</p>` }
+        { nome: "Ballywood", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Base da Marinha G-12", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "God Valley", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Ilusia", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Kano", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Las Camp", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Ohara", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Soja", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Thriller Bark", nivel: 4, afiliacaoTexto: "???", afiliacaoClasse: "revolucionaria", descricao: `<p class="sx37">???</p>` },
+        { nome: "Toroa", nivel: 4, afiliacaoTexto: "???", afiliacaoClasse: "revolucionaria", descricao: `<p class="sx37">???</p>` }
     ],
     "North Blue": [
-        { nome: "Base da Marinha G-11", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma das principais fortalezas navais do North Blue, equipada com uma frota formidável e tropas treinadas para manter a ordem na região. Suas muralhas imponentes e canhões voltados para o mar intimidam qualquer um que tente desafiar sua autoridade.</p>` },
-        { nome: "Deul", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Um reino próspero, cercado por extensos campos agrícolas e rios que alimentam suas cities movimentadas. Governado por uma monarquia tradicional, mantém-se distante de conflitos e foca na expansão de suas rotas comerciais pelo North Blue.</p>` },
-        { nome: "Downs", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Uma ilha de ruas estreitas e vielas escondidas, conhecida por ser o lar de ladrões, vigaristas e mercadores duvidosos. Estalagens clandestinas e mercados subterrâneos movimentam a economia local, enquanto alianças temporárias são feitas e desfeitas a cada dia.</p>` },
-        { nome: "Flevance", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma cidade de arquitetura refinada, famosa por suas minas de chumbo branco, cuja extração tornou sua elite extremamente rica. Enquanto a nobreza prospera, estudiosos e mineradores buscam entender os segredos do minério que sustenta a economia local.</p>` },
-        { nome: "Kuen", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Uma ilha árida e marcada por terrenos hostis, onde apenas os mais resistentes conseguem viver. Pequenos assentamentos se formam de maneira improvisada, e disputas por recursos são frequentes, criando um ambiente instável e perigoso.</p>` },
-        { nome: "Lvneel", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Um reino de grande influência, onde historiadores e exploradores são reverenciados. Seus portos movimentados são um dos mais bem organizados do North Blue, permitindo que sua marinha comercial prospere.</p>` },
-        { nome: "Minion", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma ilha isolada, com poucas aldeias e uma costa repleta de falésias traiçoeiras. Conhecida por ser um refúgio para aqueles que desejam desaparecer do mundo, suas cavernas escondem histórias de viajantes que nunca retornaram.</p>` },
-        { nome: "Notice", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma ilha voltada ao conhecimento e à comunicação, repleta de arquivos, registros e estruturas dedicadas à coleta de informações. Apesar do ar organizado, há uma sensação constante de vigilância, como se tudo que acontece ali estivesse sendo observado e catalogado.</p>` },
-        { nome: "Polo Norte", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma região gélida e hostil, onde apenas os mais resistentes conseguem sobreviver. Pequenos assentamentos foram estabelecidos por exploradores que buscam riquezas ocultas no gelo, enquanto embarcações patrulham suas águas traiçoeiras em busca de possíveis intrusos.</p>` },
-        { nome: "Rakesh", afiliacaoTexto: "Vanguarda Popular Revolucionária", afiliacaoClasse: "revolucionaria", descricao: `<p style="margin-bottom: 15px;">Uma ilha fortificada pelo Governo Mundial, servindo como posto avançado para operações militares no North Blue. Soldados treinam incessantemente em suas instalações, enquanto oficiais supervisionam atividades estratégicas na região.</p>` },
-        { nome: "Rubeck", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Um movimentado centro mercantil, onde comerciantes de diferentes origens negociam bens raros e exóticos. Suas feiras e mercados atraem viajantes de todo o North Blue, tornando-se um ponto essencial para trocas comerciais e informações valiosas.</p>` },
-        { nome: "Spider Miles", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Uma cidade industrial tomada pelo crime e pela corrupção, onde fábricas e docas funcionam sob o domínio de sindicatos ilegais. Navios de procedência duvidosa atracam regularmente, transportando cargas contrabandeadas e negociadas por figuras influentes do submundo.</p>` },
-        { nome: "Swallow", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Uma ilha de geografia peculiar, com formações rochosas que lembram asas de uma andorinha. Suas aldeias costeiras vivem da pesca e da navegação, e marinheiros habilidosos dali são frequentemente contratados como navegadores por expedições de longa distância.</p>` },
-        { nome: "Welbems", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma ilha industrializada, coberta por construções robustas, máquinas e fumaça constante. A produção nunca para, e tudo gira em torno de eficiência e lucro, mesmo que isso custe a qualidade de vida de quem vive ali.</p>` },
-        { nome: "Whiteland", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Um grandioso reino sob o comando de um poderoso líder pirata, temido em todos os mares. Suas cidades prosperam sob esse domínio, enquanto fortalezas vigiam as águas ao redor. Guerreiros e navegadores habilidosos juram lealdade ao governo local, consolidando Whiteland como um império marítimo no North Blue.</p>` }
+        { nome: "Base da Marinha G-11", nivel: 4, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Deul", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Downs", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Flevance", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Kuen", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Lvneel", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Minion", nivel: 1, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Notice", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Polo Norte", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Rakesh", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "revolucionaria", descricao: `<p class="sx37">???</p>` },
+        { nome: "Rubeck", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Spider Miles", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Swallow", nivel: 2, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Welbems", nivel: 3, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Whiteland", nivel: 4, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` }
     ],
     "Paraíso": [
-        { nome: "Baltigo", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Conhecida como a "Terra da Argila Branca", Baltigo é uma ilha envolta por ventanias constantes e paisagens áridas, com colinas cobertas por uma poeira esbranquiçada. Sua localização é de difícil acesso, tornando-a um refúgio para eremitas e estudiosos que buscam isolamento.</p>` },
-        { nome: "Banaro", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Uma ilha coberta por vastas plantações e bosques de árvores frutíferas. O solo fértil e o clima ameno fazem dela um local ideal para a agricultura. Apesar de sua tranquilidade, antigas ruínas de um povoado desaparecido indicam que a ilha já teve uma história turbulenta.</p>` },
-        { nome: "Base da Marinha G-02", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma fortaleza marítima posicionada na entrada da Grand Line. Seu propósito é controlar o fluxo de embarcações que entram e saem da rota, funcionando como um posto avançado da Marinha na região.</p>` },
-        { nome: "Base da Marinha G-08", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma base móvel da Marinha construída sobre uma frota de navios interligados. Sua posição varia conforme a necessidade estratégica, tornando-a uma força de resposta rápida contra ameaças emergentes.</p>` },
-        { nome: "Boin", afiliacaoTexto: "Vanguarda Popular Revolucionária", afiliacaoClasse: "revolucionaria", descricao: `<p style="margin-bottom: 15px;">O Arquipélago Boin consiste em um conjunto de ilhas de formato peculiar, lembrando pétalas de flores. Sua flora e fauna são exuberantes, mas perigosas: insetos gigantes e plantas carnívoras dominam o ecossistema, tornando a sobrevivência um desafio constante.</p>` },
-        { nome: "Cactus", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Uma ilha rochosa repleta de colinas pontiagudas que se assemelham a cactos. Os "espinhos" que cobrem suas formações naturais, no entanto, são na verdade lápides de um antigo cemitério, indicando que batalhas sangrentas ocorreram ali no passado.</p>` },
-        { nome: "Corrente Tarai", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">A Corrente Tarai é uma poderosa corrente marítima "controlada" pelo Governo Mundial, conectando diretamente três de suas fortalezas mais imponentes: Enies Lobby, Impel Down e a Sede da Marinha. Essa via exclusiva de transporte é estrategicamente projetada para facilitar o deslocamento rápido entre essas bases, ao mesmo tempo em que impede a navegação de embarcações não autorizadas. Devido à sua localização e às águas turbulentas que a compõem, é praticamente impossível acessá-la ou escapar dela sem a permissão do Governo. A Corrente Tarai desempenha um papel crucial na segurança dessas instalações, tornando qualquer invasão ou fuga uma tarefa extremamente desafiadora.</p><div style="margin-top: 30px; margin-bottom: 30px;"><h4 class="highlight-text" style="margin-bottom: 15px;">Base da Marinha G-01</h4><p style="margin-bottom: 15px; margin-left: 20px;"><strong>Afiliação:</strong> <i>Governo Mundial/Marinha</i></p><p style="margin-left: 20px;">Marineford é a base de operações do Quartel-General da Marinha, onde os almirantes e altos oficiais residem. Sua posição estratégica próxima à Red Line faz dela uma das fortalezas mais bem protegidas do mundo.</p></div><div style="margin-bottom: 30px;"><h4 class="highlight-text" style="margin-bottom: 15px;">Enies Lobby</h4><p style="margin-bottom: 15px; margin-left: 20px;"><strong>Afiliação:</strong> <i>Governo Mundial/Marinha</i></p><p style="margin-left: 20px;">Também chamada de "Ilha Judiciária", Enies Lobby serve como um centro administrativo para julgamentos ligados ao Governo Mundial. Cercada por correntes marítimas violentas, seu acesso é restrito, sendo usada para o transporte de prisioneiros.</p></div><div style="margin-bottom: 30px;"><h4 class="highlight-text" style="margin-bottom: 15px;">Impel Down</h4><p style="margin-bottom: 15px; margin-left: 20px;"><strong>Afiliação:</strong> <i>Governo Mundial/Marinha</i></p><p style="margin-left: 20px;">Veja a página Calm Belt.</p></div>` },
-        { nome: "Drum", afiliacaoTexto: "Despovoada", afiliacaoClasse: "despovoada", descricao: `<p style="margin-bottom: 15px;">Uma ilha de inverno conhecida por suas montanhas nevadas e o frio intenso que domina a paisagem. Pequenos vilarejos espalhados por suas encostas sobrevivem graças à caça e ao cultivo de ervas medicinais raras. Atualmente está sob o controle do pirata Dragon, que destruiu grande parte da ilha.</p>` },
-        { nome: "Foolshout", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Uma ilha marcada por penhascos e uma cidade portuária decadente. O local se tornou refúgio para foras da lei, com tavernas e docas onde se negociam bens ilegais. A ilha está sob o controle de um poderoso capitão pirata e de sua tripulação, conhecidos por dominar a região à força.</p>` },
-        { nome: "Ilha Spa", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Um paraíso de águas termais e resorts, repleto de escorregadores naturais, fontes aquecidas e restaurantes sofisticados. Sua fama atrai visitantes de toda a Grand Line em busca de descanso e lazer.</p>` },
-        { nome: "Jaya", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma ilha de primavera com vegetação densa e florestas tropicais. Sua geografia montanhosa esconde vestígios de civilizações antigas, mas a maior parte de sua história permanece desconhecida.</p><div style="margin-top: 30px; margin-bottom: 30px;"><h4 class="highlight-text" style="margin-bottom: 15px;">Skypiea</h4><p style="margin-bottom: 15px; margin-left: 20px;"><strong>Afiliação:</strong> <i>Independente</i></p><p style="margin-left: 20px;">Uma ilha flutuante sobre o Mar Branco-Branco. Os habitantes locais veneram uma entidade divina e vivem em estruturas suspensas. A identidade do líder supremo de Skypiea é Odin Tenshi.</p></div>` },
-        { nome: "Karakuri", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Uma ilha de inverno conhecida por suas máquinas complexas e autômatos. Sua principal cidade, Baldimore, abriga artesãos e inventores que exploram a engenharia avançada. Atualmente, a ilha está sob o controle de um alto representante de um grande Imperador do Mar.</p>` },
-        { nome: "Kenzan", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">O Reino Tehna Gehna se ergue sobre a ilha Kenzan, famosa por sua arquitetura peculiar e habitantes que dominam técnicas de combate corpo a corpo.</p>` },
-        { nome: "Kuraigana", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Uma ilha sombria, coberta por ruínas de um reino esquecido. Criaturas misteriosas espreitam entre os escombros, e poucos aventureiros ousam permanecer por muito tempo. A ilha está sob o controle de um temido Imperador do Mar.</p>` },
-        { nome: "Kyuka", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Uma ilha de clima ameno e forte economia pesqueira, antes marcada por pequenos vilarejos costeiros e festivais sazonais.</p>` },
-        { nome: "Little Garden", afiliacaoTexto: "Desabitada", afiliacaoClasse: "despovoada", descricao: `<p style="margin-bottom: 15px;">Uma ilha isolada, onde a vida selvagem permaneceu intocada por séculos. Dinossauros e outros seres pré-históricos habitam a região, tornando-a um verdadeiro desafio para exploradores.</p>` },
-        { nome: "Long Ring Long Land", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Uma ilha peculiar que se estende em anéis de terra interligados. De tempos em tempos, o recuo das marés revela novas passagens e altera o formato da ilha.</p>` },
-        { nome: "Reino Lulusia", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">O Reino Lulusia é um lugar de clima ameno, com colinas suaves, campos férteis e cidades bem cuidadas de aparência clássica. O povo é educado e contido, acostumado a seguir regras e respeitar autoridades, mas há uma tensão silenciosa sob a aparência ordeira, como se muitos sorrisos fossem forçados. A vida é tranquila para quem se encaixa, mas rígida para quem pensa diferente.</p>` },
-        { nome: "Mar do Triângulo Florian", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma região coberta por uma névoa densa, conhecida por engolir embarcações inteiras. Muitos marinheiros evitam essa rota, temendo as lendas sobre fantasmas e monstros marinhos. Toda navegação passando por esse local deve ser narrada por um ADM.</p>` },
-        { nome: "Mary Geoise", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">O coração do Governo Mundial, onde os governantes mais influentes residem. O local é cercado por muralhas imponentes e protegido por exércitos de elite.</p>` },
-        { nome: "Merveille", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Uma ilha selvagem cercada por ilhotas menores. A flora da região contém uma substância única chamada QI, responsável por acelerar a evolução de algumas criaturas locais.</p>` },
-        { nome: "Momoiro", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">A ilha onde se localiza o Reino de Kamabakka, lar de indivíduos que seguem uma cultura própria baseada na beleza e na graça.</p>` },
-        { nome: "Namakura", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Uma ilha devastada pela pobreza, onde seus habitantes vivem em condições precárias. A "Terra da Pobreza" já foi um reino próspero, mas guerras e saques reduziram seu povoado a meras sombras do passado. Atualmente, a ilha está sob o controle de um senhor da guerra pirata.</p>` },
-        { nome: "Nanimonai", afiliacaoTexto: "Desabitada", afiliacaoClasse: "despovoada", descricao: `<p style="margin-bottom: 15px;">Uma ilha desabitada antes de Alabasta. Suas terras áridas e ausência de recursos fazem dela um local de passagem, raramente visitado por navegantes.</p>` },
-        { nome: "Pucci", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Famosa por sua culinária requintada, é chamada de "A Cidade Gourmet" devido à sua grande concentração de chefs renomados.</p>` },
-        { nome: "Sabaody", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Um arquipélago formado por gigantescas árvores de mangue. Sua proximidade com a Red Line faz dela um ponto de parada obrigatório para navegantes em busca de novas rotas.</p><div style="margin-top: 30px; margin-bottom: 30px;"><h4 class="highlight-text" style="margin-bottom: 15px;">Ilha dos Homens-Peixe</h4><p style="margin-bottom: 15px; margin-left: 20px;"><strong>Afiliação:</strong> <i>Pirata</i></p><p style="margin-left: 20px;">Uma cidade subaquática habitada por homens-peixe e sereianos. Sua localização serve como ponto de travessia entre os mares, mas muitos humanos têm dificuldade para obter passagem segura. Esta ilha está sob o controle do grande Imperador do Mar David The Statue.</p></div>` },
-        { nome: "San Faldo", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Uma cidade movimentada, famosa por seus festivais exuberantes e carnaval interminável.</p>` },
-        { nome: "Sandy", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">A ilha onde se encontra o Reino de Alabasta, uma das maiores civilizações da Grand Line. Seu deserto escaldante esconde oásis e segredos antigos. Atualmente, a ilha pertence a poderosos Imperadores dos Mares que disputam influência sobre a região.</p>` },
-        { nome: "Water 7", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma cidade conhecida por seus construtores navais, responsáveis por embarcações de qualidade excepcional. Seu sistema de canais a torna uma metrópole única na Grand Line.</p>` }
+        { nome: "Baltigo", nivel: 7, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Banaro", nivel: 5, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Base da Marinha G-02", nivel: 5, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Base da Marinha G-08", nivel: 6, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Boin", nivel: 6, afiliacaoTexto: "???", afiliacaoClasse: "revolucionaria", descricao: `<p class="sx37">???</p>` },
+        { nome: "Cactus", nivel: 5, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Corrente Tarai", nivel: 7, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Drum", nivel: 5, afiliacaoTexto: "???", afiliacaoClasse: "despovoada", descricao: `<p class="sx37">???</p>` },
+        { nome: "Foolshout", nivel: 6, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Ilha Spa", nivel: 5, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Jaya", nivel: 6, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Karakuri", nivel: 7, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Kenzan", nivel: 6, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Kuraigana", nivel: 7, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Kyuka", nivel: 5, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Little Garden", nivel: 6, afiliacaoTexto: "???", afiliacaoClasse: "despovoada", descricao: `<p class="sx37">???</p>` },
+        { nome: "Long Ring Long Land", nivel: 5, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Reino Lulusia", nivel: 5, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Mar do Triângulo Florian", nivel: 6, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Mary Geoise", nivel: 7, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Merveille", nivel: 6, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Momoiro", nivel: 6, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Namakura", nivel: 5, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Nanimonai", nivel: 5, afiliacaoTexto: "???", afiliacaoClasse: "despovoada", descricao: `<p class="sx37">???</p>` },
+        { nome: "Pucci", nivel: 5, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Sabaody", nivel: 7, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "San Faldo", nivel: 5, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Sandy", nivel: 7, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Water 7", nivel: 6, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` }
     ],
     "Novo Mundo": [
-        { nome: "Applenine", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Uma ilha fértil e exuberante, conhecida por suas vastas plantações de maçãs únicas, chamadas de "Nove-Sabores", devido à variedade de gostos que uma única maçã pode oferecer. Situada próxima a outras ilhas influentes, Applenine prospera como um centro comercial independente, atraindo comerciantes e aventureiros. No entanto, sua posição estratégica também a torna alvo frequente de piratas e facções em busca de domínio sobre suas terras produtivas.</p>` },
-        { nome: "Base da Marinha G-09", afiliacaoTexto: "Vanguarda Popular Revolucionária", afiliacaoClasse: "revolucionaria", descricao: `<p style="margin-bottom: 15px;">Localizada em uma área estratégica do Novo Mundo, a Base da Marinha G-09 é uma fortaleza flutuante construída sobre uma ilha artificial reforçada com aço naval. Apelidada de "Forte da Aurora" devido ao brilho dourado que reflete em suas muralhas ao amanhecer, essa base é um dos principais pontos de defesa contra piratas que tentam invadir territórios sob controle do Governo Mundial. Seu comandante é um estrategista infame, conhecido por suas táticas defensivas e emboscadas no mar. A G-09 também serve como um centro de treinamento para novos marinheiros, moldando futuros combatentes para enfrentar as ameaças do Novo Mundo.</p>` },
-        { nome: "Base da Marinha G-13", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Escondida em meio a ilhas rochosas e bancos de neblina traiçoeiros, a G-13 é um centro de pesquisa e desenvolvimento militar, onde a Marinha testa novas armas e embarcações projetadas para enfrentar as ameaças do Novo Mundo. Seu acesso é altamente restrito, e poucas pessoas além de seus próprios engenheiros e oficiais conhecem sua localização exata. Rumores entre os marinheiros dizem que a G-13 abriga protótipos tão destrutivos que o Governo Mundial mantém sua existência em segredo, temendo que sua tecnologia caia em mãos erradas.</p>` },
-        { nome: "Base da Marinha G-14", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Situada sobre uma série de falésias elevadas, a G-14 se destaca por sua posição privilegiada, permitindo que seus vigias enxerguem grandes distâncias no horizonte. Essa base é especializada em combates aéreos e tem um esquadrão próprio de navios leves, capazes de realizar ataques rápidos e missões de interceptação. Seus oficiais são treinados para operações em altitudes elevadas, e alguns rumores dizem que a base mantém uma parceria secreta com uma tribo de guerreiros que dominam os céus.</p>` },
-        { nome: "Base da Marinha G-15", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">A G-15 é uma das bases mais fortificadas do Novo Mundo, construída sobre uma imensa doca naval que abriga frotas de guerra da Marinha. Conhecida como "O Dique de Ferro", essa base é o maior ponto de reabastecimento e manutenção de navios da Marinha na região. Sua estrutura é reforçada com camadas de metal, tornando-a resistente a bombardeios e ataques diretos. Os engenheiros navais mais talentosos do Governo Mundial operam aqui, criando embarcações e armas avançadas para combater a crescente ameaça pirata.</p>` },
-        { nome: "Dressrosa", afiliacaoTexto: "Governo Mundial/Marinha | Independente", afiliacaoClasse: "misto", descricao: `<p style="margin-bottom: 15px;">Um reino situado no Novo Mundo, Dressrosa é famoso por sua arquitetura deslumbrante e tradições culturais que misturam festivais vibrantes e um código de honra rigoroso entre seus guerreiros. O reino mantém relações estreitas com o Governo Mundial, garantindo proteção contra piratas e invasores, mas também gerando insatisfação entre aqueles que desejam maior independência. As ruas de Dressrosa são sempre movimentadas, repletas de artistas, duelistas e comerciantes de todo o mundo.</p><div style="margin-top: 30px; margin-bottom: 30px;"><h4 class="highlight-text" style="margin-bottom: 15px;">Green Bit</h4><p style="margin-bottom: 15px; margin-left: 20px;"><strong>Afiliação:</strong> <i>Independente</i></p><p style="margin-left: 20px;">Green Bit é um lugar misterioso e selvagem, onde a natureza reina sem interferência dos humanos. Atravessar a antiga ponte de ferro que liga Dressrosa até aqui é um desafio, com criaturas marinhas gigantes sempre à espreita. Mas o verdadeiro segredo da ilha está escondido sob as raízes das árvores gigantes: o reino dos Tontatta, pequeninos ágeis e incrivelmente fortes que vivem em harmonia com a floresta. Para quem chega sem conhecer os costumes, pode parecer que a ilha é desabitada, mas basta um passo em falso para sentir a velocidade de um golpe dos pequenos guerreiros.</p></div>` },
-        { nome: "Egghead", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Uma ilha cercada por um mistério denso, Egghead abriga um dos mais avançados centros de pesquisa do Governo Mundial. Poucos sabem o que realmente acontece em suas instalações, mas rumores falam de experimentos científicos inovadores, desde aprimoramento de armamentos até estudos sobre os segredos do próprio mar. Sua localização isolada a torna quase impenetrável, sendo vigiada constantemente pela Marinha e por guardiões autômatos desconhecidos.</p>` },
-        { nome: "Elbaf", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">O poderoso reino dos gigantes, conhecido por sua sociedade guerreira e valores baseados em honra e força. Governado por um conselho de anciãos e grandes chefes de clãs, Elbaf se mantém isolado do mundo, raramente aceitando forasteiros. Sua frota de navios colossais e guerreiros lendários faz com que seja respeitado e temido. As histórias de seus maiores guerreiros são passadas de geração em geração, e apenas os mais fortes entre os gigantes podem sonhar em se tornar lendas em Elbaf.</p>` },
-        { nome: "Foodvalten", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Uma ilha de grande riqueza gastronômica, Foodvalten é um paraíso para os amantes da comida e um ponto crucial para comerciantes de especiarias raras. Seus mercados oferecem desde pratos exóticos até bebidas fermentadas em cavernas subterrâneas por décadas. Devido à sua abundância, a ilha sempre foi disputada por piratas, sendo atualmente governada por forças que impõem sua autoridade à base de ferro e fogo, transformando Foodvalten em um território perigoso para forasteiros.</p>` },
-        { nome: "Hachinosu", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Conhecida como a "Ilha Colmeia", Hachinosu é um refúgio para foras-da-lei e uma terra sem leis. Diferentes tripulações chegam e partem, negociando, duelando e tramando alianças. As tavernas nunca fecham, e cada beco pode esconder um segredo sombrio. Atualmente, a ilha está sob o domínio de Noctis, da tripulação dos Generais Divinos.</p>` },
-        { nome: "Mystoria", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Uma ilha que parece flutuar entre a realidade e a lenda, Mystoria é cercada por névoas enigmáticas que confundem navegadores. Muitas tripulações que chegam aqui nunca mais são vistas, enquanto outras retornam com histórias sobre criaturas impossíveis e cidades fantasmagóricas. Alguns acreditam que a ilha é protegida por uma civilização oculta, enquanto outros veem Mystoria apenas como um jogo cruel do mar.</p>` },
-        { nome: "Prodence", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Um reino orgulhoso e independente, Prodence é famoso por seus guerreiros destemidos e por sua monarquia que valoriza a força e a bravura. Seus soldados treinam desde a infância, preparando-se para batalhas que garantam a soberania de seu povo. O rei governa com mão firme, buscando manter sua posição no sempre volátil cenário político do Novo Mundo.</p>` },
-        { nome: "Punk Hazard", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Punk Hazard é uma ilha vulcânica onde o Governo Mundial mantém grandes fornalhas e fundições para a produção de armas e navios da Marinha. Suas montanhas expelem fumaça constantemente, alimentando forjas gigantescas que derretem metais raros extraídos das profundezas da ilha. O local também abriga um centro de pesquisas avançadas, onde cientistas estudam novas tecnologias militares em segredo. Devido ao calor intenso e à atividade vulcânica, a ilha é fortemente patrulhada.</p>` },
-        { nome: "Raijin", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Uma ilha perpetuamente envolta por tempestades violentas, onde relâmpagos cortam o céu sem cessar. Suas montanhas são lar de tribos isoladas que desenvolveram resistência às tempestades, tornando-se guerreiros formidáveis. Poucos ousam se aventurar em Raijin, mas aqueles que sobrevivem falam de tesouros ocultos e da possibilidade de dominar o próprio trovão.</p>` },
-        { nome: "Risky Red", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Conhecida como a "Ilha dos Atiradores", Risky Red é um território onde a mira perfeita decide quem vive e quem morre. As tavernas são palco de desafios constantes, e qualquer desentendimento pode resultar em um duelo de pistolas. A ilha está sob o controle de um poderoso Imperador do Mar, tornando o local ainda mais perigoso para visitantes despreparados.</p>` },
-        { nome: "Wano", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Um país fechado para o mundo exterior, onde samurais seguem um rígido código de conduta e honram a tradição de seus ancestrais. Isolado por suas montanhas e mares traiçoeiros, Wano mantém sua cultura e governo sem interferência do Governo Mundial. No entanto, rumores dizem que sua paz interna esconde conflitos entre clãs e traições silenciosas. Atualmente, a ilha está sob o domínio de um Imperador do Mar, envolvido em disputas territoriais contínuas.</p>` },
-        { nome: "Whole Cake", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Um arquipélago coberto por vegetação vibrante e construções peculiares, Whole Cake é um paraíso de excessos onde festas nunca terminam. As ilhas prosperam por meio de alianças e negociações secretas, tornando-se um dos territórios mais influentes do Novo Mundo. No passado, todo o arquipélago esteve sob o domínio de uma Imperatriz do Mar, cuja influência ainda marca a região.</p>` },
-        { nome: "Yukiryu", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Uma ilha de inverno coberta por florestas geladas e montanhas intransponíveis. Suas cavernas abrigam criaturas lendárias e guerreiros nômades que vivem em harmonia com a neve. A beleza de Yukiryu contrasta com sua hostilidade, pois poucos sobrevivem ao frio e às tempestades repentinas que assolam a região</p>` }
+        { nome: "Applenine", nivel: 8, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Base da Marinha G-09", nivel: 9, afiliacaoTexto: "???", afiliacaoClasse: "revolucionaria", descricao: `<p class="sx37">???</p>` },
+        { nome: "Base da Marinha G-13", nivel: 9, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Base da Marinha G-14", nivel: 9, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Base da Marinha G-15", nivel: 9, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Dressrosa", nivel: 9, afiliacaoTexto: "???", afiliacaoClasse: "misto", descricao: `<p class="sx37">???</p>` },
+        { nome: "Egghead", nivel: 9, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Elbaf", nivel: 9, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Foodvalten", nivel: 8, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Hachinosu", nivel: 8, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Mystoria", nivel: 8, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Prodence", nivel: 8, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Punk Hazard", nivel: 9, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Raijin", nivel: 9, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Risky Red", nivel: 10, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Wano", nivel: 10, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Whole Cake", nivel: 9, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Yukiryu", nivel: 8, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` }
     ],
     "Calm Belt": [
-        { nome: "Amazon Lily", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Amazon Lily é uma ilha localizada no Calm Belt, cercada por águas infestadas de Reis do Mar, o que a torna isolada e de difícil acesso. A ilha é governada pelas guerreiras da Tribo Kuja, uma sociedade exclusivamente feminina conhecida por sua força em combate e pelo domínio do Haki. A cultura local valoriza a força e a independência, e os homens são estritamente proibidos de permanecer na ilha. Devido ao seu isolamento e às habilidades excepcionais de suas habitantes, Amazon Lily é um dos lugares mais singulares do mundo.</p>` },
-        { nome: "Base da Marinha G-05", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Base flutuante da Marinha. Fronteira da Grand Line com o East Blue no Calm Belt.</p>` },
-        { nome: "Base da Marinha G-06", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Base flutuante da Marinha. Fronteira da Grand Line com o North Blue no Calm Belt.</p>` },
-        { nome: "Base da Marinha G-07", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Base flutuante da Marinha. Fronteira da Grand Line com o West Blue no Calm Belt.</p>` },
-        { nome: "Ecdysis", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Antiga base da Marinha. Após as Piratas Supernova da tripulação Lótus de Ferro, <u>Astarion D. Emiri</u> e <u>Kozuki Ryōshū</u>, matarem os dois Vice-Almirantes responsáveis por cuidar do local, <u>MahaD Mnaj</u> e <u>Serm D'yos</u>, e tirarem também a vida de 62.000 marinheiros, o local foi abandonado pela Marinha. Fronteira da Grand Line com o South Blue no Calm Belt.</p>` },
-        { nome: "Impel Down", afiliacaoTexto: "Governo Mundial/Marinha", afiliacaoClasse: "marinha", descricao: `<p style="margin-bottom: 15px;">Impel Down é uma prisão submarina de segurança máxima administrada pelo Governo Mundial, situada no Calm Belt e integrada à Corrente Tarai. Junto com Marineford e Enies Lobby, forma um dos três grandes baluartes da justiça no Paraíso. Destinada a manter os criminosos e piratas mais perigosos sob rigorosa vigilância, a fortaleza é praticamente impenetrável. Sua estrutura imponente e seus guardas implacáveis fazem dela um verdadeiro pesadelo para qualquer detento.</p>` },
-        { nome: "Rusukaina", afiliacaoTexto: "Vanguarda Popular Revolucionária", afiliacaoClasse: "revolucionaria", descricao: `<p style="margin-bottom: 15px;">Rusukaina é uma ilha inóspita localizada no Calm Belt, caracterizada por suas condições extremas e hostis. O clima na ilha muda drasticamente 48 vezes ao longo do ano, tornando o ambiente imprevisível e desafiador. Além disso, a região é habitada por diversas criaturas selvagens e extremamente perigosas, dificultando ainda mais a sobrevivência de qualquer visitante. Devido a esses fatores, Rusukaina é um local ideal para o desenvolvimento de habilidades de combate e resistência, sendo um verdadeiro teste para aqueles que ousam enfrentar seus perigos.</p>` },
-        { nome: "Shitsurakujima", afiliacaoTexto: "Vanguarda Popular Revolucionária", afiliacaoClasse: "revolucionaria", descricao: `<p style="margin-bottom: 15px;">Shitsurakujima é uma ilha remota e isolada localizada no Calm Belt. É um território montanhoso coberto por florestas densas e constantemente assolado por um clima glacial. Ventos cortantes, tempestades de neve frequentes e terrenos traiçoeiros tornaram a ilha inóspita e praticamente inabitável</p>` }
+        { nome: "Amazon Lily", nivel: 8, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Base da Marinha G-05", nivel: 7, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Base da Marinha G-06", nivel: 7, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Base da Marinha G-07", nivel: 7, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Ecdysis", nivel: 8, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Impel Down", nivel: 9, afiliacaoTexto: "???", afiliacaoClasse: "marinha", descricao: `<p class="sx37">???</p>` },
+        { nome: "Rusukaina", nivel: 8, afiliacaoTexto: "???", afiliacaoClasse: "revolucionaria", descricao: `<p class="sx37">???</p>` },
+        { nome: "Shitsurakujima", nivel: 8, afiliacaoTexto: "???", afiliacaoClasse: "revolucionaria", descricao: `<p class="sx37">???</p>` }
     ],
     "Ilhas Sem Localização Exata": [
-        { nome: "Arkham Island", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `` },
-        { nome: "Gran Tesoro", afiliacaoTexto: "Pirata", afiliacaoClasse: "pirata", descricao: `<p style="margin-bottom: 15px;">Gran Tesoro é um navio enorme com uma metrópole construída sobre ele, sendo a maior cidade de entretenimento do mundo.</p>` },
-        { nome: "Ilha do Sol", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `` },
-        { nome: "Reino de Atlantis", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `` },
-        { nome: "Zou", afiliacaoTexto: "Independente", afiliacaoClasse: "independente", descricao: `<p style="margin-bottom: 15px;">Zou é uma ilha situada nas costas de um enorme elefante com cerca de 1.000 anos de idade, que percorre o Novo Mundo. É conhecida como uma "ilha fantasma" devido aos Log Pose serem incapazes de apontá-la. É a casa da Tribo Mink.</p>` }
+        { nome: "Arkham Island", nivel: "?", afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Gran Tesoro", nivel: 7, afiliacaoTexto: "???", afiliacaoClasse: "pirata", descricao: `<p class="sx37">???</p>` },
+        { nome: "Ilha do Sol", nivel: "?", afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Reino de Atlantis", nivel: "?", afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` },
+        { nome: "Zou", nivel: 9, afiliacaoTexto: "???", afiliacaoClasse: "independente", descricao: `<p class="sx37">???</p>` }
     ]
 };
 
-// Banco De Dados: Recursos e Materiais das Ilhas
 const recursosDasIlhas = {
     "Amazon Lily": ["Carvalho", "Pau-Brasil", "Pinheiro", "Materiais de Criadores 1", "Unobtainium", "Vibranium"],
     "Applenine": ["Pinheiro", "Materiais de Criadores 1", "Unobtainium"],
@@ -3903,7 +3707,45 @@ const recursosDasIlhas = {
     "Zou": ["Carvalho", "Pinheiro"]
 };
 
-// Renderização Dinâmica
+const NIVEIS_ILHAS = {
+    titulo: "Níveis das Ilhas",
+    aviso: "Mesmo que um Nível esteja escrito na descrição de uma ilha, esse Nível só é válido se a ilha pertencer a NPCs que não são comandados por jogadores. Se a ilha pertencer a personagens dos jogadores ou a NPCs dos jogadores, o Nível indicado não se aplica: ele está ali apenas para lembrar qual era o Nível da ilha quando o jogador a dominou.",
+    niveis: [
+        { nivel: 0, descricao: "Sem habitantes. Nenhuma ameaça humana, apenas a natureza e animais selvagens." },
+        { nivel: 1, descricao: "Civis e criminosos comuns. Sem Akuma no Mi e sem Haki." },
+        { nivel: 2, descricao: "Guardas, bandidos armados e piratas fracos. Ainda sem Akuma no Mi e sem Haki." },
+        { nivel: 3, descricao: "A partir daqui PODE haver usuários de Akuma no Mi simples (de baixo valor), mas ainda sem Haki." },
+        { nivel: 4, descricao: "PODE haver usuários de Akuma no Mi simples OU de Haki básico (raro e isolado), cada inimigo com um ou com o outro." },
+        { nivel: 5, descricao: "PODE haver Akuma no Mi simples E Haki básico no mesmo inimigo. Líderes e comandantes têm boas chances de ter um dos dois." },
+        { nivel: 6, descricao: "PODE haver Akuma no Mi de valor alto (até ฿1.000.000.000) OU Haki avançado. Os dois juntos são possíveis em comandantes." },
+        { nivel: 7, descricao: "PODE haver Akuma no Mi acima de ฿1.000.000.000 OU Haki avançado, e os dois juntos aparecem com frequência em comandantes e líderes." },
+        { nivel: 8, descricao: "PODE haver Akuma no Mi acima de ฿1.000.000.000 E Haki avançado no mesmo inimigo. Exércitos com Haki são possíveis." },
+        { nivel: 9, descricao: "Inimigos com Akuma no Mi acima de ฿1.000.000.000 e Haki avançado são esperados em grande número. PODE haver Haki do Rei em líderes." },
+        { nivel: 10, descricao: "O máximo de perigo: Haki do Rei, Akuma no Mi de topo e Haki avançado podem se combinar em qualquer inimigo importante." }
+    ] 
+};
+
+function renderizarPainelDeNiveis() {
+    const container = document.getElementById('niveis-ilhas-container');
+    if (!container) return;
+    const linhas = NIVEIS_ILHAS.niveis.map(n => `
+        <tr>
+            <td class="nivel-num">${n.nivel}</td>
+            <td>${n.descricao}</td>
+        </tr>`).join('');
+    container.innerHTML = `
+        <section class="niveis-painel">
+            <h2 class="title-quantico">${NIVEIS_ILHAS.titulo}</h2>
+            <div class="niveis-aviso"><strong>⚠ Atenção:</strong> ${NIVEIS_ILHAS.aviso}</div>
+            <div class="niveis-tabela-wrapper">
+                <table class="niveis-tabela">
+                    <thead><tr><th>Nível</th><th>O que representa</th></tr></thead>
+                    <tbody>${linhas}</tbody>
+                </table>
+            </div>
+        </section>`;
+}
+
 function renderizarIlhasDinamicas() {
     const container = document.getElementById('island-container');
     if (!container || !container.hasAttribute('data-mar')) return;
@@ -3912,7 +3754,7 @@ function renderizarIlhasDinamicas() {
     const ilhasDoMar = bancoDeIlhas[mar];
 
     if (!ilhasDoMar) {
-        container.innerHTML = `<p style="text-align: center; color: var(--text-color);">Nenhuma ilha cadastrada neste mar ainda.</p>`;
+        container.innerHTML = `<p class="sx42">Nenhuma ilha cadastrada neste mar ainda.</p>`;
         return;
     }
 
@@ -3920,18 +3762,18 @@ function renderizarIlhasDinamicas() {
 
     ilhasDoMar.forEach(ilha => {
         htmlGerado += `
-            <div class="island-item" data-name="${ilha.nome}" data-faction="${ilha.afiliacaoClasse}">
+            <div class="island-item" data-name="${ilha.nome}" data-faction="${ilha.afiliacaoTexto === '???' ? '' : ilha.afiliacaoClasse}">
                 <section class="content-section">
-                    <h2 class="title-quantico toggle-title" style="font-size: 32px; text-align: center; color: var(--accent-color); margin-bottom: 25px; cursor: pointer;">
-                        ${ilha.nome} <span class="toggle-icon">▼</span>
+                    <h2 class="title-quantico toggle-title sx43">
+                        ${ilha.nome} <span class="nivel-ilha">{NÍVEL ${ilha.nivel}}</span> <span class="toggle-icon">▼</span>
                     </h2>
                     
                     <div class="toggle-content">
-                        <p style="margin-bottom: 15px;"><strong>Afiliação:</strong> <i>${ilha.afiliacaoTexto}</i></p>
+                        <p class="sx37"><strong>Afiliação:</strong> <i>${ilha.afiliacaoTexto}</i></p>
                         ${ilha.descricao}
                     </div>
                 </section>
-                <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
+                <hr class="sx44">
             </div>
         `;
     });
@@ -3943,7 +3785,6 @@ function renderizarIlhasDinamicas() {
     }
 }
 
-// Carregamento de Locais de Materiais
 function carregarLocaisDeMateriais() {
     const elementosMaterial = document.querySelectorAll('.locais-material');
     if (elementosMaterial.length === 0) return;
@@ -3975,6 +3816,7 @@ function carregarLocaisDeMateriais() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
+    renderizarPainelDeNiveis();
     renderizarIlhasDinamicas();
     iniciarSistemaDeAbas();
     carregarLocaisDeMateriais();
@@ -3987,6 +3829,13 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         toggleAllBtn.addEventListener('click', () => {
+            const secoesFicha = document.querySelectorAll('details.nsf-secao');
+            if (secoesFicha.length) {
+                const algumaAberta = Array.from(secoesFicha).some(d => d.open);
+                secoesFicha.forEach(d => { d.open = !algumaAberta; });
+                toggleAllBtn.textContent = algumaAberta ? 'Expandir Tudo' : 'Retrair Tudo';
+                return;
+            }
             const toggleTitles = document.querySelectorAll('.toggle-title');
             if (!toggleTitles || toggleTitles.length === 0) return;
             const isAllCollapsed = toggleTitles[0] && !toggleTitles[0].classList.contains('collapsed');
@@ -4009,7 +3858,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 });
 
-// Loja de Ferreiros e Escudos
 const minerioHp = {
     'Aço Carbono': 2000,
     'Adamantium': 10000,
@@ -4038,7 +3886,18 @@ function carregarHpDosMinerios() {
 
 document.addEventListener('DOMContentLoaded', carregarHpDosMinerios);
 
-// Loja de Ferreiros: Preços
+const minerioNomes = {
+    'aco-carbono': 'Aço Carbono',
+    'adamantium': 'Adamantium',
+    'beskar': 'Beskar',
+    'ferro': 'Ferro',
+    'kairoseki': 'Kairoseki',
+    'mithril': 'Mithril',
+    'Rhaastmetal': 'Rhaastmetal',
+    'unobtainium': 'Unobtainium',
+    'vibranium': 'Vibranium'
+};
+
 const minerioPrices = {
     'aco-carbono': 60000000,
     'adamantium': 500000000,
@@ -4067,7 +3926,6 @@ function populateMinerioPrices() {
 
 document.addEventListener('DOMContentLoaded', populateMinerioPrices);
 
-// Abas com Retração e Expansão
 function iniciarSistemaDeAbas() {
     document.querySelectorAll('.toggle-title').forEach(title => {
         const newTitle = title.cloneNode(true);
@@ -4083,38 +3941,18 @@ function iniciarSistemaDeAbas() {
     });
 }
 
-// Calculadora de Minérios
 (function() {
-    const mineriosDisplay = {
-        'aco-carbono': 'Aço Carbono',
-        'adamantium': 'Adamantium',
-        'beskar': 'Beskar',
-        'ferro': 'Ferro',
-        'kairoseki': 'Kairoseki',
-        'mithril': 'Mithril',
-        'unobtainium': 'Unobtainium',
-        'vibranium': 'Vibranium'
-    };
+    const mineriosDisplay = Object.fromEntries(Object.entries(minerioNomes).filter(([chave]) => chave !== 'Rhaastmetal'));
 
     function formatNumberInputDisplay(value) {
         if (value == null) return '';
-        let v = String(value).replace(/[^0-9,\.]/g, '');
+        const v = String(value).replace(/[^0-9,]/g, '');
         if (v === '') return '';
-        let sepIndex = Math.max(v.lastIndexOf('.'), v.lastIndexOf(','));
-        let intPart = v;
-        let decPart = '';
-        if (sepIndex !== -1) {
-            intPart = v.slice(0, sepIndex);
-            decPart = v.slice(sepIndex + 1);
-        }
-        intPart = intPart.replace(/^0+(?=\d)/, '');
-        let intNum = intPart === '' ? 0 : parseInt(intPart, 10);
-        let formattedInt = intNum.toLocaleString('pt-BR');
-        if (decPart !== '') {
-            decPart = decPart.replace(/[^0-9]/g, '').slice(0,1);
-            return formattedInt + ',' + decPart;
-        }
-        return formattedInt;
+        const partes = v.split(',');
+        const temVirgula = partes.length > 1;
+        const inteiro = parseInt(partes[0] || '0', 10).toLocaleString('pt-BR');
+        if (!temVirgula) return inteiro;
+        return inteiro + ',' + partes.slice(1).join('').slice(0, 1);
     }
 
     function parseFormattedNumber(str) {
@@ -4147,23 +3985,27 @@ function iniciarSistemaDeAbas() {
         </div>
 
         <div id="calc-damasco-container" style="display:none; width: 100%;">
-            <div class="input-group" style="margin-bottom: 10px;">
+            <div class="input-group sx17">
                 <label>Composição 1 (Metal / Lingotes)</label>
-                <div style="display:flex; gap:10px;">
-                    <select id="calc-metal1" style="flex:2;">`+ optionsHTML +`</select>
-                    <input type="text" id="calc-peso1" value="1" style="flex:1;">
+                <div class="sx45">
+                    <select id="calc-metal1" class="sx46">`+ optionsHTML +`</select>
+                    <input type="text" id="calc-peso1" value="1" class="sx47">
                 </div>
             </div>
             <div class="input-group">
                 <label>Composição 2 (Metal / Lingotes)</label>
-                <div style="display:flex; gap:10px;">
-                    <select id="calc-metal2" style="flex:2;">`+ optionsHTML +`</select>
-                    <input type="text" id="calc-peso2" value="1" style="flex:1;">
+                <div class="sx45">
+                    <select id="calc-metal2" class="sx46">`+ optionsHTML +`</select>
+                    <input type="text" id="calc-peso2" value="1" class="sx47">
                 </div>
             </div>
         </div>
 
-        <div class="resultado-nav" id="calc-resultado" style="margin-top: 15px;">Total: ฿0</div>
+        <div class="input-group sx48">
+            <label class="sx49"><input type="checkbox" id="calc-ferreiro" class="sx50"> Sou Ferreiro (30% de desconto)</label>
+        </div>
+
+        <div class="resultado-nav sx48" id="calc-resultado">Total: ฿0</div>
     </div>
         `;
 
@@ -4176,6 +4018,7 @@ function iniciarSistemaDeAbas() {
         const inputPeso1 = document.getElementById('calc-peso1');
         const inputPeso2 = document.getElementById('calc-peso2');
         const spanResultado = document.getElementById('calc-resultado');
+        const chkFerreiro = document.getElementById('calc-ferreiro');
 
         function formatAndMaintain(e) {
             const el = e.target;
@@ -4211,13 +4054,15 @@ function iniciarSistemaDeAbas() {
                 valorFinal = preco * peso;
             }
 
+            if (chkFerreiro.checked) valorFinal = valorFinal * 0.7;
             spanResultado.style.color = '#4CAF50';
-            spanResultado.textContent = 'Total: ฿' + Math.round(valorFinal).toLocaleString('pt-BR');
+            spanResultado.textContent = 'Total: ฿' + Math.round(valorFinal).toLocaleString('pt-BR') + (chkFerreiro.checked ? ' (com 30% de desconto)' : '');
         }
 
         selectMetal.addEventListener('change', calcular);
         selectMetal1.addEventListener('change', calcular);
         selectMetal2.addEventListener('change', calcular);
+        chkFerreiro.addEventListener('change', calcular);
 
         [inputPeso, inputPeso1, inputPeso2].forEach(inp => {
             inp.addEventListener('input', function(e) { formatAndMaintain(e); calcular(); });
@@ -4235,17 +4080,11 @@ function iniciarSistemaDeAbas() {
 })();
 
 (function() {
-    const mineriosEscudo = {
-        "Aço Carbono": { preco10kg: 60000000, hp: minerioHp['Aço Carbono'] },
-        "Adamantium": { preco10kg: 500000000, hp: minerioHp['Adamantium'] },
-        "Beskar": { preco10kg: 300000000, hp: minerioHp['Beskar'] },
-        "Ferro": { preco10kg: 40000000, hp: minerioHp['Ferro'] },
-        "Kairoseki": { preco10kg: 4000000000, hp: minerioHp['Kairoseki'] },
-        "Mithril": { preco10kg: 400000000, hp: minerioHp['Mithril'] },
-        "Rhaastmetal": { preco10kg: '???', hp: minerioHp['Rhaastmetal'] },
-        "Unobtainium": { preco10kg: 150000000, hp: minerioHp['Unobtainium'] },
-        "Vibranium": { preco10kg: 500000000, hp: minerioHp['Vibranium'] }
-    };
+    const mineriosEscudo = {};
+    Object.entries(minerioNomes).forEach(([chave, nome]) => {
+        const preco = minerioPrices[chave];
+        mineriosEscudo[nome] = { preco10kg: preco === null ? '???' : preco, hp: minerioHp[nome] };
+    });
 
     function initCalculadoraEscudos() {
         const container = document.getElementById('calculadora-escudos-container');
@@ -4254,114 +4093,6 @@ function iniciarSistemaDeAbas() {
         const optionsHTML = Object.keys(mineriosEscudo).map(name => `<option value="${name}">${name}</option>`).join('');
 
         container.innerHTML = `
-    <style>
-        .escudo-calc-container {
-            background: var(--sidebar-bg);
-            padding: 30px;
-            border-radius: 12px;
-            border: 1px solid var(--sidebar-border);
-            max-width: 650px;
-            margin: 40px auto;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
-            font-family: 'Comfortaa', Verdana, sans-serif;
-            color: var(--text-color);
-        }
-
-        .escudo-calc-title {
-            font-family: 'Quantico', sans-serif;
-            font-size: 28px;
-            margin-top: 0;
-            margin-bottom: 25px;
-            text-align: center;
-            color: var(--accent-color);
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        .escudo-calc-field {
-            margin-bottom: 20px;
-        }
-
-        .escudo-calc-label {
-            display: block;
-            margin-bottom: 8px;
-            font-weight: 700;
-            font-size: 16px;
-        }
-
-        .escudo-calc-input-group {
-            display: flex;
-            gap: 10px;
-        }
-
-        .escudo-calc-select, .escudo-calc-input {
-            width: 100%;
-            padding: 12px 15px;
-            border-radius: 8px;
-            border: 1px solid var(--sidebar-border);
-            background: var(--bg-color);
-            color: var(--text-color);
-            font-size: 16px;
-            transition: border-color 0.3s;
-        }
-
-        .escudo-calc-select {
-            appearance: none;
-            background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23b0bec5%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095a17.6%2017.6%200%200%200%205.5-12.8c0-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E');
-            background-repeat: no-repeat;
-            background-position: right 15px top 50%;
-            background-size: 12px auto;
-            cursor: pointer;
-        }
-
-        .escudo-calc-select:focus, .escudo-calc-input:focus {
-            outline: none;
-            border-color: var(--accent-color);
-        }
-
-        .escudo-calc-results {
-            margin-top: 30px;
-            padding-top: 20px;
-            border-top: 2px dashed var(--sidebar-border);
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            font-size: 18px;
-        }
-
-        .escudo-calc-result-item {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 10px 15px;
-            border-radius: 8px;
-            background: rgba(255, 255, 255, 0.03);
-        }
-
-        .escudo-calc-result-item.total {
-            background: rgba(211, 47, 47, 0.1);
-            border: 1px solid rgba(211, 47, 47, 0.3);
-            font-weight: 700;
-            padding: 15px;
-        }
-
-        .escudo-calc-result-label {
-            font-weight: 400;
-        }
-
-        .escudo-calc-result-value {
-            font-family: 'Quantico', sans-serif;
-            font-weight: 700;
-            font-size: 20px;
-        }
-
-        .escudo-calc-result-value.positivo { color: #f44336; }
-        .escudo-calc-result-value.negativo { color: #4CAF50; }
-        
-        #calc-escudo-hp {
-            color: var(--accent-color);
-        }
-    </style>
     <div class="escudo-calc-container">
         <h2 class="escudo-calc-title">Calculadora de Escudos</h2>
         
@@ -4373,11 +4104,11 @@ function iniciarSistemaDeAbas() {
         <div class="escudo-calc-field">
             <label class="escudo-calc-label">Mão de Obra do Ferreiro (%)</label>
             <div class="escudo-calc-input-group">
-                <select id="calc-escudo-tipo-taxa" class="escudo-calc-select" style="flex: 1.5;">
+                <select id="calc-escudo-tipo-taxa" class="escudo-calc-select sx51">
                     <option value="1">Acréscimo (Taxa)</option>
                     <option value="-1">Desconto</option>
                 </select>
-                <input type="number" id="calc-escudo-taxa" class="escudo-calc-input" style="flex: 1;" min="0" max="25" value="0" placeholder="0 a 25">
+                <input type="number" id="calc-escudo-taxa" class="escudo-calc-input sx52" min="0" max="25" value="0" placeholder="0 a 25">
             </div>
         </div>
 
@@ -4392,11 +4123,11 @@ function iniciarSistemaDeAbas() {
             </div>
             <div class="escudo-calc-result-item total">
                 <span class="escudo-calc-result-label">Preço Total a Pagar:</span>
-                <strong id="calc-escudo-total" class="escudo-calc-result-value" style="color: #4CAF50; font-size: 24px;">฿0</strong>
+                <strong id="calc-escudo-total" class="escudo-calc-result-value sx53">฿0</strong>
             </div>
-            <div class="escudo-calc-result-item" style="border-top: 1px solid var(--sidebar-border); border-radius: 0; background: transparent; padding-top: 20px;">
+            <div class="escudo-calc-result-item sx54">
                 <span class="escudo-calc-result-label">HP do Escudo:</span>
-                <strong id="calc-escudo-hp" class="escudo-calc-result-value" style="font-size: 24px;">0</strong>
+                <strong id="calc-escudo-hp" class="escudo-calc-result-value sx55">0</strong>
             </div>
         </div>
     </div>
@@ -4514,11 +4245,11 @@ function iniciarSistemaDeAbas() {
     }
 
     function gerarCalendario(mes, ano) {
-        let htmlCal = '<div style="display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; text-align: center; margin-top: 15px;">';
+        let htmlCal = '<div class="sx56">';
         const diasSemana = ['D', 'S', 'T', 'Q', 'Q', 'S', 'S'];
         
         diasSemana.forEach(d => {
-            htmlCal += `<div style="font-weight: bold; color: var(--accent-color); padding: 5px 0;">${d}</div>`;
+            htmlCal += `<div class="sx57">${d}</div>`;
         });
 
         const primeiroDia = new Date(ano, mes - 1, 1).getDay();
@@ -4559,162 +4290,25 @@ function iniciarSistemaDeAbas() {
         if (!container) return;
 
         container.innerHTML = `
-        <style>
-            .jornal-box {
-                background: var(--sidebar-bg);
-                border: 1px solid var(--sidebar-border);
-                border-radius: 12px;
-                padding: 30px;
-                max-width: 800px;
-                margin: 0 auto;
-                box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-            }
-            .data-selector-btn {
-                background: var(--bg-color);
-                border: 2px solid var(--accent-color);
-                color: var(--accent-color);
-                font-family: 'Quantico', sans-serif;
-                font-size: 22px;
-                padding: 15px 30px;
-                border-radius: 8px;
-                cursor: pointer;
-                transition: all 0.3s ease;
-                display: block;
-                width: 100%;
-                text-align: center;
-                box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-            }
-            .data-selector-btn:hover {
-                background: var(--accent-color);
-                color: var(--sidebar-bg);
-            }
-            .calendario-panel {
-                display: none;
-                background: var(--sidebar-bg);
-                border: 1px solid var(--sidebar-border);
-                border-radius: 8px;
-                padding: 20px;
-                margin-top: 15px;
-                box-shadow: 0 5px 15px rgba(0,0,0,0.3);
-            }
-            .calendario-panel.show {
-                display: block;
-                animation: slideDown 0.3s ease;
-            }
-            .cal-header {
-                display: flex;
-                justify-content: space-between;
-                align-items: center;
-                border-bottom: 1px dashed var(--sidebar-border);
-                padding-bottom: 10px;
-            }
-            .cal-nav-btn {
-                background: transparent;
-                border: none;
-                color: var(--accent-color);
-                font-size: 20px;
-                cursor: pointer;
-                padding: 5px 15px;
-                transition: transform 0.2s;
-            }
-            .cal-nav-btn:hover {
-                transform: scale(1.2);
-            }
-            @keyframes slideDown {
-                from { opacity: 0; transform: translateY(-10px); }
-                to { opacity: 1; transform: translateY(0); }
-            }
-            .btn-dia-jornal:hover {
-                background: #d4af37 !important;
-                color: #fff !important;
-            }
-            .jornal-book-container {
-                margin-top: 40px;
-                position: relative;
-                width: 100%;
-                background: var(--bg-color);
-                border-radius: 4px;
-                border: 1px solid var(--sidebar-border);
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                overflow: hidden;
-            }
-            .jornal-page-image {
-                width: 100%;
-                height: auto;
-                display: block;
-                margin: 0 auto;
-                transition: transform 0.3s ease-out, opacity 0.3s ease-out;
-            }
-            .jornal-page-image.turning-forward {
-                transform: translateX(-50px);
-                opacity: 0;
-            }
-            .jornal-page-image.turning-backward {
-                transform: translateX(50px);
-                opacity: 0;
-            }
-            .jornal-nav-container {
-                display: flex;
-                justify-content: space-between;
-                align-items: center;
-                margin-top: 25px;
-            }
-            .jornal-btn-nav {
-                background: var(--sidebar-bg);
-                border: 1px solid var(--sidebar-border);
-                color: var(--text-color);
-                padding: 10px 20px;
-                border-radius: 6px;
-                cursor: pointer;
-                font-family: 'Quantico', sans-serif;
-                font-size: 16px;
-                transition: all 0.3s;
-            }
-            .jornal-btn-nav:hover:not(:disabled) {
-                border-color: var(--accent-color);
-                color: var(--accent-color);
-            }
-            .jornal-btn-nav:disabled {
-                opacity: 0.3;
-                cursor: not-allowed;
-            }
-            .jornal-contador-paginas {
-                font-family: 'Comfortaa', sans-serif;
-                font-size: 16px;
-                color: var(--text-color);
-                opacity: 0.8;
-            }
-            .img-placeholder {
-                padding: 50px;
-                text-align: center;
-                color: var(--text-color);
-                opacity: 0.5;
-                border: 2px dashed var(--sidebar-border);
-                border-radius: 8px;
-                width: 80%;
-            }
-        </style>
 
         <div class="jornal-box">
-            <div style="display: flex; gap: 10px; align-items: center;">
-                <button id="btn-edicao-ant" class="jornal-btn-nav" title="Edição Anterior" style="font-size: 24px; padding: 10px 20px;">◄</button>
-                <button id="btn-selecionar-data" class="data-selector-btn" style="flex: 1; margin: 0;"></button>
-                <button id="btn-edicao-prox" class="jornal-btn-nav" title="Próxima Edição" style="font-size: 24px; padding: 10px 20px;">►</button>
+            <div class="sx58">
+                <button id="btn-edicao-ant" class="jornal-btn-nav sx59" title="Edição Anterior">◄</button>
+                <button id="btn-selecionar-data" class="data-selector-btn sx60"></button>
+                <button id="btn-edicao-prox" class="jornal-btn-nav sx59" title="Próxima Edição">►</button>
             </div>
             
             <div id="painel-calendario" class="calendario-panel">
                 <div class="cal-header">
                     <button id="btn-cal-ant" class="cal-nav-btn">◄</button>
-                    <div id="txt-cal-mesano" style="font-family: 'Quantico', sans-serif; font-size: 18px; color: var(--accent-color);"></div>
+                    <div id="txt-cal-mesano" class="sx61"></div>
                     <button id="btn-cal-prox" class="cal-nav-btn">►</button>
                 </div>
                 <div id="calendario-grid"></div>
             </div>
 
             <div class="jornal-book-container">
-                <div id="jornal-imagem-render" style="width: 100%; display: flex; justify-content: center; padding: 0;"></div>
+                <div id="jornal-imagem-render" class="sx62"></div>
             </div>
 
             <div class="jornal-nav-container">
@@ -4742,11 +4336,11 @@ function iniciarSistemaDeAbas() {
         function mostrarAvisoJornal(mensagem) {
             const overlay = document.createElement('div');
             overlay.innerHTML = `
-                <div style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(0, 0, 0, 0.8); z-index: 100000; display: flex; justify-content: center; align-items: center; backdrop-filter: blur(3px);">
-                    <div style="background: var(--sidebar-bg); padding: 30px; border-radius: 8px; border: 2px solid var(--accent-color); text-align: center; box-shadow: 0 8px 16px rgba(0,0,0,0.8); max-width: 400px; width: 90%; animation: slideDown 0.3s ease;">
-                        <h2 style="color: var(--accent-color); font-family: 'Quantico', sans-serif; margin-bottom: 15px; font-size: 22px;">AVISO DO JORNAL</h2>
-                        <p style="color: var(--text-color); font-family: 'Comfortaa', sans-serif; font-size: 16px; margin-bottom: 25px;">${mensagem}</p>
-                        <button id="btn-fechar-aviso" style="background: var(--accent-color); color: #000000; border: none; padding: 10px 20px; font-family: 'Quantico', sans-serif; font-weight: bold; font-size: 16px; border-radius: 4px; cursor: pointer; width: 100%; transition: transform 0.2s;">OK</button>
+                <div class="sx63">
+                    <div class="sx64">
+                        <h2 class="sx65">AVISO DO JORNAL</h2>
+                        <p class="sx66">${mensagem}</p>
+                        <button id="btn-fechar-aviso" class="sx67">OK</button>
                     </div>
                 </div>
             `;
@@ -4850,7 +4444,7 @@ function iniciarSistemaDeAbas() {
                 imgElement.className = "jornal-page-image";
                 
                 imgElement.onerror = function() {
-                    imgElement.outerHTML = `<div class="img-placeholder" style="width: 100%;">Imagem não encontrada.<br><br>Avise o <a href="https://wa.link/b6zcmn" target="_blank">ADM Herikliz</a> que a imagem não está aqui, e ele a colocará assim que possível.</div>`;
+                    imgElement.outerHTML = `<div class="img-placeholder sx68">Imagem não encontrada.<br><br>Avise o <a href="https://wa.link/b6zcmn" target="_blank">ADM Herikliz</a> que a imagem não está aqui, e ele a colocará assim que possível.</div>`;
                 };
 
                 if (direcaoAnimacao === 'forward') {
@@ -4981,11 +4575,20 @@ function iniciarSistemaDeAbas() {
     }
 })();
 
-// Ordenação de Procurados
 function initBountySort() {
     const select = document.getElementById('sort-bounties');
     const grid = document.querySelector('.bounty-grid');
     if (!select || !grid) return;
+
+    if (grid.dataset.vazio && !grid.querySelector('.bounty-card')) {
+        const aviso = document.createElement('p');
+        aviso.className = 'bounty-empty';
+        aviso.textContent = grid.dataset.vazio;
+        grid.appendChild(aviso);
+        const controles = select.closest('.bounty-controls');
+        if (controles) controles.style.display = 'none';
+        return;
+    }
 
     function sortCards() {
         const cards = Array.from(grid.querySelectorAll('.bounty-card'));
@@ -5021,7 +4624,6 @@ function initBountySort() {
 
 if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initBountySort); } else { initBountySort(); }
 
-// Ordenação de Aparências
 function initGallerySort() {
     if (!window.location.pathname.includes('aparencias.html')) return;
 
@@ -5108,7 +4710,6 @@ function initGallerySort() {
     sortGallery();
 }
 
-// Múltiplas Imagens
 function initGalleryMultipleImages() {
     if (!window.location.pathname.includes('aparencias.html')) return;
 
@@ -5706,7 +5307,6 @@ document.addEventListener('DOMContentLoaded', () => {
             if (inputCartazNome) inputCartazNome.addEventListener('input', drawCartaz);
             if (inputCartazRecompensa) {
                 inputCartazRecompensa.addEventListener('input', (e) => {
-                    // Aceita só números naturais e coloca os pontos (591039213 -> 591.039.213)
                     const digitos = e.target.value.replace(/\D/g, '').replace(/^0+(?=\d)/, '');
                     e.target.value = digitos.replace(/\B(?=(\d{3})+(?!\d))/g, '.');
                     drawCartaz();
@@ -5955,28 +5555,6 @@ document.addEventListener('DOMContentLoaded', () => {
 function initLinhagensAutomacao() {
     if (!window.location.pathname.includes('linhagens.html') && !window.location.pathname.includes('racas.html')) return;
     
-    if (!document.getElementById('admin-vaga-style')) {
-        const style = document.createElement('style');
-        style.id = 'admin-vaga-style';
-        style.innerHTML = `
-            @keyframes rainbowText {
-                0% { color: #ff0000; }
-                15% { color: #ff7f00; }
-                30% { color: #ffff00; }
-                45% { color: #00ff00; }
-                60% { color: #0000ff; }
-                75% { color: #4b0082; }
-                90% { color: #8b00ff; }
-                100% { color: #ff0000; }
-            }
-            .admin-vaga-rainbow {
-                animation: rainbowText 5s linear infinite;
-                font-weight: bold;
-            }
-        `;
-        document.head.appendChild(style);
-    }
-
     const vagasHeaders = Array.from(document.querySelectorAll('h4.highlight-text, h5.highlight-text')).filter(h => h.textContent.includes('Vagas'));
     vagasHeaders.forEach(header => {
         let ul = header.nextElementSibling;
@@ -6028,10 +5606,12 @@ function initLinhagensAutomacao() {
                 adminHeader.textContent = `Vaga de ADM:`;
                 
                 const adminUl = document.createElement('ul');
+                adminUl.className = ul.className;
                 adminUl.style.cssText = ul.style.cssText;
                 
                 const adminLi = document.createElement('li');
                 if (normalLis.length > 0) {
+                    adminLi.className = normalLis[0].className;
                     adminLi.style.cssText = normalLis[0].style.cssText;
                 } else {
                     adminLi.style.marginBottom = '8px';
@@ -6153,9 +5733,8 @@ function initMeitosAutomacao() {
     });
 }
 
-window.copiarTextoDoSubmundo = function() {
+window.copiarTextoDoSubmundo = function(botao) {
     const caixa = document.getElementById('caixa-texto-informativa');
-    const botao = event.target;
     
     if (!caixa) return;
     
@@ -6728,17 +6307,17 @@ document.addEventListener('DOMContentLoaded', () => {
                 const coordName = animais[r-1] + emojisColunas[c-1];
 
                 const modalHtml = `
-                <div id="batalha-modal-jogadores" style="position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.8);z-index:999999;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(3px);">
-                    <div style="background:var(--sidebar-bg);padding:30px;border:2px solid var(--accent-color);border-radius:12px;text-align:center;max-width:400px;width:90%;">
-                        <h3 style="color:var(--accent-color);margin-bottom:20px;font-family:'Quantico',sans-serif;">Para quem vai a coordenada ${coordName}?</h3>
-                        <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:15px;max-height:30vh;overflow-y:auto;padding-right:5px;">
-                            ${jogadores.length > 0 ? jogadores.map(j => `<button class="btn-selecionar-jog" data-idx="${j.idx}" style="padding:12px;background:var(--bg-color);border:1px solid var(--sidebar-border);color:var(--text-color);cursor:pointer;border-radius:6px;font-family:'Comfortaa',sans-serif;font-weight:bold;transition:border-color 0.2s;">${j.nome}</button>`).join('') : '<p style="color:var(--text-color);font-size:14px;margin:0;">Nenhum jogador na lista.</p>'}
+                <div id="batalha-modal-jogadores" class="sx69">
+                    <div class="sx70">
+                        <h3 class="sx71">Para quem vai a coordenada ${coordName}?</h3>
+                        <div class="sx72">
+                            ${jogadores.length > 0 ? jogadores.map(j => `<button class="btn-selecionar-jog sx73" data-idx="${j.idx}">${j.nome}</button>`).join('') : '<p class="sx74">Nenhum jogador na lista.</p>'}
                         </div>
-                        <div style="display:flex; gap:10px; margin-bottom:20px;">
-                            <input type="text" id="novo-jogador-nome-modal" placeholder="Ou digite o nome..." style="flex:1; padding:10px; border-radius:6px; border:1px solid var(--sidebar-border); background:var(--bg-color); color:var(--text-color); font-family:'Comfortaa',sans-serif;">
-                            <button id="btn-add-jog-modal" class="btn-admin" style="margin:0; padding:10px; width:auto;">➕ Dar</button>
+                        <div class="sx75">
+                            <input type="text" id="novo-jogador-nome-modal" placeholder="Ou digite o nome..." class="sx76">
+                            <button id="btn-add-jog-modal" class="btn-admin sx77">➕ Dar</button>
                         </div>
-                        <button id="btn-cancelar-modal-jog" class="btn-clear-admin" style="margin:0;width:100%;">Cancelar</button>
+                        <button id="btn-cancelar-modal-jog" class="btn-clear-admin sx78">Cancelar</button>
                     </div>
                 </div>`;
 
@@ -6769,15 +6348,16 @@ document.addEventListener('DOMContentLoaded', () => {
                     const containerJogadoresBatalha = document.getElementById('container-batalha-jogadores');
                     const newRow = document.createElement('div');
                     newRow.className = 'batalha-jogador-row';
-                    newRow.style.cssText = 'display: flex; gap: 10px; align-items: center;';
+                    newRow.classList.add('sx58');
                     newRow.innerHTML = `
-                        <button class="btn-mover-cima-jogador btn-admin" style="margin: 0; padding: 10px; width: auto; background-color: transparent; border-color: var(--sidebar-border);" title="Mover para cima">⬆️</button>
-                        <button class="btn-mover-baixo-jogador btn-admin" style="margin: 0; padding: 10px; width: auto; background-color: transparent; border-color: var(--sidebar-border);" title="Mover para baixo">⬇️</button>
-                        <input type="text" class="batalha-jogador-nome" placeholder="Nome do Jogador" value="${novoNome}" style="flex: 1; padding: 12px; border-radius: 8px; border: 1px solid var(--sidebar-border); background: var(--bg-color); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
-                        <input type="text" class="batalha-jogador-emojis" placeholder="Emojis (Ex: 🪙🆒🆕🆓💸)" value="${coordName}" style="flex: 2; padding: 12px; border-radius: 8px; border: 1px solid var(--sidebar-border); background: var(--bg-color); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
-                        <button class="btn-roubar-jogador btn-admin" style="margin: 0; padding: 10px 15px; width: auto; background-color: transparent; border-color: var(--sidebar-border);" title="Usar Roubar">♻️</button>
-                        <button class="btn-remover-jogador-batalha btn-clear-admin" style="margin: 0; padding: 10px 15px; width: auto;">❌</button>
+                        <button class="btn-mover-cima-jogador btn-admin sx79" title="Mover para cima">⬆️</button>
+                        <button class="btn-mover-baixo-jogador btn-admin sx79" title="Mover para baixo">⬇️</button>
+                        <input type="text" class="batalha-jogador-nome sx80" placeholder="Nome do Jogador">
+                        <input type="text" class="batalha-jogador-emojis sx81" placeholder="Emojis (Exemplo: 🪙🆒🆕🆓💸)" value="${coordName}">
+                        <button class="btn-roubar-jogador btn-admin sx82" title="Usar Roubar">♻️</button>
+                        <button class="btn-remover-jogador-batalha btn-clear-admin sx83">❌</button>
                     `;
+                    newRow.querySelector('.batalha-jogador-nome').value = novoNome;
                     containerJogadoresBatalha.appendChild(newRow);
 
                     boardState.revealed[r][c] = true;
@@ -6796,7 +6376,6 @@ document.addEventListener('DOMContentLoaded', () => {
             gerarGrid();
             renderBoard();
 
-            // Resultados dos Jogadores
             const containerJogadoresBatalha = document.getElementById('container-batalha-jogadores');
             const btnAddJogadorBatalha = document.getElementById('btn-add-jogador-batalha');
             const btnCopiarResultadosJogadores = document.getElementById('btn-copiar-resultados-jogadores');
@@ -6805,14 +6384,14 @@ document.addEventListener('DOMContentLoaded', () => {
                 btnAddJogadorBatalha.addEventListener('click', () => {
                     const row = document.createElement('div');
                     row.className = 'batalha-jogador-row';
-                    row.style.cssText = 'display: flex; gap: 10px; align-items: center;';
+                    row.classList.add('sx58');
                     row.innerHTML = `
-                        <button class="btn-mover-cima-jogador btn-admin" style="margin: 0; padding: 10px; width: auto; background-color: transparent; border-color: var(--sidebar-border);" title="Mover para cima">⬆️</button>
-                        <button class="btn-mover-baixo-jogador btn-admin" style="margin: 0; padding: 10px; width: auto; background-color: transparent; border-color: var(--sidebar-border);" title="Mover para baixo">⬇️</button>
-                        <input type="text" class="batalha-jogador-nome" placeholder="Nome do Jogador" style="flex: 1; padding: 12px; border-radius: 8px; border: 1px solid var(--sidebar-border); background: var(--bg-color); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
-                        <input type="text" class="batalha-jogador-emojis" placeholder="Emojis (Ex: 🪙🆒🆕🆓💸)" style="flex: 2; padding: 12px; border-radius: 8px; border: 1px solid var(--sidebar-border); background: var(--bg-color); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
-                        <button class="btn-roubar-jogador btn-admin" style="margin: 0; padding: 10px 15px; width: auto; background-color: transparent; border-color: var(--sidebar-border);" title="Usar Roubar">♻️</button>
-                        <button class="btn-remover-jogador-batalha btn-clear-admin" style="margin: 0; padding: 10px 15px; width: auto;">❌</button>
+                        <button class="btn-mover-cima-jogador btn-admin sx79" title="Mover para cima">⬆️</button>
+                        <button class="btn-mover-baixo-jogador btn-admin sx79" title="Mover para baixo">⬇️</button>
+                        <input type="text" class="batalha-jogador-nome sx80" placeholder="Nome do Jogador">
+                        <input type="text" class="batalha-jogador-emojis sx81" placeholder="Emojis (Exemplo: 🪙🆒🆕🆓💸)">
+                        <button class="btn-roubar-jogador btn-admin sx82" title="Usar Roubar">♻️</button>
+                        <button class="btn-remover-jogador-batalha btn-clear-admin sx83">❌</button>
                     `;
                     containerJogadoresBatalha.appendChild(row);
                 });
@@ -6931,14 +6510,14 @@ document.addEventListener('DOMContentLoaded', () => {
                         };
 
                         const modal1 = document.createElement('div');
-                        modal1.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.8);z-index:999999;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(3px);';
+                        modal1.classList.add('sx69');
                         modal1.innerHTML = `
-                            <div style="background:var(--sidebar-bg);padding:30px;border:2px solid var(--accent-color);border-radius:12px;text-align:center;max-width:400px;width:90%;">
-                                <h3 style="color:var(--accent-color);margin-bottom:20px;font-family:'Quantico',sans-serif;">De quem você quer roubar?</h3>
-                                <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:20px;max-height:40vh;overflow-y:auto;padding-right:5px;">
-                                    ${targets.map((t, i) => `<button class="btn-escolher-alvo" data-idx="${i}" style="padding:12px;background:var(--bg-color);border:1px solid var(--sidebar-border);color:var(--text-color);cursor:pointer;border-radius:6px;font-family:'Comfortaa',sans-serif;font-weight:bold;transition:border-color 0.2s;">${t.nome} (${t.inv.length} itens)</button>`).join('')}
+                            <div class="sx70">
+                                <h3 class="sx71">De quem você quer roubar?</h3>
+                                <div class="sx84">
+                                    ${targets.map((t, i) => `<button class="btn-escolher-alvo sx73" data-idx="${i}">${t.nome} (${t.inv.length} ${t.inv.length === 1 ? 'item' : 'itens'})</button>`).join('')}
                                 </div>
-                                <button id="btn-cancelar-roubo" class="btn-clear-admin" style="margin:0;width:100%;">Cancelar</button>
+                                <button id="btn-cancelar-roubo" class="btn-clear-admin sx78">Cancelar</button>
                             </div>
                         `;
                         document.body.appendChild(modal1);
@@ -6951,18 +6530,18 @@ document.addEventListener('DOMContentLoaded', () => {
                                 let target = targets[parseInt(this.dataset.idx)];
                                 
                                 const modal2 = document.createElement('div');
-                                modal2.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.8);z-index:999999;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(3px);';
+                                modal2.classList.add('sx69');
                                 modal2.innerHTML = `
-                                    <div style="background:var(--sidebar-bg);padding:30px;border:2px solid var(--accent-color);border-radius:12px;text-align:center;max-width:400px;width:90%;">
-                                        <h3 style="color:var(--accent-color);margin-bottom:20px;font-family:'Quantico',sans-serif;">O que deseja roubar de ${target.nome}?</h3>
-                                        <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:20px;max-height:40vh;overflow-y:auto;padding-right:5px;">
+                                    <div class="sx70">
+                                        <h3 class="sx71">O que deseja roubar de ${target.nome}?</h3>
+                                        <div class="sx84">
                                             ${target.inv.map((item, i) => {
                                                 let nomeDoItem = mapNomes[item.resolved] || item.resolved;
                                                 let displayStr = isActive ? `${item.token} (${nomeDoItem})` : nomeDoItem;
-                                                return `<button class="btn-escolher-item" data-idx="${i}" style="padding:12px;background:var(--bg-color);border:1px solid var(--sidebar-border);color:var(--text-color);cursor:pointer;border-radius:6px;font-family:'Comfortaa',sans-serif;font-weight:bold;transition:border-color 0.2s;">${item.resolved} ${displayStr}</button>`;
+                                                return `<button class="btn-escolher-item sx73" data-idx="${i}">${item.resolved} ${displayStr}</button>`;
                                             }).join('')}
                                         </div>
-                                        <button id="btn-cancelar-item" class="btn-clear-admin" style="margin:0;width:100%;">Cancelar</button>
+                                        <button id="btn-cancelar-item" class="btn-clear-admin sx78">Cancelar</button>
                                     </div>
                                 `;
                                 document.body.appendChild(modal2);
@@ -6987,14 +6566,14 @@ document.addEventListener('DOMContentLoaded', () => {
                                             const containerJogadoresBatalha = document.getElementById('container-batalha-jogadores');
                                             namelessRow = document.createElement('div');
                                             namelessRow.className = 'batalha-jogador-row';
-                                            namelessRow.style.cssText = 'display: flex; gap: 10px; align-items: center;';
+                                            namelessRow.classList.add('sx58');
                                             namelessRow.innerHTML = `
-                                                <button class="btn-mover-cima-jogador btn-admin" style="margin: 0; padding: 10px; width: auto; background-color: transparent; border-color: var(--sidebar-border);" title="Mover para cima">⬆️</button>
-                                                <button class="btn-mover-baixo-jogador btn-admin" style="margin: 0; padding: 10px; width: auto; background-color: transparent; border-color: var(--sidebar-border);" title="Mover para baixo">⬇️</button>
-                                                <input type="text" class="batalha-jogador-nome" placeholder="Nome do Jogador" value="" style="flex: 1; padding: 12px; border-radius: 8px; border: 1px solid var(--sidebar-border); background: var(--bg-color); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
-                                                <input type="text" class="batalha-jogador-emojis" placeholder="Emojis (Ex: 🪙🆒🆕🆓💸)" value="" style="flex: 2; padding: 12px; border-radius: 8px; border: 1px solid var(--sidebar-border); background: var(--bg-color); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
-                                                <button class="btn-roubar-jogador btn-admin" style="margin: 0; padding: 10px 15px; width: auto; background-color: transparent; border-color: var(--sidebar-border);" title="Usar Roubar">♻️</button>
-                                                <button class="btn-remover-jogador-batalha btn-clear-admin" style="margin: 0; padding: 10px 15px; width: auto;">❌</button>
+                                                <button class="btn-mover-cima-jogador btn-admin sx79" title="Mover para cima">⬆️</button>
+                                                <button class="btn-mover-baixo-jogador btn-admin sx79" title="Mover para baixo">⬇️</button>
+                                                <input type="text" class="batalha-jogador-nome sx80" placeholder="Nome do Jogador" value="">
+                                                <input type="text" class="batalha-jogador-emojis sx81" placeholder="Emojis (Exemplo: 🪙🆒🆕🆓💸)" value="">
+                                                <button class="btn-roubar-jogador btn-admin sx82" title="Usar Roubar">♻️</button>
+                                                <button class="btn-remover-jogador-batalha btn-clear-admin sx83">❌</button>
                                             `;
                                             containerJogadoresBatalha.appendChild(namelessRow);
                                         }
@@ -7060,16 +6639,6 @@ document.addEventListener('DOMContentLoaded', () => {
                     const rows = containerJogadoresBatalha.querySelectorAll('.batalha-jogador-row');
                     let resultados = [];
                     
-                    const oldCopiar = window.copiarTextoUniversal;
-                    window.copiarTextoUniversal = function(texto) {
-                        window.copiarTextoUniversal = oldCopiar;
-                        if (!texto.includes("*RECOMPENSAS DA BATALHA NAVAL:*")) {
-                            texto = "*RECOMPENSAS DA BATALHA NAVAL:*\n" + texto;
-                        }
-                        texto = texto.replace(/฿?(\d{1,3}(?:\.\d{3}){2,})/g, "฿$1");
-                        return oldCopiar(texto);
-                    };
-
                     const mapRecompensas = [
                         { e: '⚜️', m: 150000000, p: 250 },
                         { e: '🧑‍🧑‍🧒‍🧒', n: 100 },
@@ -7136,8 +6705,8 @@ document.addEventListener('DOMContentLoaded', () => {
                         }
                         
                         let items = [];
-                        if (npcs > 0) items.push(`${npcs.toLocaleString('pt-BR')} NPCs Comuns`);
-                        if (points > 0) items.push(`${points.toLocaleString('pt-BR')} pontos`);
+                        if (npcs > 0) items.push(`${npcs.toLocaleString('pt-BR')} ${npcs === 1 ? 'NPC Comum' : 'NPCs Comuns'}`);
+                        if (points > 0) items.push(`${points.toLocaleString('pt-BR')} ${points === 1 ? 'ponto' : 'pontos'}`);
                         
                         for (let m of mapRecompensas) {
                             if (m.id && counts[m.id] > 0) {
@@ -7172,7 +6741,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
                     resultados.sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
                     
-                    const textoCopiar = resultados.map(r => r.texto).join('\n');
+                    const textoCopiar = ('*RECOMPENSAS DA BATALHA NAVAL:*\n' + resultados.map(r => r.texto).join('\n'))
+                        .replace(/฿?(\d{1,3}(?:\.\d{3}){2,})/g, '฿$1');
 
                     window.copiarTextoUniversal(textoCopiar).then(() => {
                         let orig = btnCopiarResultadosJogadores.textContent;
@@ -7193,9 +6763,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 });
 
-// Correção do caractere ǎ: a fonte Quantico não tem esse caractere, então só ele é
-// desenhado em Arial. NÃO declarar @font-face de 'Quantico'/'Comfortaa' aqui: isso fazia todo
-// o texto em peso normal perder a fonte Quantico (só o peso 700 é carregado do Google Fonts).
 function corrigirCaracterCaron(raiz) {
     const IGNORAR = /^(SCRIPT|STYLE|OPTION|TEXTAREA|TITLE)$/;
     const walker = document.createTreeWalker(raiz || document.body, NodeFilter.SHOW_TEXT, null, false);
@@ -7209,13 +6776,12 @@ function corrigirCaracterCaron(raiz) {
     }
     nos.forEach((textNode) => {
         const frag = document.createDocumentFragment();
-        // junta "a" + caron combinado (a + U+030C) ou o ǎ pronto num só caractere
         const partes = textNode.nodeValue.split(/(a?[\u030C\u02C7]|\u01CE)/);
         partes.forEach((parte, idx) => {
             if (idx % 2 === 1) {
                 const span = document.createElement('span');
                 span.className = 'caron-fix';
-                span.style.cssText = 'font-family: Arial, Helvetica, sans-serif !important; display: inline-block;';
+                span.classList.add('sx90');
                 span.textContent = '\u01CE';
                 frag.appendChild(span);
             } else if (parte) {
@@ -7227,15 +6793,12 @@ function corrigirCaracterCaron(raiz) {
 }
 document.addEventListener("DOMContentLoaded", () => corrigirCaracterCaron());
 
-/* ===== RECOMPENSAS: MISSÃO NARRADA ===== */
 document.addEventListener('DOMContentLoaded', () => {
     const box = document.getElementById('admin-generator-missao-narrada');
     if (!box) return;
 
     const fmt = (n) => n.toLocaleString('pt-BR');
 
-    // Recompensas por rank (termos da Vanguarda Popular Revolucionária).
-    // an = o que a Anormalidade acrescenta (pts, merito, ber) e os níveis de E.G.O. possíveis.
     const RANKS = {
         E:   { pts: 500,  merito: 1, ber: 100000000, an: { pts: 300, merito: 1, ber: 50000000,  ego: ['ZAYIN'] } },
         D:   { pts: 1000, merito: 1, ber: 150000000, an: { pts: 250, merito: 1, ber: 50000000,  ego: ['ZAYIN', 'TETH'] } },
@@ -7249,8 +6812,6 @@ document.addEventListener('DOMContentLoaded', () => {
                permissao: 'Permissão para interagir com todos os equipamentos E.G.O. ALEPH ou menor.' }
     };
 
-    // Nome de cada nível em cada organização (equivalência pela pontuação recomendada).
-    // Cada lista tem 9 itens, na ordem: E, D, C, B, A, S, SS, SSS, L.
     const ORGS = {
         governo: {
             nome: 'Governo Mundial', rotulo: 'AIGIS',
@@ -7295,6 +6856,12 @@ document.addEventListener('DOMContentLoaded', () => {
         lblNivel.textContent = org.rotulo === 'Rank' ? 'Rank da Missão' : (org.rotulo === 'AIGIS' ? 'AIGIS da Missão' : 'Classe da Missão');
     }
 
+    function ajustarAnormalidade() {
+        const ehVpr = selOrg.value === 'vpr';
+        chkAnom.closest('.admin-checkbox-group').style.display = ehVpr ? '' : 'none';
+        if (!ehVpr) chkAnom.checked = false;
+    }
+
     function montarEgo() {
         const rank = RANKS[selNivel.value];
         const anterior = selEgo.value;
@@ -7318,9 +6885,9 @@ document.addEventListener('DOMContentLoaded', () => {
         } else {
             let h = '';
             for (let i = 1; i <= qtd; i++) {
-                h += '<div style="display: flex; gap: 10px; margin-bottom: 15px;">' +
-                    '<div class="input-group" style="flex: 2; margin-bottom: 0;"><label for="mn-nome-narrador-' + i + '">Nome do Narrador ' + i + '</label><input type="text" id="mn-nome-narrador-' + i + '" class="mn-nome-narrador" placeholder="Nome do Narrador"></div>' +
-                    '<div class="input-group" style="flex: 1; margin-bottom: 0;"><label for="mn-qtd-narracoes-' + i + '">Narrações Feitas</label><input type="number" id="mn-qtd-narracoes-' + i + '" class="mn-qtd-narracoes" value="1" min="1" style="' + estilo + '"></div>' +
+                h += '<div class="sx33">' +
+                    '<div class="input-group sx34"><label for="mn-nome-narrador-' + i + '">Nome do Narrador ' + i + '</label><input type="text" id="mn-nome-narrador-' + i + '" class="mn-nome-narrador" placeholder="Nome do Narrador"></div>' +
+                    '<div class="input-group sx35"><label for="mn-qtd-narracoes-' + i + '">Narrações Feitas</label><input type="number" id="mn-qtd-narracoes-' + i + '" class="mn-qtd-narracoes sx85" value="1" min="1"></div>' +
                     '</div>';
             }
             contNarr.innerHTML = h;
@@ -7345,7 +6912,6 @@ document.addEventListener('DOMContentLoaded', () => {
         const pts = rank.pts + (anom ? rank.an.pts : 0);
         const merito = rank.merito + (anom ? rank.an.merito : 0);
         const ber = rank.ber + (anom ? rank.an.ber : 0);
-        const meritoTxt = merito + (merito === 1 ? ' mérito' : ' méritos');
 
         const jogadores = [];
         contJog.querySelectorAll('.mn-jogador-row').forEach((row) => {
@@ -7365,6 +6931,8 @@ document.addEventListener('DOMContentLoaded', () => {
         let texto = '```Recompensas pela Missão [' + org.nome + ']:\n';
         const blocos = [];
 
+        const contato = ' Fale com O Eixo para mais informações.';
+
         jogadores.forEach((j) => {
             let total = pts;
             if (j.haki) total += extra;
@@ -7381,8 +6949,8 @@ document.addEventListener('DOMContentLoaded', () => {
             }
             b += 'Berries: ฿' + fmt(ber) + '\n';
             b += 'Méritos: ' + merito;
-            if (rank.permissao) b += '\n' + rank.permissao + ' Fale com O Eixo para mais informações.';
-            if (anom) b += '\nNovos Equipamentos E.G.O. ' + (selEgo.value || rank.an.ego[0]) + ' desbloqueados. Fale com O Eixo para mais informações.';
+            if (org === ORGS.vpr && rank.permissao) b += '\n' + rank.permissao + contato;
+            if (anom) b += '\nNovos Equipamentos E.G.O. ' + (selEgo.value || rank.an.ego[0]) + ' desbloqueados.' + contato;
             blocos.push(b);
         });
         texto += blocos.join('\n\n');
@@ -7409,8 +6977,8 @@ document.addEventListener('DOMContentLoaded', () => {
             const p2 = Math.floor(maiorPts * pc);
             const b3 = Math.floor(ber * pc);
             texto += '\n\nRecompensas da Narração (' + nr.nome + '):\nPode escolher entre\n';
-            texto += '- ' + fmt(p1) + ' pontos livres e ฿' + fmt(b1) + '\n';
-            texto += '- ' + fmt(p2) + ' pontos livres\n';
+            texto += '- ' + fmt(p1) + (p1 === 1 ? ' ponto livre' : ' pontos livres') + ' e ฿' + fmt(b1) + '\n';
+            texto += '- ' + fmt(p2) + (p2 === 1 ? ' ponto livre' : ' pontos livres') + '\n';
             texto += '- ฿' + fmt(b3);
         });
 
@@ -7418,7 +6986,7 @@ document.addEventListener('DOMContentLoaded', () => {
         pre.textContent = texto;
     }
 
-    selOrg.addEventListener('change', () => { montarNiveis(); montarEgo(); gerar(); });
+    selOrg.addEventListener('change', () => { montarNiveis(); ajustarAnormalidade(); montarEgo(); gerar(); });
     selNivel.addEventListener('change', () => { montarEgo(); gerar(); });
     chkAnom.addEventListener('change', () => { montarEgo(); gerar(); });
     selEgo.addEventListener('change', gerar);
@@ -7458,11 +7026,11 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     montarNiveis();
+    ajustarAnormalidade();
     montarEgo();
     montarNarradores();
 });
 
-/* ===== EVENTOS: BINGO ===== */
 document.addEventListener('DOMContentLoaded', () => {
     const grid = document.getElementById('bingo-grid');
     if (!grid) return;
@@ -7551,7 +7119,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     atualizarCartela();
 
-    // ---------- Sorteio dos números ----------
     const btnUm = document.getElementById('bingo-btn-sortear-um');
     const btnTodos = document.getElementById('bingo-btn-sortear-todos');
     const btnReiniciar = document.getElementById('bingo-btn-reiniciar');
@@ -7628,4 +7195,44 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     desenhar();
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('[data-mapa-rotas]').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const img = document.getElementById(btn.dataset.mapaRotas);
+            if (!img) return;
+            if (img.src.includes('Rota')) {
+                img.src = btn.dataset.mapaBase;
+                btn.innerHTML = '🗺️Mostrar Rotas';
+            } else {
+                img.src = btn.dataset.mapaRota;
+                btn.innerHTML = '🗺️Esconder Rotas';
+            }
+        });
+    });
+
+    document.querySelectorAll('[data-copiar-submundo]').forEach(btn => {
+        btn.addEventListener('click', () => window.copiarTextoDoSubmundo(btn));
+    });
+
+    const btnRelatorio = document.querySelector('.btn-copy-relatorio');
+    if (btnRelatorio) btnRelatorio.addEventListener('click', () => window.copiarRelatorio(btnRelatorio));
+    const btnLimpar = document.querySelector('.calc-floating .btn-clear');
+    if (btnLimpar) btnLimpar.addEventListener('click', () => window.limparQuadrados());
+
+    document.querySelectorAll('#pontos-atuais').forEach(el => el.addEventListener('input', () => formatarEVerificar(el)));
+    document.querySelectorAll('.tipo-feito, #tipo-desejado').forEach(el => el.addEventListener('change', verificarTrabalho));
+
+    const aniversario = document.getElementById('textoAniversario');
+    if (aniversario) {
+        aniversario.addEventListener('input', () => {
+            aniversario.style.height = 'auto';
+            aniversario.style.height = aniversario.scrollHeight + 'px';
+        });
+    }
+
+    const btnImagem = document.getElementById('btn-escolher-imagem');
+    const uploadCartaz = document.getElementById('cartaz-upload');
+    if (btnImagem && uploadCartaz) btnImagem.addEventListener('click', () => uploadCartaz.click());
 });

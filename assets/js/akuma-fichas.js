@@ -15,17 +15,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1
-: ᓩ Dano Adicional: (Controle% da Potência)+0%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+0%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+0%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+0%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 
 *————————————————————————*
 
@@ -57,17 +57,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 2
-: ᓩ Dano Adicional: (Controle% da Potência)+85%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+85%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+85%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+85%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+85%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+85%
 
 *————————————————————————*
 
@@ -76,7 +76,7 @@ Ficha de Akuma no Mi
 
 : ᐕ 𝙳𝚎𝚜𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
 > : ᓩ Controlar vários vetores simultaneamente dificulta a defesa;
-> : ᓩ Á longa distância, grandes quantidades de flechas perdem parcialmente sua força;
+> : ᓩ À longa distância, grandes quantidades de flechas perdem parcialmente sua força;
 > : ᓩ Fraquezas padrão de Akuma no Mi.
 
 *————————————————————————*
@@ -101,17 +101,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,5
-: ᓩ Dano Adicional: (Controle% da Potência)+35%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+35%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+35%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+35%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+35%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+35%
 
 *————————————————————————*
 
@@ -146,17 +146,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,4
-: ᓩ Dano Adicional: (Controle% da Potência)+80%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+80%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+80%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+80%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Híbrida: 40%
 > — Forma Completa: 80%
 
@@ -165,12 +165,12 @@ Ficha de Akuma no Mi
 : ᐕ 𝚅𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
 > : ᓩ Concede o radar da ecolocalização, emitindo ondas sonoras que rebatem no ambiente e voltam aos ouvidos do usuário, o que significa que ele jamais ficará cego; ele pode rastrear inimigos escondidos, lutar perfeitamente na escuridão total e ignorar ilusões visuais;
 > : ᓩ Oferece um domínio perfeito da furtividade e do combate aéreo, permitindo realizar manobras de voo acrobáticas em alta velocidade sem emitir o menor som do bater de asas;
-> : ᓩ Garante a habilidade de sugar o sangue e a energia vital dos inimigos através da mordida, o que drena a força e o tempo de vida do oponente ao mesmo tempo em que regenera completamente o vigor do usuário, fechando feridas graves e até mesmo restaurando sua juventude para ignorar o envelhecimento (pode escolher entre sugar os anos de vida ou a Estamina, com a regeneração em si mesmo sendo numa proporção 1:1);
+> : ᓩ Garante a habilidade de sugar o sangue e a energia vital dos inimigos através da mordida, o que drena a força e o tempo de vida do oponente ao mesmo tempo em que regenera completamente o vigor do usuário, fechando feridas graves e até mesmo restaurando sua juventude para ignorar o envelhecimento (pode escolher entre sugar os anos de vida (só funciona se o Espírito da presa for inferior ao do usuário) ou a Estamina, com a regeneração em si mesmo sendo numa proporção 1:1);
 > : ᓩ Permite a conjuração e manipulação de energias sombrias, possibilitando criar enxames ilusórios de morcegos escuros para desorientar as vítimas ou encobrir o campo de batalha em uma atmosfera noturna densa e intimidadora.
 
 : ᐕ 𝙳𝚎𝚜𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
 > : ᓩ A audição ultrassensível necessária para que o radar de ecolocalização funcione perfeitamente se torna o seu maior calcanhar de Aquiles; o usuário sofre danos internos severos e pode ser completamente atordoado ou paralisado de dor por ataques sonoros de alta frequência, gritos muito altos ou explosões ensurdecedoras disparadas a queima-roupa;
-> : ᓩ Possui vulnerabilidade à claridade e ao calor extremo; embora a luz do sol mundana não vá desintegrá-lo instantaneamente, lutar sob luz solar, fogo direto ou habilidades de luz ofuscantes enfraquece suas capacidades regenerativas passivas, causa ardência na pele e atrapalha sua visão sensível que é naturalmente adaptada para operar nas sombras. Também recebe x2 mais dano quando exposto;
+> : ᓩ Possui vulnerabilidade à claridade e ao calor extremo; embora a luz do sol mundana não vá desintegrá-lo instantaneamente, lutar sob luz solar, fogo direto ou habilidades de luz ofuscantes enfraquece suas capacidades regenerativas passivas, causa ardência na pele e atrapalha sua visão sensível que é naturalmente adaptada para operar nas sombras. Também recebe o dobro de dano quando exposto;
 > : ᓩ Fraquezas padrão de Akuma no Mi.
 
 *————————————————————————*
@@ -193,15 +193,15 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,67%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
-: ᓩ Dano Adicional: (Controle% da Potência)+20%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+20%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+20%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+20%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Híbrida: 10%
 > — Forma Completa: 20%
 
@@ -241,17 +241,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,3
-: ᓩ Dano Adicional: (Controle% da Potência)+35%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+35%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+35%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+35%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+35%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+35%
 
 *————————————————————————*
 
@@ -285,15 +285,15 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,67%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1
-: ᓩ Dano Adicional: (Controle% da Potência)+50%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+50%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+50%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+50%
 
 *————————————————————————*
 
@@ -327,17 +327,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,2
-: ᓩ Dano Adicional: (Controle% da Potência)+90%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+90%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+90%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+90%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+90%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+90%
 
 *————————————————————————*
 
@@ -368,17 +368,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 2,50%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟸,𝟻𝟶%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 0,5
 
 *————————————————————————*
 
 : ᐕ 𝚅𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
-> : ᓩ Essa Fruta permite que o usuário possa curar qualquer coisa viva que esteja ferida. Os poderes de cura se manifestam na forma de lágrimas do corpo do usuário. Assim que tocar uma coisa viva, ele é restaurado para a saúde perfeita e pode até mesmo recuperar pessoas que tem feridas letais;
+> : ᓩ Essa Fruta permite que o usuário possa curar qualquer coisa viva que esteja ferida. Os poderes de cura se manifestam na forma de lágrimas do corpo do usuário. Assim que tocar uma coisa viva, ele é restaurado para a saúde perfeita e pode até mesmo recuperar pessoas que têm feridas letais;
 > : ᓩ O usuário também pode criar água nas palmas de suas mãos, que também carregam as mesmas propriedades curativas;
 > : ᓩ A Fruta permite ao usuário curar-se;
 > : ᓩ O usuário também tem a capacidade de restaurar objetos inanimados danificados à sua forma original, embora sua vida útil seja encurtada no processo.
@@ -411,13 +411,13 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 2,50%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+    : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+      *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟸,𝟻𝟶%*
 
-: ᓩ Dano Adicional: (Controle% da Potência)+85%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+85%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+85%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+85%
 
 *————————————————————————*
 
@@ -454,21 +454,25 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 2,50%
-
-: ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,8
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+    : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+      *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟸,𝟻𝟶%*
 
 *————————————————————————*
 
 : ᐕ 𝚅𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
-> : ᓩ Manipulação de espaço e furtividade, permitindo criar portas em qualquer superfície, incluindo paredes, o próprio ar e até o corpo de oponentes.
+> : ᓩ Manipulação de espaço e furtividade, permitindo criar portas em qualquer superfície, incluindo paredes, o próprio ar e até o corpo de oponentes;
+> : ᓩ Pode abrir portas diretamente no corpo de um inimigo para imobilizá-lo e paralisá-lo;
+> : ᓩ Pode transformar o rosto do inimigo em uma porta giratória, deixando-o confuso e tonto;
+> : ᓩ Portas criadas no ar levam a uma dimensão de bolso, onde o usuário pode se esconder, viajar longas distâncias ou se proteger de ataques de grande porte.
 
 : ᐕ 𝙳𝚎𝚜𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
 > : ᓩ A falta de poder destrutivo direto no combate;
-> : ᓩ O limite de tempo das portas;
+> : ᓩ As portas se fecham sozinhas após um tempo, e seu tamanho é proporcional ao tamanho do usuário;
+> : ᓩ Enquanto estiver na dimensão de bolso, o usuário não pode afetar o mundo real, e as portas no ar gastam muita estamina e não podem ser mantidas por muito tempo;
+> : ᓩ Quando o inimigo estiver sendo segurado por uma porta aberta em seu corpo, é necessário medir a Potencialidade do usuário contra o Espírito do inimigo para saber se ele será preso ou não. Caso seja preso, o inimigo se torna uma porta e a Durabilidade do usuário é gasta em dobro enquanto ele for uma porta;
+> : ᓩ O usuário pode prender vários inimigos ao mesmo tempo, mas cada um gasta mais 500 pontos de Durabilidade. Por padrão, criar uma porta em uma rodada já gasta 500 pontos; com um inimigo transformado em porta passa a gastar 1.000, com 2 inimigos são 1.500, e assim por diante;
 > : ᓩ Fraquezas padrão de Akuma no Mi.
 
 *————————————————————————*
@@ -493,15 +497,15 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,67%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,3
-: ᓩ Dano Adicional: (Controle% da Potência)+85%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+85%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+85%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+85%
 
 *————————————————————————*
 
@@ -536,16 +540,16 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,5
-: ᓩ Dano Adicional: (Controle% da Potência)+85%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+85%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+85%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+85%
 
 *————————————————————————*
 
@@ -587,17 +591,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,8
-: ᓩ Dano Adicional: (Controle% da Potência)+90%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+90%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+90%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+90%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+90%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+90%
 
 *————————————————————————*
 
@@ -632,10 +636,10 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 2,50%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟸,𝟻𝟶%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,6
 
@@ -673,9 +677,9 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 5%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+    *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟻%*
 
 *————————————————————————*
 
@@ -711,17 +715,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,5
-: ᓩ Dano Adicional: (Controle% da Potência)+35%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+35%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+35%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+35%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+35%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+35%
 
 *————————————————————————*
 
@@ -730,9 +734,9 @@ Ficha de Akuma no Mi
 > : ᓩ Imunidade a ataques físicos contundentes (socos e quedas);
 > : ᓩ +15% de redução de dano, caso o ataque seja sem haki;
 > : ᓩ Isolamento elétrico;
-> : ᓩ Gear Second: aumenta *Porcentagem de Resistência* e *Dano Adicional* para 30%, e *Velocidade Adicional* para 40%;
-> : ᓩ Gear Third: aumenta *Porcentagem de Resistência* e *Dano Adicional* para 35%, e *Velocidade Adicional* para 30%;
-> : ᓩ Gear Fourth: aumenta *Porcentagem de Resistência* e *Dano Adicional* para 40%, e *Velocidade Adicional* para 35%.
+> : ᓩ Gear Second: aumenta *Porcentagem de Resistência* e *Dano Adicional* em 30%, e *Velocidade Adicional* em 40%;
+> : ᓩ Gear Third: aumenta *Porcentagem de Resistência* e *Dano Adicional* em 35%, e *Velocidade Adicional* em 30%;
+> : ᓩ Gear Fourth: aumenta *Porcentagem de Resistência* e *Dano Adicional* em 40%, e *Velocidade Adicional* em 35%.
 
 : ᐕ 𝙳𝚎𝚜𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
 > : ᓩ Vulnerável a ataques cortantes e perfurantes (o inimigo dá +15% de dano);
@@ -762,17 +766,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 2
-: ᓩ Dano Adicional: (Controle% da Potência)+90%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+90%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+90%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+90%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+90%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+90%
 
 *————————————————————————*
 
@@ -815,17 +819,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,8
-: ᓩ Dano Adicional: (Controle% da Potência)+90%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+85%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+85%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+85%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+85%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+85%
 
 *————————————————————————*
 
@@ -858,15 +862,15 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,67%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,5
-: ᓩ Dano Adicional: (Controle% da Potência)+50%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+50%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+50%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+50%
 
 *————————————————————————*
 
@@ -901,24 +905,24 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,8
-: ᓩ Dano Adicional: (Controle% da Potência)+80%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+80%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+80%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+80%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Híbrida: 40%
 > — Forma Completa: 80%
 
 *————————————————————————*
 
 : ᐕ 𝚅𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
-> : ᓩ Poder emitir grandes ondas de radiação e bastante resistente na sua Forma Completa.
+> : ᓩ Pode emitir grandes ondas de radiação e é bastante resistente na sua Forma Completa.
 
 : ᐕ 𝙳𝚎𝚜𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
 > : ᓩ O tamanho limita sua locomoção e seus golpes afetam seus companheiros;
@@ -944,17 +948,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,8
-: ᓩ Dano Adicional: (Controle% da Potência)+80%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+80%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+80%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+80%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Híbrida: 40%
 > — Forma Completa: 80%
 
@@ -990,21 +994,21 @@ Ficha de Akuma no Mi
 > : ᓩ Paramecia
 
 : ᐕ 𝙳𝚎𝚜𝚌𝚛𝚒𝚌̧𝚊̃𝚘:
-> : ᓩ Permite o usuário manipular o próprio sangue e criar sangue.
+> : ᓩ Permite ao usuário manipular o próprio sangue e criar sangue.
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,5
-: ᓩ Dano Adicional: (Controle% da Potência)+50%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+50%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+50%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+50%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+50%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+50%
 
 *————————————————————————*
 
@@ -1038,17 +1042,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,9
-: ᓩ Dano Adicional: (Controle% da Potência)+90%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+90%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+90%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+90%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+90%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+90%
 
 *————————————————————————*
 
@@ -1084,15 +1088,15 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,67%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,5
-: ᓩ Dano Adicional: (Controle% da Potência)+80%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+80%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Completa: 80%
 
 *————————————————————————*
@@ -1124,15 +1128,15 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,67%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,5
-: ᓩ Dano Adicional: (Controle% da Potência)+80%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+80%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Completa: 80%
 
 *————————————————————————*
@@ -1165,17 +1169,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1
-: ᓩ Dano Adicional: (Controle% da Potência)+50%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+50%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+50%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+50%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+50%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+50%
 
 *————————————————————————*
 
@@ -1217,17 +1221,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1
-: ᓩ Dano Adicional: (Controle% da Potência)+50%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+50% (em Forma Astral)
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+50%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+50%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+50% (em Forma Astral)
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+50%
 
 *————————————————————————*
 
@@ -1265,17 +1269,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,6
-: ᓩ Dano Adicional: (Controle% da Potência)+80%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+80%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+80%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+80%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Híbrida: 40%
 > — Forma Completa: 80%
 
@@ -1311,17 +1315,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1
-: ᓩ Dano Adicional: (Controle% da Potência)+80%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+80%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+80%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+80%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Híbrida: 40%
 > — Forma Completa: 80%
 
@@ -1329,7 +1333,7 @@ Ficha de Akuma no Mi
 
 : ᐕ 𝚅𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
 > : ᓩ O usuário pode criar, manipular e disparar gelo sagrado na forma de rajadas, projéteis, pilares, paredes e plataformas;
-> : ᓩ Pode revestir partes do corpo ou todo o corpo com gelo, aumentando sua defesa, criando uma armadura de gelo ao seu redor com HP igual à sua Potência (só pode usar uma vez a cada 3 turnos);
+> : ᓩ Pode revestir partes do corpo ou todo o corpo com gelo, aumentando sua defesa, criando uma armadura de gelo ao seu redor com HP igual à sua Potencialidade (só pode usar uma vez a cada 3 turnos);
 > : ᓩ É capaz de congelar parcialmente o ambiente, dificultando a movimentação dos adversários e controlando o campo de batalha;
 > : ᓩ Seu sopro gélido pode congelar rapidamente grandes áreas e atingir múltiplos alvos;
 > : ᓩ A Forma Completa concede resistência natural a baixíssimas temperaturas e reduz drasticamente os efeitos de ataques baseados em gelo ou frio (-20% de Dano de ataques de gelo/frio).
@@ -1355,28 +1359,28 @@ Ficha de Akuma no Mi
 > : ᓩ Zoan Mítica
 
 : ᐕ 𝙳𝚎𝚜𝚌𝚛𝚒𝚌̧𝚊̃𝚘:
-> : ᓩ Permite que o usuário se transforme na lendária Raposa de Nove Caudas. Além das transformações Zoan convencionais, concede a habilidade de assumir perfeitamente a aparência física e a voz de outras pessoas, tornando-a uma das Frutas mais perigosas para infiltração, espionagem e manipulação. Sua natureza também fortalece significativamente os atributos físicos do usuários, além de ser capaz de copiar a aparência das vestes do alvo. Possuem habilidades de manipular fogo, criar ilusões e teletransporte.
+> : ᓩ Permite que o usuário se transforme na lendária Raposa de Nove Caudas. Além das transformações Zoan convencionais, concede a habilidade de assumir perfeitamente a aparência física e a voz de outras pessoas, tornando-a uma das Frutas mais perigosas para infiltração, espionagem e manipulação. Sua natureza também fortalece significativamente os atributos físicos do usuário, além de ser capaz de copiar a aparência das vestes do alvo. Possui habilidades de manipular fogo, criar ilusões e teletransporte.
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1
-: ᓩ Dano Adicional: (Controle% da Potência)+80%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+80%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+80%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+80%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Híbrida: 40%
 > — Forma Completa: 80%
 
 *————————————————————————*
 
 : ᐕ 𝚅𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
-> : ᓩ O usuário pode assumir perfeitamente a aparência, voz e características físicas de outra pessoa, desde que a conheça ou tenha observado sua aparência;
+> : ᓩ O usuário pode assumir perfeitamente a aparência, voz e características físicas de outra pessoa, desde que tenha tido contato físico com ela;
 > : ᓩ As transformações são completas, incluindo altura, peso, cabelos, rosto e roupas aparentes criadas pela habilidade da Fruta, tornando extremamente difícil distinguir o disfarce apenas pela aparência;
 > : ᓩ Poderes de fogo, podendo revestir suas garras e caudas com chamas, além de cuspir fogo;
 > : ᓩ Consegue criar ilusões para confundir seus alvos;
@@ -1389,7 +1393,7 @@ Ficha de Akuma no Mi
 > : ᓩ As nove caudas ficam aparentes quando transformada em outra pessoa, necessitando serem escondidas de outro jeito;
 > : ᓩ As suas ilusões só funcionam com pessoas que tenham 5.000 em Espírito a menos que o usuário, as ilusões são como miragens, não afetando os sentidos dos alvos além da visão;
 > : ᓩ Só consegue se teletransportar uma vez por turno, e após o uso tem que esperar um turno pra usar novamente;
-> : ᓩ Enquanto transformada, seja na forma Híbrida, Completa ou imitando alguém, sua esfera Hoshi no Tama, que é a fonte de seu poder, fica escondida entre suas caudas. Essa esfera carrega sua essência e se alguém capturar essa esfera terá o direito de lhe dar uma ordem, porém essa ordem não pode lhe causar dor física ou levar a morte, de maneira direta ou indireta. Para capturar a esfera é necessário saber seu nome verdadeiro (terá que escolher um nome para definir sua essência, e esse nome deve ser diferente do seu nome normal de personagem). Obrigatoriamente alguém vivo deve saber este nome, seja jogador ou NPC, para existir um vínculo de essência;
+> : ᓩ Enquanto transformada, seja na forma Híbrida, Completa ou imitando alguém, sua esfera Hoshi no Tama, que é a fonte de seu poder, fica escondida entre suas caudas. Essa esfera carrega sua essência e se alguém capturar essa esfera terá o direito de lhe dar uma ordem, porém essa ordem não pode lhe causar dor física ou levar à morte, de maneira direta ou indireta. Para capturar a esfera é necessário saber seu nome verdadeiro (terá que escolher um nome para definir sua essência, e esse nome deve ser diferente do seu nome normal de personagem). Obrigatoriamente alguém vivo deve saber este nome, seja jogador ou NPC, para existir um vínculo de essência;
 > : ᓩ Se alguém descobrir e capturar a esfera, deve dar uma ordem imediatamente, após isso esquecerá o nome, e a mesma pessoa não pode capturar a esfera duas vezes seguidas;
 > : ᓩ Fraquezas padrão de Akuma no Mi.
 
@@ -1415,17 +1419,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,8
-: ᓩ Dano Adicional: (Controle% da Potência)+85%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+85%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+85%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+85%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+85%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+85%
 
 *————————————————————————*
 
@@ -1434,7 +1438,7 @@ Ficha de Akuma no Mi
 > : ᓩ Esta Fruta é considerada extremamente versátil e poderosa, oferecendo vantagens ofensivas, defensivas e de mobilidade.
 
 : ᐕ 𝙳𝚎𝚜𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
-> : ᓩ Os fios falham contra um Haki do Armamento forte (diferença de 20% entre Potência e Armamento);
+> : ᓩ Os fios falham contra um Haki do Armamento forte (diferença de 20% entre Potencialidade e Armamento);
 > : ᓩ A mobilidade no céu, _Sora no Michi_, exige nuvens;
 > : ᓩ Fraquezas padrão de Akuma no Mi.
 
@@ -1463,16 +1467,16 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,5
-: ᓩ Dano Adicional: (Controle% da Potência)+85%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+85%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+85%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+85%
 
 *————————————————————————*
 
@@ -1480,7 +1484,7 @@ Ficha de Akuma no Mi
 > : ᓩ O usuário pode manifestar e controlar sua própria sombra, transformando-a em uma entidade física chamada Doppelman, capaz de atacar, defender e agir de forma independente;
 > : ᓩ O Doppelman pode alterar livremente sua forma e tamanho, criando lâminas, lanças, tentáculos, escudos e diversas construções feitas de sombra;
 > : ᓩ O usuário pode trocar instantaneamente de posição com sua própria sombra, utilizando essa habilidade tanto para locomoção quanto para desviar de ataques;
-> : ᓩ O Doppelman possui as mesmas fraquezas à água do mar e kairoseki que um usuário de Akuma no Mi, seu HP é igual à Potência, e se for atingido e chegar a 0 HP, fica inutilizável e intangível por 1 turno, não podendo fazer nada;
+> : ᓩ O Doppelman possui as mesmas fraquezas à água do mar e kairoseki que um usuário de Akuma no Mi, seu HP é igual à Potencialidade, e se for atingido e chegar a 0 HP, fica inutilizável e intangível por 1 turno, não podendo fazer nada;
 > : ᓩ O usuário é capaz de capturar a sombra de seres vivos e removê-la de seus corpos, o usuário só consegue fazer isso com pessoas que tenham uma diferença negativa de 5.000 de Espírito e ele precisa ter derrotado ou imobilizado essa pessoa, usando um objeto cortante para cortar e arrancar sua sombra. A vítima perde sua sombra, entra em um estado de extrema vulnerabilidade à luz solar e não pode ser fotografada ou refletida em espelhos e fica com apenas 65% dos seus atributos físicos (Haki e Akuma no Mi continuam 100%);
 > : ᓩ As sombras roubadas podem ser implantadas em cadáveres, criando zumbis que herdam as habilidades de combate, técnicas, personalidade e estilo de luta do dono original da sombra, tendo 35% dos atributos do dono da sombra, com exceção dos seus poderes de Akuma no Mi e Haki;
 > : ᓩ O usuário pode absorver sombras em seu próprio corpo, aumentando drasticamente sua Destreza/Força, Velocidade, Resistência e poder destrutivo durante um curto período. Essa habilidade pode ser usada de duas formas distintas, absorvendo a sombra de um NPC Especial ou jogador ganhando 30% dos atributos do mesmo por 3 turnos (após esse período as sombras retornam aos donos) ou consumindo a sombra de NPCs Comuns, ganhando um bônus máximo de 15.000 de atributos que devem ser distribuídos igualmente entre 3 atributos. Cada NPC Comum equivale a 50 pontos, precisando de 300 sombras pra atingir os 15.000;
@@ -1493,12 +1497,12 @@ Ficha de Akuma no Mi
 > : ᓩ Alimentar um zumbi com sal faz com que a sombra seja imediatamente purificada e retorne ao seu verdadeiro dono. Quanto maior o zumbi, maior a quantidade de sal necessária;
 > : ᓩ Se o corpo que abriga uma sombra for completamente destruído, a sombra retorna automaticamente ao seu proprietário original;
 > : ᓩ As sombras absorvidas pelo usuário permanecem em seu corpo por tempo limitado. Após esse período, retornam aos seus donos (Tempo = Durabilidade);
-> : ᓩ Existe um limite para a quantidade de sombras que o usuário consegue absorver, ultrapassar esse limite pode causar perda de controle de poderes, podendo o levar a inconsciência;
+> : ᓩ Existe um limite para a quantidade de sombras que o usuário consegue absorver, ultrapassar esse limite pode causar perda de controle de poderes, podendo levá-lo à inconsciência;
 > : ᓩ O Doppelman protege automaticamente seu usuário, porém pode ser enganado por ataques surpresa, distrações ou emboscadas;
 > : ᓩ A Fruta não manipula sombras de objetos inanimados, apenas sombras pertencentes a seres vivos;
 > : ᓩ A dependência excessiva de zumbis e sombras para lutar pode reduzir a capacidade de combate direto do próprio usuário ao longo do tempo, caso ele negligencie seu treinamento físico;
 > : ᓩ Controlar as sombras exige concentração;
-> : ᓩ Se a vítima que perdeu a sombra for exposto à luz do sol, ele começará a evaporar, qualquer personagem que ficar 3 turnos exposto à luz do sol após ter sua sombra roubada desaparecerá. Caso o dono da sombra desapareça ou morra, o zumbi que estava com sua sombra automaticamente morre;
+> : ᓩ Se a vítima que perdeu a sombra for exposta à luz do sol, ela começará a evaporar, qualquer personagem que ficar 3 turnos exposto à luz do sol após ter sua sombra roubada desaparecerá. Caso o dono da sombra desapareça ou morra, o zumbi que estava com sua sombra automaticamente morre;
 > : ᓩ Fraquezas padrão de Akuma no Mi.
 
 *————————————————————————*
@@ -1523,17 +1527,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,3
-: ᓩ Dano Adicional: (Controle% da Potência)+85%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+0%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+85%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+85%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+0%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+85%
 
 *————————————————————————*
 
@@ -1566,17 +1570,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 3,5
-: ᓩ Dano Adicional: (Controle% da Potência)+90%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+90%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+90%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+90%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 
 *————————————————————————*
 
@@ -1611,10 +1615,10 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 2,50%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟸,𝟻𝟶%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,6
 
@@ -1652,16 +1656,16 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 2
-: ᓩ Dano Adicional: (Controle% da Potência)+90%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+90%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+90%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+90%
 
 *————————————————————————*
 
@@ -1671,7 +1675,7 @@ Ficha de Akuma no Mi
 > : ᓩ É capaz de condensar nuvens para criar plataformas sólidas, barreiras, braços gigantes ou outras estruturas temporárias;
 > : ᓩ Pode produzir bancos de neblina e nuvens densas para bloquear a visão, esconder aliados ou controlar o campo de batalha;
 > : ᓩ Consegue voar livremente utilizando suas próprias nuvens;
-> : ᓩ As nuvens criadas ou controlas pelo usuário não permitem criar raios ou fazer chover, porém podem ser combinadas com a Arte do Tempo para maior potencial.
+> : ᓩ As nuvens criadas ou controladas pelo usuário não permitem criar raios ou fazer chover, porém podem ser combinadas com a Arte do Tempo para maior potencial.
 
 : ᐕ 𝙳𝚎𝚜𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
 > : ᓩ Ventos extremamente fortes podem dispersar as nuvens, reduzindo seu controle sobre grandes áreas, ambientes fechados prejudicam seu alcance (alcance cai para 1,4x);
@@ -1698,17 +1702,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,4
-: ᓩ Dano Adicional: (Controle% da Potência)+40%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+40%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+40%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+40%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Híbrida: 20%
 > — Forma Completa: 40%
 
@@ -1746,17 +1750,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,5
-: ᓩ Dano Adicional: (Controle% da Potência)+90%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+90%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+90%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+90%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+90%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+90%
 
 *————————————————————————*
 
@@ -1790,14 +1794,14 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,67%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 0,1
-: ᓩ Dano Adicional: (Controle% da Potência)+50%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+50%
 
 *————————————————————————*
 
@@ -1817,7 +1821,7 @@ Ficha de Akuma no Mi
 > : ᓩ Se um pergaminho for completamente destruído antes de sua abertura, o conteúdo armazenado poderá ser perdido ou liberado de forma descontrolada, conforme decisão da narração;
 > : ᓩ O processo de selamento exige contato direto entre o pergaminho e o alvo;
 > : ᓩ Caso o usuário fique inconsciente, pergaminhos ativos que dependam de manutenção constante podem ser desfeitos;
-> : ᓩ Para selar ataques dentro de pergaminhos, será considerado a seguinte conta, para selar um ataque, a Potência do usuário será somada com 40% da sua Destreza, se o resultado for maior que o dano do ataque, o mesmo será selado;
+> : ᓩ Para selar ataques dentro de pergaminhos, será considerada a seguinte conta, para selar um ataque, a Potencialidade do usuário será somada com 40% da sua Destreza, se o resultado for maior que o dano do ataque, o mesmo será selado;
 > : ᓩ Só é possível ter um ataque selado por vez;
 > : ᓩ Fraquezas padrão de Akuma no Mi.
 
@@ -1844,10 +1848,10 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 2,50%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+    : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+      *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟸,𝟻𝟶%*
 
 *————————————————————————*
 
@@ -1879,17 +1883,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,5
-: ᓩ Dano Adicional: (Controle% da Potência)+90%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+90%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+90%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+90%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+90%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+90%
 
 *————————————————————————*
 
@@ -1898,7 +1902,7 @@ Ficha de Akuma no Mi
 > : ᓩ O usuário pode transformar partes ou todo o seu corpo em fogo, adquirindo as propriedades de uma Logia e tornando-se imune a ataques físicos convencionais que não possuam Haki ou alguma característica capaz de interagir com seu elemento;
 > : ᓩ Essa transformação permite que golpes atravessem o corpo sem causar danos enquanto o usuário mantém sua forma elemental, além de possibilitar que ele altere sua própria forma através das chamas para evitar ataques;
 > : ᓩ O fogo pode ser utilizado de maneira extremamente versátil, podendo assumir a forma de rajadas, ondas, esferas, colunas, paredes e explosões;
-> : ᓩ Quanto maior a Potência da Fruta, maior será a intensidade térmica das chamas e sua capacidade de queimar, derreter ou destruir materiais;
+> : ᓩ Quanto maior a Potencialidade da Fruta, maior será a intensidade térmica das chamas e sua capacidade de queimar, derreter ou destruir materiais;
 > : ᓩ O usuário também pode concentrar o fogo em ataques específicos para aumentar seu poder destrutivo ou expandi-lo por uma área maior para atingir diversos adversários simultaneamente;
 > : ᓩ A Fruta também proporciona excelente mobilidade;
 > : ᓩ O usuário pode utilizar explosões e propulsão das chamas para impulsionar seu corpo, realizar saltos extremamente longos, mudar rapidamente de direção e até mesmo permanecer no ar durante determinados movimentos.
@@ -1934,13 +1938,13 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 2,50%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+    : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+      *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟸,𝟻𝟶%*
 
-: ᓩ Dano Adicional: (Controle% da Potência)+50%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+50%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+50%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+50%
 
 *————————————————————————*
 
@@ -1949,7 +1953,7 @@ Ficha de Akuma no Mi
 > : ᓩ Pode entrar e sair livremente da Dimensão dos Espelhos, utilizando qualquer espelho conectado que foi criado pelo usuário como entrada ou saída;
 > : ᓩ É capaz de transportar pessoas, objetos e aliados através da Dimensão dos Espelhos;
 > : ᓩ Pode manipular espelhos para criar barreiras, plataformas, prisões e escudos extremamente resistentes;
-> : ᓩ Os espelhos podem refletir ataques de energia, projéteis ou feixes, desde que a diferença de poder não ultrapasse a Potência do espelho;
+> : ᓩ Os espelhos podem refletir ataques de energia, projéteis ou feixes, desde que a diferença de poder não ultrapasse a Potencialidade do espelho;
 > : ᓩ O usuário pode observar o mundo exterior através dos espelhos conectados à Dimensão dos Espelhos, sendo excelente para reconhecimento e espionagem;
 > : ᓩ Pode surgir inesperadamente de qualquer espelho dentro de seu alcance, tornando emboscadas e fugas extremamente eficientes;
 > : ᓩ Os espelhos podem ser moldados em lâminas, estilhaços ou outras estruturas cortantes para combate, mas esses perdem a capacidade de acessar a Dimensão dos Espelhos por terem sido quebrados.
@@ -1961,14 +1965,14 @@ Ficha de Akuma no Mi
 > : ᓩ Caso todos os espelhos acessíveis sejam destruídos, o deslocamento pela Dimensão dos Espelhos fica severamente limitado;
 > : ᓩ Ataques de grande área podem destruir múltiplos espelhos simultaneamente, reduzindo as opções de mobilidade do usuário;
 > : ᓩ Embora a Dimensão dos Espelhos seja segura, permanecer nela por longos períodos não concede qualquer recuperação física adicional;
-> : ᓩ Se o usuário ficar inconsciente, todas as pessoas aprisionadas na Dimensão dos Espelhos dos espelhos conseguem sair;
+> : ᓩ Se o usuário ficar inconsciente, todas as pessoas aprisionadas na Dimensão dos Espelhos conseguem sair;
 > : ᓩ Usuários do Haki do Rei aprisionados conseguem afetar o usuário mesmo de dentro da Dimensão dos Espelhos;
 > : ᓩ Fraquezas padrão de Akuma no Mi.
 
 *————————————————————————*
 
 : ᐕ 𝚃𝚎́𝚌𝚗𝚒𝚌𝚊𝚜:
-> : ᓩ 6 treinos para dominar cada técnica.`,
+> : ᓩ 4 treinos para dominar cada técnica.`,
     "Moa Moa no Mi": ``,
     "Mochi Mochi no Mi": `*————————————————————————*
 Ficha de Akuma no Mi
@@ -1986,17 +1990,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
-: ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,7
-: ᓩ Dano Adicional: (Controle% da Potência)+70%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+70%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+70%
+: ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,6
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+85%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+85%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+85%
 
 *————————————————————————*
 
@@ -2033,17 +2037,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,6
-: ᓩ Dano Adicional: (Controle% da Potência)+90%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+90%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+90%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+90%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+90%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+90%
 
 *————————————————————————*
 
@@ -2076,17 +2080,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,8
-: ᓩ Dano Adicional: (Controle% da Potência)+90%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+90%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+90%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+90%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+90%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+90%
 
 *————————————————————————*
 
@@ -2096,7 +2100,7 @@ Ficha de Akuma no Mi
 > : ᓩ Raízes e cipós podem prender, perfurar ou esmagar adversários, além de absorver água e nutrientes de seus corpos, enfraquecendo-os gradativamente;
 > : ᓩ Pode regenerar partes do corpo utilizando sua própria vegetação, desde que não tenha sofrido danos causados por Haki ou kairoseki;
 > : ᓩ O usuário pode deslocar seu corpo através de raízes e árvores conectadas ao solo, reaparecendo em outro ponto dentro do alcance;
-> : ᓩ Ambientes ricos em vegetação ampliam significativamente a velocidade de crescimento das plantas e a eficiência das técnicas (Alcance sobe pra 2.5x);
+> : ᓩ Ambientes ricos em vegetação ampliam significativamente a velocidade de crescimento das plantas e a eficiência das técnicas (Alcance sobe pra 2,5x);
 > : ᓩ Cria plantas que liberam um pólen que faz com que qualquer um com uma diferença negativa de 10.000 de Espírito desmaie por 1 turno.
 
 : ᐕ 𝙳𝚎𝚜𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
@@ -2129,15 +2133,15 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,67%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,3
-: ᓩ Dano Adicional: (Controle% da Potência)+35%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+35%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+35%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+35%
 
 *————————————————————————*
 
@@ -2174,12 +2178,12 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 2,50%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟸,𝟻𝟶%*
 
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+20%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+20%
 
 *————————————————————————*
 
@@ -2216,10 +2220,10 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 2,50%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟸,𝟻𝟶%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1
 
@@ -2227,7 +2231,7 @@ Ficha de Akuma no Mi
 
 : ᐕ 𝚅𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
 > : ᓩ É a habilidade definitiva para infiltração, espionagem e assassinatos, pois permite que o usuário dispare artilharia pesada, quebre paredes ou cause destruição no cenário sem produzir o mais leve ruído, surpreendendo inimigos com facilidade;
-> : ᓩ É o balcão perfeito contra qualquer inimigo que dependa de ataques sonoros. Poderes musicais, gritos sônicos, explosões de ruído ou hipnose por voz perdem completamente o efeito contra o usuário ou dentro de sua barreira;
+> : ᓩ É a resposta perfeita contra qualquer inimigo que dependa de ataques sonoros. Poderes musicais, gritos sônicos, explosões de ruído ou hipnose por voz perdem completamente o efeito contra o usuário ou dentro de sua barreira;
 > : ᓩ Permite a criação de zonas de privacidade absolutas. Você e seus aliados podem discutir planos, repassar informações e gritar livremente no meio de uma praça lotada de inimigos sem qualquer risco de serem interceptados.
 
 : ᐕ 𝙳𝚎𝚜𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
@@ -2260,15 +2264,15 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,67%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
-: ᓩ Dano Adicional: (Controle% da Potência)+40%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+40%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+40%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+40%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Híbrida: 20%
 > — Forma Completa: 40%
 
@@ -2302,17 +2306,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 2
-: ᓩ Dano Adicional: (Controle% da Potência)+85%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+85%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+85%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+85%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+85%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+85%
 
 *————————————————————————*
 
@@ -2363,17 +2367,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 0,4
-: ᓩ Dano Adicional: (Controle% da Potência)+90%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+90%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+90%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+90%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+90%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+90%
 
 *————————————————————————*
 
@@ -2406,17 +2410,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 3,5
-: ᓩ Dano Adicional: (Controle% da Potência)+85%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+85%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+85%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+85%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+85%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+85%
 
 *————————————————————————*
 
@@ -2450,20 +2454,19 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,67%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,5
-: ᓩ Dano Adicional: (Controle% da Potência)+85%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+85%
 
 *————————————————————————*
 
 : ᐕ 𝚅𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
-> : ᓩ Seus ataques sonoros podem ser difíceis de perceber e prever visualmente, já que o efeito do ataque é produzido por meio do som em vez de um projétil ou golpe convencional;
-> : ᓩ Como determinados ataques são produzidos por meio do som que chega aos ouvidos do alvo, seus efeitos podem ser difíceis de identificar visualmente, tornando mais difícil prever a direção ou a natureza do ataque;
+> : ᓩ Seus ataques sonoros são produzidos pelo som que chega aos ouvidos do alvo, em vez de um projétil ou golpe convencional, o que os torna difíceis de perceber, identificar e prever visualmente, inclusive a direção e a natureza do ataque;
 > : ᓩ Quando o alvo ouve o som utilizado pelo usuário, ele pode ser afetado pelo ataque correspondente, dependendo da técnica utilizada e de suas características;
 > : ᓩ Oferece grande versatilidade ofensiva à distância, permitindo ao usuário produzir diferentes tipos de ataques, incluindo impactos, cortes e explosões, utilizando diferentes instrumentos e melodias produzidos pelo próprio corpo.
 
@@ -2493,14 +2496,14 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,67%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 0,1
-: ᓩ Dano Adicional: (Controle% da Potência)+50%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+50%
 
 *————————————————————————*
 
@@ -2541,17 +2544,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,3
-: ᓩ Dano Adicional: (Controle% da Potência)+90%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+90%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+90%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+90%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+90%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+90%
 
 *————————————————————————*
 
@@ -2586,17 +2589,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 2
-: ᓩ Dano Adicional: (Controle% da Potência)+90%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+90%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+90%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+90%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+90%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+90%
 
 *————————————————————————*
 
@@ -2631,9 +2634,9 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 5%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+    *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟻%*
 
 *————————————————————————*
 
@@ -2674,11 +2677,11 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,67%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,2
 
@@ -2717,17 +2720,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,8
-: ᓩ Dano Adicional: (Controle% da Potência)+80%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+80%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+80%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+80%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Híbrida: 40%
 > — Forma Completa: 80%
 
@@ -2767,15 +2770,15 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,67%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
-: ᓩ Dano Adicional: (Controle% da Potência)+40%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+40%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+40%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+40%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Híbrida: 20%
 > — Forma Completa: 40%
 
@@ -2808,15 +2811,15 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,67%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
-: ᓩ Dano Adicional: (Controle% da Potência)+40%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+40%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+40%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+40%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Híbrida: 20%
 > — Forma Completa: 40%
 
@@ -2856,11 +2859,11 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,67%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1
 
@@ -2900,17 +2903,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,5
-: ᓩ Dano Adicional: (Controle% da Potência)+85%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+85%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+85%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+85%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+85%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+85%
 
 *————————————————————————*
 
@@ -2922,7 +2925,7 @@ Ficha de Akuma no Mi
 : ᐕ 𝙳𝚎𝚜𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
 > : ᓩ A capacidade de extrair a alma e a expectativa de vida não é incondicional. Ela exige que o alvo sinta medo, intimidação ou ao menos um forte apego à própria vida perante a presença do usuário;
 > : ᓩ Indivíduos dotados de extrema convicção e que não demonstram absolutamente nenhum pavor diante do portador tornam-se perfeitamente imunes à extração de suas almas, anulando o ataque principal;
-> : ᓩ As entidades criadas através da infusão de almas herdaram emoções e podem ser facilmente intimidadas. Oponentes com forte presença dominadora ou que não sintam medo conseguem subjugar essas criações;
+> : ᓩ As entidades criadas através da infusão de almas herdam emoções e podem ser facilmente intimidadas. Oponentes com forte presença dominadora ou que não sintam medo conseguem subjugar essas criações;
 > : ᓩ Além das limitações mentais, os seres criados a partir das almas continuam submissos às leis da física. Eles carregam as fraquezas lógicas de sua composição estrutural, sofrendo desvantagens elementais claras em combate;
 > : ᓩ Fraquezas padrão de Akuma no Mi.
 
@@ -2946,20 +2949,20 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,67%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+35%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+35%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+35%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+35%
 
 *————————————————————————*
 
 : ᐕ 𝚅𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
 > : ᓩ O corpo do usuário adquire uma textura perfeitamente lisa e escorregadia, eliminando quase toda a resistência tátil com objetos e superfícies;
-> : ᓩ Graças a essa superfície, a grande maioria dos ataques físicos direto,  com exceção de disparos de fogo e cortes especializados,  tende a escorregar inofensivamente pela pele, anulando ou minimizando drasticamente o impacto recebido;
+> : ᓩ Graças a essa superfície, a grande maioria dos ataques físicos diretos,  com exceção de disparos de fogo e cortes especializados,  tende a escorregar inofensivamente pela pele, anulando ou minimizando drasticamente o impacto recebido;
 > : ᓩ A ausência de atrito permite ao portador patinar em alta velocidade sobre variados tipos de terreno. É possível deslizar facilmente pelo solo, paredes inclinadas, gelo e até mesmo sobre lâminas d'água rasas;
 > : ᓩ Essa locomoção atípica amplia consideravelmente a mobilidade do usuário, garantindo uma aceleração superior, esquivas rápidas e a capacidade de realizar mudanças de direção de forma muito mais abrupta;
 > : ᓩ Técnicas clássicas de contenção, como agarrões e chaves articulares, perdem totalmente a eficácia. O corpo do portador escorrega facilmente das mãos e braços de qualquer oponente comum;
@@ -2995,13 +2998,13 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 2,50%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+    : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+      *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟸,𝟻𝟶%*
 
-: ᓩ Dano Adicional: (Controle% da Potência)+50%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+50%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+50%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+50%
 
 *————————————————————————*
 
@@ -3029,13 +3032,13 @@ Ficha de Akuma no Mi
 > : ᓩ Paramecia
 
 : ᐕ 𝙳𝚎𝚜𝚌𝚛𝚒𝚌̧𝚊̃𝚘:
-> : ᓩ Permite ao usuário tornar seu corpo completamente invisível, incluindo roupas e objetos que esteja carregando ou tocando. Além disso, o usuário pode estender a invisibilidade para outras pessoas e objetos através do contato físico, criando inúmeras possibilidades de espionagem, infiltração e combate surpresa. A invisibilidade não altera as propriedades físicas do usuário: ele continua possuindo corpo, massa, som, cheiro e temperatura. O verdadeiro poder da fruta está em eliminar sua presença visual.
+> : ᓩ Permite ao usuário tornar seu corpo completamente invisível, incluindo roupas e objetos que esteja carregando ou tocando. Além disso, o usuário pode estender a invisibilidade para outras pessoas e objetos através do contato físico, criando inúmeras possibilidades de espionagem, infiltração e combate surpresa. A invisibilidade não altera as propriedades físicas do usuário: ele continua possuindo corpo, massa, som, cheiro e temperatura. O verdadeiro poder da Fruta está em eliminar sua presença visual.
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 5%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+    *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟻%*
 
 *————————————————————————*
 
@@ -3073,17 +3076,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,8
-: ᓩ Dano Adicional: (Controle% da Potência)+90%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+90%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+90%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+90%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+90%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+90%
 
 *————————————————————————*
 
@@ -3118,13 +3121,13 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 2,50%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+    : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+      *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟸,𝟻𝟶%*
 
-: ᓩ Dano Adicional: (Controle% da Potência)+50%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+50%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+50%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+50%
 
 *————————————————————————*
 
@@ -3159,17 +3162,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,5
-: ᓩ Dano Adicional: (Controle% da Potência)+90%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+90%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+90%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+90%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+90%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+90%
 
 *————————————————————————*
 
@@ -3209,17 +3212,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,8
-: ᓩ Dano Adicional: (Controle% da Potência)+80%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+80%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+80%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+80%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Híbrida: 40%
 > — Forma Completa: 80%
 
@@ -3232,7 +3235,7 @@ Ficha de Akuma no Mi
 > : ᓩ A manifestação das chamas corporais permite ao usuário assumir características aviárias, garantindo-lhe a plena capacidade de alçar voo com imensa agilidade e dominar o espaço aéreo.
 
 : ᐕ 𝙳𝚎𝚜𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
-> : ᓩ O processo contínuo de cura celular cobra um preço altíssimo do organismo do portador. A regeneração consome ativamente a sua energia vital, drenando o dobro de sua resistência física a cada ferimento curado, o que inviabiliza batalhas de exaustão muito prolongadas;
+> : ᓩ O processo contínuo de cura celular cobra um preço altíssimo do organismo do portador. A regeneração consome ativamente a sua energia vital, drenando o dobro de sua Estamina a cada ferimento curado, o que inviabiliza batalhas de exaustão muito prolongadas;
 > : ᓩ Como as chamas azuis carecem das propriedades térmicas para queimar, derreter ou incendiar materiais e oponentes, o potencial ofensivo e destrutivo bruto da habilidade é consideravelmente reduzido em comparação com habilidades baseadas em chamas convencionais;
 > : ᓩ Fraquezas padrão de Akuma no Mi.
 
@@ -3257,17 +3260,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 2
-: ᓩ Dano Adicional: (Controle% da Potência)+80%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+80%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+80%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+80%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Híbrida: 40%
 > — Forma Completa: 80%
 
@@ -3309,17 +3312,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 2
-: ᓩ Dano Adicional: (Controle% da Potência)+80%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+80%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+80%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+80%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Híbrida: 40%
 > — Forma Completa: 80%
 
@@ -3328,8 +3331,8 @@ Ficha de Akuma no Mi
 : ᐕ 𝚅𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
 > : ᓩ O usuário pode criar, expandir e manipular geadas;
 > : ᓩ Capacidade de voar;
-> : ᓩ Na Forma Completa é imune a ataques físicos, como uma Logia;
-> : ᓩ As geadas são formadas com a umidade do ar em baixas temperaturas, criado dois tipos de geada, a Branca e a Negra;
+> : ᓩ Na Forma Completa é imune a ataques sem Haki, como uma Logia;
+> : ᓩ As geadas são formadas com a umidade do ar em baixas temperaturas, criando dois tipos de geada, a Branca e a Negra;
 > : ᓩ *Geada Branca:* Ocorre em condições de maior umidade do ar. O vapor d'água congela sobre a superfície dos objetos, formando uma fina camada visível de cristais de gelo;
 > : ᓩ *Geada Negra:* Ocorre sob condições de baixa umidade e ventos moderados a fortes, não há formação de cristais de gelo visíveis; em vez disso, o frio extremo e os ventos congelam a seiva dentro das plantas, causando a morte e escurecimento dos tecidos vegetais (necrose).
 
@@ -3360,17 +3363,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 2
-: ᓩ Dano Adicional: (Controle% da Potência)+80%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+80%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+80%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+80%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Híbrida: 40%
 > — Forma Completa: 80%
 
@@ -3409,17 +3412,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,2
-: ᓩ Dano Adicional: (Controle% da Potência)+90%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+90%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+90%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+90%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+90%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+90%
 
 *————————————————————————*
 
@@ -3450,19 +3453,19 @@ Ficha de Akuma no Mi
 > : ᓩ Zoan
 
 : ᐕ 𝙳𝚎𝚜𝚌𝚛𝚒𝚌̧𝚊̃𝚘:
-> : ᓩ Essa Fruta permite ao usuário se transformar em um cavalo garanhão completo ou em uma forma híbrida de pessoa-cavalo à vontade, concedendo uma musculatura poderosa, casco rígidos e pernas projetadas para correr em altíssima velocidade e carregar um peso imenso.
+> : ᓩ Essa Fruta permite ao usuário se transformar em um cavalo garanhão completo ou em uma forma híbrida de pessoa-cavalo à vontade, concedendo uma musculatura poderosa, cascos rígidos e pernas projetadas para correr em altíssima velocidade e carregar um peso imenso.
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,67%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
-: ᓩ Dano Adicional: (Controle% da Potência)+20%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+20%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+20%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+20%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Híbrida: 10%
 > — Forma Completa: 20%
 
@@ -3470,8 +3473,8 @@ Ficha de Akuma no Mi
 
 : ᐕ 𝚅𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
 > : ᓩ Concede uma mobilidade terrestre quase imbatível em planícies, permitindo iniciar e escapar de combates rapidamente, flanquear atiradores com extrema agilidade e saltar grandes obstáculos;
-> : ᓩ Transforma o usuário em uma força bruta formidável de perto, sendo capaz de esmagar escudos de ferro e quebrar ossos humanos facilmente com um único coice bem dado das pernas traseiras musculares;
-> : ᓩ Eleva o vigor e a capacidade de carga a níveis absurdos, permitindo carregar grandes equipamentos pesados ou levar múltiplos aliados em fuga nas costas por dias sem sofrer qualquer tipo de exaustão muscular severa (gasta -20% de Estamina na Forma Completa e -10% na Forma Híbrida).
+> : ᓩ Transforma o usuário em uma força bruta formidável de perto, sendo capaz de esmagar escudos de ferro e quebrar ossos humanos facilmente com um único coice bem dado das pernas traseiras musculosas;
+> : ᓩ Eleva o vigor e a capacidade de carga a níveis absurdos, permitindo carregar grandes equipamentos pesados ou levar múltiplos aliados em fuga nas costas por dias sem sofrer qualquer tipo de exaustão muscular severa (gasta 20% menos Estamina na Forma Completa e 10% menos na Forma Híbrida).
 
 : ᐕ 𝙳𝚎𝚜𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:
 > : ᓩ Ao entrar em qualquer uma das formas transformadas (híbrida ou completa), o corpo adota proporções grandes e robustas, tornando-se um alvo muito mais fácil de ser atingido por balas de canhão e dificultando lutar ou se esgueirar dentro de edifícios, túneis e espaços apertados;
@@ -3497,17 +3500,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 2
-: ᓩ Dano Adicional: (Controle% da Potência)+80%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+80%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+80%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+80%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
 > — Forma Híbrida: 40%
 > — Forma Completa: 80%
 
@@ -3550,11 +3553,11 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,67%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,5
 
@@ -3589,14 +3592,14 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,67%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 6
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+85%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+85%
 
 *————————————————————————*
 
@@ -3629,16 +3632,16 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,9
-: ᓩ Dano Adicional: (Controle% da Potência)+90%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+90%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+90%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+90%
 
 *————————————————————————*
 
@@ -3671,13 +3674,13 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 2,50%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+    : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+      *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟸,𝟻𝟶%*
 
-: ᓩ Dano Adicional: (Controle% da Potência)+50%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+50%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+50%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+50%
 
 *————————————————————————*
 
@@ -3710,17 +3713,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,4
-: ᓩ Dano Adicional: (Controle% da Potência)+90%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+90%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+90%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+90%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+90%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+90%
 
 *————————————————————————*
 
@@ -3753,19 +3756,17 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+    : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+      : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+        *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟼𝟽%*
 
-: ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1
-: ᓩ Dano Adicional: (Controle% da Potência)+20%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+20%
-: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%
-> — Forma Híbrida: 10%
-> — Forma Completa: 20%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+40%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+40%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%
+> — Forma Híbrida: 20%
+> — Forma Completa: 40%
 
 *————————————————————————*
 
@@ -3800,16 +3801,16 @@ Ficha de Akuma no Mi
 
 *—————————————————————————*
 
-> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500
-> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0
-> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0
-> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0
-> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500
-> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%
+> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶
+  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶
+    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶
+      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶
+        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
+          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,8
-: ᓩ Dano Adicional: (Controle% da Potência)+85%
-: ᓩ Velocidade Adicional: (Controle% da Velocidade)+85%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+85%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+85%
 
 *————————————————————————*
 
@@ -3828,7 +3829,6 @@ Ficha de Akuma no Mi
 > : ᓩ 6 treinos para dominar cada técnica.`
 };
 
-// Ficha Vazia
 document.addEventListener('DOMContentLoaded', () => {
     const selectFichaAkuma = document.getElementById('select-ficha-akuma');
     const displayFichaAkuma = document.getElementById('ficha-akuma-display');
@@ -3838,26 +3838,24 @@ document.addEventListener('DOMContentLoaded', () => {
         let isGenerating = false;
         let isParsing = false;
 
-        // Criação dinâmica do container da Ficha Vazia para manter o HTML principal limpo
         const containerFichaVazia = document.createElement('div');
         containerFichaVazia.id = 'container-ficha-vazia';
         containerFichaVazia.style.display = 'none';
         containerFichaVazia.style.marginTop = '15px';
 
-        // Inserindo a caixa de nome, select de tipo, descrição e atributos
         containerFichaVazia.innerHTML = `
-            <div style="display: flex; gap: 10px; width: 100%; margin-bottom: 10px;">
-                <div class="input-group" style="text-align: left; flex: 1; margin-bottom: 0;">
+            <div class="sx91">
+                <div class="input-group sx92">
                     <label for="input-nome-vazia">Nome da Fruta</label>
-                    <input type="text" id="input-nome-vazia" placeholder="Ex: Reza" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; box-sizing: border-box; outline: none;">
+                    <input type="text" id="input-nome-vazia" placeholder="Ex: Reza" class="sx93">
                 </div>
                 <div class="input-group" id="container-modelo-vazia" style="text-align: left; flex: 1; margin-bottom: 0; display: none;">
                     <label for="input-modelo-vazia">Modelo</label>
-                    <input type="text" id="input-modelo-vazia" placeholder="Ex: Kaijū" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; box-sizing: border-box; outline: none;">
+                    <input type="text" id="input-modelo-vazia" placeholder="Ex: Kaijū" class="sx93">
                 </div>
-                <div class="input-group" style="text-align: left; flex: 1; margin-bottom: 0;">
+                <div class="input-group sx92">
                     <label for="select-tipo-vazia">Tipo</label>
-                    <select id="select-tipo-vazia" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; box-sizing: border-box; outline: none;">
+                    <select id="select-tipo-vazia" class="sx93">
                         <option value="" disabled selected>Selecione um tipo...</option>
                         <option value="Logia">Logia</option>
                         <option value="Paramecia">Paramecia</option>
@@ -3868,57 +3866,57 @@ document.addEventListener('DOMContentLoaded', () => {
                     </select>
                 </div>
             </div>
-            <div class="input-group" style="text-align: left; width: 100%; margin-bottom: 10px;">
+            <div class="input-group sx94">
                 <label for="input-desc-vazia">Descrição</label>
-                <textarea id="input-desc-vazia" rows="1" placeholder="Descrição da Akuma no Mi..." style="height: auto; width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; box-sizing: border-box; outline: none; resize: none; overflow: hidden;"></textarea>
+                <textarea id="input-desc-vazia" rows="1" placeholder="Descrição da Akuma no Mi..." class="sx95"></textarea>
             </div>
-            <div style="display: flex; gap: 10px; width: 100%; flex-wrap: wrap;">
-                <div class="input-group" style="text-align: left; flex: 1; margin-bottom: 0; min-width: 120px;">
-                    <label style="display: flex; align-items: center; gap: 5px; cursor: pointer; width: max-content; margin-bottom: 8px;"><input type="checkbox" id="chk-alcance-vazia" checked> Alcance</label>
-                    <input type="text" inputmode="numeric" id="val-alcance-vazia" value="0" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; box-sizing: border-box; outline: none; text-align: center;">
+            <div class="sx96">
+                <div class="input-group sx97">
+                    <label class="sx98"><input type="checkbox" id="chk-alcance-vazia" checked> Alcance</label>
+                    <input type="text" inputmode="numeric" id="val-alcance-vazia" value="0" class="sx99">
                 </div>
-                <div class="input-group" style="text-align: left; flex: 1; margin-bottom: 0; min-width: 120px;">
-                    <label style="display: flex; align-items: center; gap: 5px; cursor: pointer; width: max-content; margin-bottom: 8px;"><input type="checkbox" id="chk-potencia-vazia" checked> Potência</label>
-                    <input type="text" inputmode="numeric" id="val-potencia-vazia" value="0" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; box-sizing: border-box; outline: none; text-align: center;">
+                <div class="input-group sx97">
+                    <label class="sx98"><input type="checkbox" id="chk-celeridade-vazia" checked> Celeridade</label>
+                    <input type="text" inputmode="numeric" id="val-celeridade-vazia" value="0" class="sx99">
                 </div>
-                <div class="input-group" style="text-align: left; flex: 1; margin-bottom: 0; min-width: 120px;">
-                    <label style="display: flex; align-items: center; gap: 5px; cursor: pointer; width: max-content; margin-bottom: 8px;"><input type="checkbox" id="chk-velocidade-vazia" checked> Velocidade</label>
-                    <input type="text" inputmode="numeric" id="val-velocidade-vazia" value="0" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; box-sizing: border-box; outline: none; text-align: center;">
+                <div class="input-group sx97">
+                    <label class="sx98"><input type="checkbox" id="chk-durabilidade-vazia" checked> Durabilidade</label>
+                    <input type="text" inputmode="numeric" id="val-durabilidade-vazia" value="500" class="sx99">
                 </div>
-                <div class="input-group" style="text-align: left; flex: 1; margin-bottom: 0; min-width: 120px;">
-                    <label style="display: flex; align-items: center; gap: 5px; cursor: pointer; width: max-content; margin-bottom: 8px;"><input type="checkbox" id="chk-durabilidade-vazia" checked> Durabilidade</label>
-                    <input type="text" inputmode="numeric" id="val-durabilidade-vazia" value="500" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; box-sizing: border-box; outline: none; text-align: center;">
-                </div>
-            </div>
-            <div style="display: flex; gap: 10px; width: 100%; flex-wrap: wrap; margin-top: 10px;">
-                <div class="input-group" style="text-align: left; flex: 1; margin-bottom: 0; min-width: 120px;">
-                    <label for="val-resistencia-vazia" style="margin-bottom: 8px;">Resistência</label>
-                    <input type="text" inputmode="numeric" id="val-resistencia-vazia" value="0" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; box-sizing: border-box; outline: none; text-align: center;">
-                </div>
-                <div class="input-group" style="text-align: left; flex: 1; margin-bottom: 0; min-width: 120px;">
-                    <label for="val-dano-adic-vazia" style="margin-bottom: 8px;">Dano Adicional</label>
-                    <input type="text" inputmode="numeric" id="val-dano-adic-vazia" value="0" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; box-sizing: border-box; outline: none; text-align: center;">
-                </div>
-                <div class="input-group" style="text-align: left; flex: 1; margin-bottom: 0; min-width: 120px;">
-                    <label for="val-vel-adic-vazia" style="margin-bottom: 8px;">Velocidade Adicional</label>
-                    <input type="text" inputmode="numeric" id="val-vel-adic-vazia" value="0" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; box-sizing: border-box; outline: none; text-align: center;">
-                </div>
-                <div class="input-group" style="text-align: left; flex: 1; margin-bottom: 0; min-width: 120px;">
-                    <label for="val-mult-alcance-vazia" style="margin-bottom: 8px;">Multiplicador de Alcance</label>
-                    <input type="text" inputmode="decimal" id="val-mult-alcance-vazia" value="1" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; box-sizing: border-box; outline: none; text-align: center;">
+                <div class="input-group sx97">
+                    <label class="sx98"><input type="checkbox" id="chk-potencia-vazia" checked> Potencialidade</label>
+                    <input type="text" inputmode="numeric" id="val-potencia-vazia" value="0" class="sx99">
                 </div>
             </div>
-            <div class="input-group" style="text-align: left; width: 100%; margin-top: 10px; margin-bottom: 10px;">
+            <div class="sx100">
+                <div class="input-group sx97">
+                    <label for="val-resistencia-vazia" class="sx101">Resistência</label>
+                    <input type="text" inputmode="numeric" id="val-resistencia-vazia" value="0" class="sx99">
+                </div>
+                <div class="input-group sx97">
+                    <label for="val-dano-adic-vazia" class="sx101">Dano Adicional</label>
+                    <input type="text" inputmode="numeric" id="val-dano-adic-vazia" value="0" class="sx99">
+                </div>
+                <div class="input-group sx97">
+                    <label for="val-cel-adic-vazia" class="sx101">Velocidade Adicional</label>
+                    <input type="text" inputmode="numeric" id="val-cel-adic-vazia" value="0" class="sx99">
+                </div>
+                <div class="input-group sx97">
+                    <label for="val-mult-alcance-vazia" class="sx101">Multiplicador de Alcance</label>
+                    <input type="text" inputmode="decimal" id="val-mult-alcance-vazia" value="1" class="sx99">
+                </div>
+            </div>
+            <div class="input-group sx102">
                 <label for="input-vantagens-vazia">Vantagens</label>
-                <textarea id="input-vantagens-vazia" rows="1" placeholder="Vantagens da Akuma no Mi..." style="height: auto; width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; box-sizing: border-box; outline: none; resize: none; overflow: hidden;"></textarea>
+                <textarea id="input-vantagens-vazia" rows="1" placeholder="Vantagens da Akuma no Mi..." class="sx95"></textarea>
             </div>
-            <div class="input-group" style="text-align: left; width: 100%; margin-bottom: 10px;">
+            <div class="input-group sx94">
                 <label for="input-desvantagens-vazia">Desvantagens</label>
-                <textarea id="input-desvantagens-vazia" rows="1" placeholder="Desvantagens da Akuma no Mi..." style="height: auto; width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; box-sizing: border-box; outline: none; resize: none; overflow: hidden;"></textarea>
+                <textarea id="input-desvantagens-vazia" rows="1" placeholder="Desvantagens da Akuma no Mi..." class="sx95"></textarea>
             </div>
-            <div class="input-group" style="text-align: left; width: 100%; margin-bottom: 0;">
+            <div class="input-group sx103">
                 <label for="select-treinos-vazia">Treinos Necessários (Técnicas)</label>
-                <select id="select-treinos-vazia" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; box-sizing: border-box; outline: none;">
+                <select id="select-treinos-vazia" class="sx93">
                     <option value="" disabled selected>Selecione a quantidade...</option>
                     <option value="1">1</option>
                     <option value="2">2</option>
@@ -3930,7 +3928,6 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
         `;
 
-        // Colocando o container logo após o select da Fruta
         selectFichaAkuma.parentElement.insertAdjacentElement('afterend', containerFichaVazia);
 
         const inputNomeVazia = document.getElementById('input-nome-vazia');
@@ -3939,19 +3936,18 @@ document.addEventListener('DOMContentLoaded', () => {
         const selectTipoVazia = document.getElementById('select-tipo-vazia');
         const inputDescVazia = document.getElementById('input-desc-vazia');
 
-        // Atributos inputs
         const chkAlcance = document.getElementById('chk-alcance-vazia');
         const valAlcance = document.getElementById('val-alcance-vazia');
         const chkPotencia = document.getElementById('chk-potencia-vazia');
         const valPotencia = document.getElementById('val-potencia-vazia');
-        const chkVelocidade = document.getElementById('chk-velocidade-vazia');
-        const valVelocidade = document.getElementById('val-velocidade-vazia');
+        const chkCeleridade = document.getElementById('chk-celeridade-vazia');
+        const valCeleridade = document.getElementById('val-celeridade-vazia');
         const chkDurabilidade = document.getElementById('chk-durabilidade-vazia');
         const valDurabilidade = document.getElementById('val-durabilidade-vazia');
 
         const valResistencia = document.getElementById('val-resistencia-vazia');
         const valDanoAdic = document.getElementById('val-dano-adic-vazia');
-        const valVelAdic = document.getElementById('val-vel-adic-vazia');
+        const valCelAdic = document.getElementById('val-cel-adic-vazia');
         const valMultAlcance = document.getElementById('val-mult-alcance-vazia');
 
         const inputVantagens = document.getElementById('input-vantagens-vazia');
@@ -3959,12 +3955,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const selectTreinosVazia = document.getElementById('select-treinos-vazia');
 
-        // Exibe o painel da Ficha Vazia e aciona as modificações ao selecioná-la
         selectFichaAkuma.addEventListener('change', function() {
             if (this.value === 'Ficha Vazia') {
                 containerFichaVazia.style.display = 'block';
 
-                // Transforma o DisplayFicha em um campo de texto editável colável e seguro 
                 try { displayFichaAkuma.contentEditable = "plaintext-only"; } 
                 catch(e) { displayFichaAkuma.contentEditable = "true"; }
 
@@ -3975,7 +3969,6 @@ document.addEventListener('DOMContentLoaded', () => {
             } else {
                 containerFichaVazia.style.display = 'none';
 
-                // Desativa edição e reseta as caixinhas
                 displayFichaAkuma.contentEditable = "false";
                 displayFichaAkuma.style.outline = "none";
 
@@ -3986,19 +3979,24 @@ document.addEventListener('DOMContentLoaded', () => {
                 inputDescVazia.style.height = 'auto'; 
                 valResistencia.value = '0';
                 valDanoAdic.value = '0';
-                valVelAdic.value = '0';
+                valCelAdic.value = '0';
                 valMultAlcance.value = '1';
                 inputVantagens.value = '';
                 inputVantagens.style.height = 'auto';
                 inputDesvantagens.value = '';
                 inputDesvantagens.style.height = 'auto';
                 selectTreinosVazia.value = '';
+                valAlcance.value = '0';
+                valPotencia.value = '0';
+                valCeleridade.value = '0';
+                valDurabilidade.value = '500';
+                chkAlcance.checked = true;
+                chkPotencia.checked = true;
+                chkCeleridade.checked = true;
+                chkDurabilidade.checked = true;
             }
         });
 
-        // -------------------------------------------------------------
-        // LEITOR/PARSER (Texto colado -> Caixas)
-        // -------------------------------------------------------------
         displayFichaAkuma.addEventListener('input', function() {
             if (selectFichaAkuma.value !== 'Ficha Vazia' || isGenerating) return;
             isParsing = true;
@@ -4006,10 +4004,11 @@ document.addEventListener('DOMContentLoaded', () => {
             isParsing = false;
         });
 
-        function parseFichaVazia() {
-            let texto = displayFichaAkuma.innerText || displayFichaAkuma.textContent;
+        const monoNumero = texto => texto.replace(/\d/g, d => String.fromCodePoint(0x1D7F6 + Number(d)));
 
-            // Extrair Nome e Modelo
+        function parseFichaVazia() {
+            let texto = (displayFichaAkuma.innerText || displayFichaAkuma.textContent).replace(/[\u{1D7F6}-\u{1D7FF}]/gu, c => String(c.codePointAt(0) - 0x1D7F6));
+
             let mNome = texto.match(/>\s*:\s*ᓩ\s*(.*?)\s*no Mi(?:,\s*Modelo:\s*(.*))?/);
             if (mNome) {
                 let nomeBase = mNome[1].split(' ')[0];
@@ -4023,7 +4022,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 inputNomeVazia.value = '';
             }
 
-            // Extrair Tipo
             let mTipo = texto.match(/:\s*ᐕ\s*𝚃𝚒𝚙𝚘:\n>\s*:\s*ᓩ\s*(.*)/);
             if (mTipo) {
                 let t = mTipo[1].trim();
@@ -4032,29 +4030,25 @@ document.addEventListener('DOMContentLoaded', () => {
             }
             containerModeloVazia.style.display = selectTipoVazia.value.includes('Zoan') ? '' : 'none';
 
-            // Extrair Descrição
             let mDesc = texto.match(/:\s*ᐕ\s*𝙳𝚎𝚜𝚌𝚛𝚒𝚌̧𝚊̃𝚘:\n>\s*:\s*ᓩ\s*(.*)/);
             if (mDesc) inputDescVazia.value = mDesc[1].trim();
 
-            // Extrair Atributos e Caixas Marcadas
-            let mAlcance = texto.match(/>\s*:\s*ᓩ\s*𝙰𝚕𝚌𝚊𝚗𝚌𝚎:\s*([\d\.]+)/);
+            let mAlcance = texto.match(/:\s*ᓩ\s*𝙰𝚕𝚌𝚊𝚗𝚌𝚎:\s*([\d\.]+)/);
             if (mAlcance) { valAlcance.value = mAlcance[1]; chkAlcance.checked = true; } else { chkAlcance.checked = false; }
 
-            let mPot = texto.match(/>\s*:\s*ᓩ\s*𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊:\s*([\d\.]+)/);
+            let mPot = texto.match(/:\s*ᓩ\s*(?:𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎|𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊):\s*([\d\.]+)/);
             if (mPot) { valPotencia.value = mPot[1]; chkPotencia.checked = true; } else { chkPotencia.checked = false; }
 
-            let mVel = texto.match(/>\s*:\s*ᓩ\s*𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎:\s*([\d\.]+)/);
-            if (mVel) { valVelocidade.value = mVel[1]; chkVelocidade.checked = true; } else { chkVelocidade.checked = false; }
+            let mCel = texto.match(/:\s*ᓩ\s*(?:𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎|𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎):\s*([\d\.]+)/);
+            if (mCel) { valCeleridade.value = mCel[1]; chkCeleridade.checked = true; } else { chkCeleridade.checked = false; }
 
-            let mDur = texto.match(/>\s*:\s*ᓩ\s*𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎:\s*([\d\.]+)/);
+            let mDur = texto.match(/:\s*ᓩ\s*𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎:\s*([\d\.]+)/);
             if (mDur) { valDurabilidade.value = mDur[1]; chkDurabilidade.checked = true; } else { chkDurabilidade.checked = false; }
 
-            // Extrair Resistência e Bônus
             let mResZoan = texto.match(/>\s*—\s*Forma Completa:\s*(\d+)%/);
             if (mResZoan) {
                 valResistencia.value = mResZoan[1];
             } else {
-                // Modificado para capturar a Resistência quer tenha o texto da fórmula (Controle%...) na frente ou não
                 let mRes = texto.match(/:\s*ᓩ\s*Porcentagem de Resistência:(?:.*\+)?\s*(\d+)%/);
                 if (mRes) valResistencia.value = mRes[1];
             }
@@ -4062,37 +4056,32 @@ document.addEventListener('DOMContentLoaded', () => {
             let mDano = texto.match(/:\s*ᓩ\s*Dano Adicional:.*?\+(\d+)%/);
             if (mDano) valDanoAdic.value = mDano[1];
 
-            let mVelAdic = texto.match(/:\s*ᓩ\s*Velocidade Adicional:.*?\+(\d+)%/);
-            if (mVelAdic) valVelAdic.value = mVelAdic[1];
+            let mCelAdic = texto.match(/:\s*ᓩ\s*Velocidade Adicional:.*?\+(\d+)%/);
+            if (mCelAdic) valCelAdic.value = mCelAdic[1];
 
             let mMult = texto.match(/:\s*ᓩ\s*Multiplicador de Alcance:.*?×\s*([\d,]+)/);
             if (mMult) valMultAlcance.value = mMult[1];
 
-            // Extrair Treinos Necessários
             let mTreino = texto.match(/:\s*ᐕ\s*𝚃𝚎́𝚌𝚗𝚒𝚌𝚊𝚜:\n>\s*:\s*ᓩ\s*([\w\d]+)\s*treinos?\s*para/);
             if (mTreino && mTreino[1] !== 'X') selectTreinosVazia.value = mTreino[1];
 
-            // Extrair Vantagens (Lê as linhas até encontrar a próxima seção)
             let mVan = texto.match(/:\s*ᐕ\s*𝚅𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:\n([\s\S]*?)(?=\n\n|\n\*|\n:\s*ᐕ)/);
             if (mVan) {
                 let lines = mVan[1].split('\n').map(l => l.replace(/>\s*:\s*ᓩ\s*/g, '').replace(/[.;]+$/, '').trim()).filter(l => l.length > 0);
                 inputVantagens.value = lines.join('\n');
             }
 
-            // Extrair Desvantagens (Garante ignorar a linha padrão)
             let mDesv = texto.match(/:\s*ᐕ\s*𝙳𝚎𝚜𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:\n([\s\S]*?)(?=\n\n|\n\*|\n:\s*ᐕ|$)/);
             if (mDesv) {
                 let lines = mDesv[1].split('\n').map(l => l.replace(/>\s*:\s*ᓩ\s*/g, '').replace(/[.;]+$/, '').trim()).filter(l => l.length > 0 && !l.includes('Fraquezas padrão de Akuma no Mi'));
                 inputDesvantagens.value = lines.join('\n');
             }
 
-            // UI: Ajusta o display dos itens secundários baseados nos atributos lidos
             valResistencia.parentElement.style.display = chkPotencia.checked ? '' : 'none';
             valDanoAdic.parentElement.style.display = chkPotencia.checked ? '' : 'none';
-            valVelAdic.parentElement.style.display = chkVelocidade.checked ? '' : 'none';
+            valCelAdic.parentElement.style.display = chkCeleridade.checked ? '' : 'none';
             valMultAlcance.parentElement.style.display = chkAlcance.checked ? '' : 'none';
 
-            // UI: Expansão das Textareas
             [inputDescVazia, inputVantagens, inputDesvantagens].forEach(el => {
                 el.style.height = 'auto';
                 el.style.height = (el.scrollHeight + 2) + 'px';
@@ -4100,27 +4089,21 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
 
-        // -------------------------------------------------------------
-        // CONSTRUTOR (Caixas -> Texto)
-        // -------------------------------------------------------------
 
-        // Modifica o texto em tempo real (Nome, Modelo e Tipo)
         inputNomeVazia.addEventListener('input', function() {
-            this.value = this.value.replace(/\s/g, ''); // Impede que o usuário dê espaços no nome
+            this.value = this.value.replace(/\s/g, '');
             atualizarFichaVazia();
         });
         inputModeloVazia.addEventListener('input', atualizarFichaVazia);
         selectTipoVazia.addEventListener('change', atualizarFichaVazia);
         selectTreinosVazia.addEventListener('change', atualizarFichaVazia);
 
-        // Impede a quebra de linha ("Enter") na descrição
         inputDescVazia.addEventListener('keydown', function(e) {
             if (e.key === 'Enter') {
                 e.preventDefault();
             }
         });
 
-        // Expansão automática da descrição e atualização (removendo qualquer quebra de linha colada)
         inputDescVazia.addEventListener('input', function() {
             this.value = this.value.replace(/[\r\n]+/g, '');
             this.style.height = 'auto';
@@ -4128,7 +4111,6 @@ document.addEventListener('DOMContentLoaded', () => {
             atualizarFichaVazia();
         });
 
-        // Expansão automática para Vantagens e Desvantagens
         [inputVantagens, inputDesvantagens].forEach(el => {
             el.addEventListener('input', function() {
                 this.style.height = 'auto';
@@ -4137,21 +4119,19 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
 
-        // Função para formatar os atributos e limitar a 10.000 (Bloqueando Letras)
         function formatarEAtualizarAtributo(e) {
-            let val = e.target.value.replace(/\D/g, ''); // Remove tudo que não for número natural
+            let val = e.target.value.replace(/\D/g, '');
             if (val !== '') {
                 let num = parseInt(val, 10);
                 if (num > 10000) num = 10000;
                 e.target.value = num.toLocaleString('pt-BR');
             } else {
-                e.target.value = ''; // Limpa a caixa se o usuário tentar digitar letras com ela vazia
+                e.target.value = '';
             }
             atualizarFichaVazia();
         }
 
-        // Função para a Porcentagem de Resistência e Bônus Adicionais
-        [valResistencia, valDanoAdic, valVelAdic].forEach(inp => {
+        [valResistencia, valDanoAdic, valCelAdic].forEach(inp => {
             inp.addEventListener('input', function(e) {
                 let val = e.target.value.replace(/\D/g, '');
                 e.target.value = val;
@@ -4160,22 +4140,20 @@ document.addEventListener('DOMContentLoaded', () => {
             inp.addEventListener('blur', blurAtributo);
         });
 
-        // Função para formatar Multiplicador de Alcance
         valMultAlcance.addEventListener('input', function(e) {
-            let val = e.target.value.replace(/[^0-9,\.]/g, ''); // Aceita números, vírgula e ponto
-            val = val.replace(/\./g, ','); // Troca ponto por vírgula
+            let val = e.target.value.replace(/[^0-9,\.]/g, '');
+            val = val.replace(/\./g, ',');
             let parts = val.split(',');
             if (parts.length > 2) {
                 val = parts[0] + ',' + parts.slice(1).join('');
             }
             if (parts.length === 2 && parts[1].length > 1) {
-                val = parts[0] + ',' + parts[1].substring(0, 1); // Limita a 1 casa decimal
+                val = parts[0] + ',' + parts[1].substring(0, 1);
             }
             e.target.value = val;
             atualizarFichaVazia();
         });
 
-        // Corrige se apagar tudo deixando as caixas vazias ou limpa o zero desnecessário
         function blurAtributo(e) {
             if (e.target.value === '') e.target.value = '0';
             atualizarFichaVazia();
@@ -4183,15 +4161,14 @@ document.addEventListener('DOMContentLoaded', () => {
         function blurMultAlcance(e) {
             let val = e.target.value;
             if (val === '' || val === ',') val = '1';
-            if (val.endsWith(',')) val = val.slice(0, -1); // Tira vírgula sozinha no final
-            if (val.endsWith(',0')) val = val.split(',')[0]; // Tira ,0 e deixa natural
+            if (val.endsWith(',')) val = val.slice(0, -1);
+            if (val.endsWith(',0')) val = val.split(',')[0];
             e.target.value = val;
             atualizarFichaVazia();
         }
 
-        // Ouvintes dos atributos (Checkboxes e Caixas de Texto)
-        [chkAlcance, chkPotencia, chkVelocidade, chkDurabilidade].forEach(chk => chk.addEventListener('change', atualizarFichaVazia));
-        [valAlcance, valPotencia, valVelocidade, valDurabilidade].forEach(inp => {
+        [chkAlcance, chkPotencia, chkCeleridade, chkDurabilidade].forEach(chk => chk.addEventListener('change', atualizarFichaVazia));
+        [valAlcance, valPotencia, valCeleridade, valDurabilidade].forEach(inp => {
             inp.addEventListener('input', formatarEAtualizarAtributo);
             inp.addEventListener('blur', blurAtributo);
         });
@@ -4202,7 +4179,6 @@ document.addEventListener('DOMContentLoaded', () => {
             if (isParsing) return;
             isGenerating = true;
 
-            // Tratamento do Tipo e Visibilidade da caixa "Modelo"
             let tipoVal = selectTipoVazia.value || "";
             if (tipoVal.includes('Zoan')) {
                 containerModeloVazia.style.display = '';
@@ -4210,15 +4186,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 containerModeloVazia.style.display = 'none';
             }
 
-            // Oculta/Mostra os campos de preenchimento baseados na seleção dos atributos base
             valResistencia.parentElement.style.display = chkPotencia.checked ? '' : 'none';
             valDanoAdic.parentElement.style.display = chkPotencia.checked ? '' : 'none';
-            valVelAdic.parentElement.style.display = chkVelocidade.checked ? '' : 'none';
+            valCelAdic.parentElement.style.display = chkCeleridade.checked ? '' : 'none';
             valMultAlcance.parentElement.style.display = chkAlcance.checked ? '' : 'none';
 
             let fichaOriginal = window.fichasAkuma['Ficha Vazia'];
 
-            // Tratamento do Nome
             let inputVal = inputNomeVazia.value.trim().split(' ')[0]; 
             let palavra = "XXXX";
 
@@ -4226,7 +4200,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 palavra = inputVal.charAt(0).toUpperCase() + inputVal.slice(1).toLowerCase();
             }
 
-            // Construção do nome final com a inclusão do "Modelo" (caso seja Zoan)
             let nomeFinal = `${palavra} ${palavra} no Mi`;
             if (tipoVal.includes('Zoan')) {
                 let modeloVal = inputModeloVazia.value.trim();
@@ -4236,26 +4209,20 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             }
 
-            // Tratamento da Descrição
             let descVal = inputDescVazia.value.trim();
             if (descVal.length > 0) {
-                // Força um único parágrafo substituindo quebras de linha por espaço
                 descVal = descVal.replace(/[\r\n]+/g, ' ');
-                // Deixa a primeira letra maiúscula
                 descVal = descVal.charAt(0).toUpperCase() + descVal.slice(1);
-                // Verifica a pontuação final (adiciona ponto se não terminar em . ! ou ?)
                 if (!/[.!?]$/.test(descVal)) {
                     descVal += '.';
                 }
             }
 
-            // Tratamento de Vantagens e Desvantagens (com formatação por quebra de linha e pontuação)
             let vantagensLines = inputVantagens.value.split('\n').map(l => l.trim()).filter(l => l.length > 0);
             let vantagensText = "";
             if (vantagensLines.length > 0) {
                 vantagensText = vantagensLines.map((l, index) => {
                     let capLine = l.charAt(0).toUpperCase() + l.slice(1);
-                    // Remove pontuações repetidas no final
                     capLine = capLine.replace(/[.;]+$/, '');
 
                     if (index === vantagensLines.length - 1) {
@@ -4277,64 +4244,60 @@ document.addEventListener('DOMContentLoaded', () => {
                     return `> : ᓩ ${capLine};`;
                 }).join('\n');
 
-                // Acrescenta a desvantagem padrão obrigatoriamente no final
                 desvText += '\n> : ᓩ Fraquezas padrão de Akuma no Mi.';
             } else {
                 desvText = "> : ᓩ Fraquezas padrão de Akuma no Mi.";
             }
 
-            // --- Cálculos de Atributos e Controle ---
             let numAlcance = parseInt(valAlcance.value.replace(/\D/g, '') || '0', 10);
             let numPotencia = parseInt(valPotencia.value.replace(/\D/g, '') || '0', 10);
-            let numVelocidade = parseInt(valVelocidade.value.replace(/\D/g, '') || '0', 10);
+            let numCeleridade = parseInt(valCeleridade.value.replace(/\D/g, '') || '0', 10);
             let numDurabilidade = parseInt(valDurabilidade.value.replace(/\D/g, '') || '0', 10);
 
             let boxesAtivas = 0;
             let somaTotal = 0;
-            let blocoAtributos = "";
+            let linhasAtributos = [];
 
             if (chkAlcance.checked) {
                 boxesAtivas++;
                 somaTotal += numAlcance;
-                blocoAtributos += `> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: ${numAlcance.toLocaleString('pt-BR')}\n`;
+                linhasAtributos.push(`: ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: ${monoNumero(numAlcance.toLocaleString('pt-BR'))}`);
             }
-            if (chkPotencia.checked) {
+            if (chkCeleridade.checked) {
                 boxesAtivas++;
-                somaTotal += numPotencia;
-                blocoAtributos += `> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: ${numPotencia.toLocaleString('pt-BR')}\n`;
-            }
-            if (chkVelocidade.checked) {
-                boxesAtivas++;
-                somaTotal += numVelocidade;
-                blocoAtributos += `> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: ${numVelocidade.toLocaleString('pt-BR')}\n`;
+                somaTotal += numCeleridade;
+                linhasAtributos.push(`: ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: ${monoNumero(numCeleridade.toLocaleString('pt-BR'))}`);
             }
             if (chkDurabilidade.checked) {
                 boxesAtivas++;
                 somaTotal += numDurabilidade;
-                blocoAtributos += `> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: ${numDurabilidade.toLocaleString('pt-BR')}\n`;
+                linhasAtributos.push(`: ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: ${monoNumero(numDurabilidade.toLocaleString('pt-BR'))}`);
+            }
+            if (chkPotencia.checked) {
+                boxesAtivas++;
+                somaTotal += numPotencia;
+                linhasAtributos.push(`: ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: ${monoNumero(numPotencia.toLocaleString('pt-BR'))}`);
             }
 
             let maxPossivel = boxesAtivas * 10000;
             let porcentagemControle = maxPossivel > 0 ? (somaTotal / maxPossivel) * 100 : 0;
 
-            // Formatando o Controle
             let controleFormatado = "";
             if (porcentagemControle % 1 === 0) {
-                controleFormatado = porcentagemControle.toString(); // É natural, sem casas decimais
+                controleFormatado = porcentagemControle.toString();
             } else {
-                controleFormatado = porcentagemControle.toFixed(2).replace('.', ','); // Não é natural, 2 casas e vírgula
+                controleFormatado = porcentagemControle.toFixed(2).replace('.', ',');
             }
 
-            let blocoFinal = `> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: ${somaTotal.toLocaleString('pt-BR')}\n` + blocoAtributos + `> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: ${controleFormatado}%`;
+            linhasAtributos.push(`*: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: ${monoNumero(controleFormatado)}%*`);
+            let blocoFinal = `> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: ${monoNumero(somaTotal.toLocaleString('pt-BR'))}\n` + linhasAtributos.map((linha, i) => ' '.repeat((i + 1) * 2) + linha).join('\n');
 
-            // Preparando a substituição dos campos
             let strResistencia = valResistencia.value || "0";
             let strDanoAdic = valDanoAdic.value || "0";
-            let strVelAdic = valVelAdic.value || "0";
+            let strCelAdic = valCelAdic.value || "0";
             let strMultAlcance = valMultAlcance.value || "1";
             let strTreinos = selectTreinosVazia.value || "X";
 
-            // Corrige se estiver terminando em \`,0\` para preview em tempo real e não só no blur
             if (strMultAlcance.endsWith(',0')) {
                 strMultAlcance = strMultAlcance.split(',')[0];
             } else if (strMultAlcance.endsWith(',')) {
@@ -4342,56 +4305,47 @@ document.addEventListener('DOMContentLoaded', () => {
             }
             if (strMultAlcance === '') strMultAlcance = '1';
 
-            // Substituições na Ficha
             let fichaAtualizada = fichaOriginal.replace('XXXX XXXX no Mi', nomeFinal);
             fichaAtualizada = fichaAtualizada.replace(': ᐕ 𝚃𝚒𝚙𝚘:\n> : ᓩ ', `: ᐕ 𝚃𝚒𝚙𝚘:\n> : ᓩ ${tipoVal}`);
             fichaAtualizada = fichaAtualizada.replace(': ᐕ 𝙳𝚎𝚜𝚌𝚛𝚒𝚌̧𝚊̃𝚘:\n> : ᓩ ', `: ᐕ 𝙳𝚎𝚜𝚌𝚛𝚒𝚌̧𝚊̃𝚘:\n> : ᓩ ${descVal}`);
 
-            // Substitui o bloco de atributos
-            let blocoOriginalAtributos = `> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 500\n> : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 0\n> : ᓩ 𝙿𝚘𝚝𝚎̂𝚗𝚌𝚒𝚊: 0\n> : ᓩ 𝚅𝚎𝚕𝚘𝚌𝚒𝚍𝚊𝚍𝚎: 0\n> : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 500\n> : ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 1,25%`;
+            let blocoOriginalAtributos = `> : ᐕ 𝙰𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚜: 𝟻𝟶𝟶\n  : ᓩ 𝙰𝚕𝚌𝚊𝚗𝚌𝚎: 𝟶\n    : ᓩ 𝙲𝚎𝚕𝚎𝚛𝚒𝚍𝚊𝚍𝚎: 𝟶\n      : ᓩ 𝙳𝚞𝚛𝚊𝚋𝚒𝚕𝚒𝚍𝚊𝚍𝚎: 𝟻𝟶𝟶\n        : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶\n          *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*`;
             fichaAtualizada = fichaAtualizada.replace(blocoOriginalAtributos, blocoFinal);
 
-            // Substitui ou remove as linhas dependentes da Potência (Atualizado para o novo template)
             if (chkPotencia.checked) {
                 if (tipoVal.includes('Zoan')) {
                     let resNum = parseInt(strResistencia, 10) || 0;
-                    let resHibrida = Math.floor(resNum / 2); // Metade arredondada para baixo
-                    let strZoanRes = `: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%\n> — Forma Híbrida: ${resHibrida}%\n> — Forma Completa: ${resNum}%`;
-                    fichaAtualizada = fichaAtualizada.replace(': ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%', strZoanRes);
+                    let resHibrida = Math.floor(resNum / 2);
+                    let strZoanRes = `: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%\n> — Forma Híbrida: ${resHibrida}%\n> — Forma Completa: ${resNum}%`;
+                    fichaAtualizada = fichaAtualizada.replace(': ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%', strZoanRes);
                 } else {
-                    fichaAtualizada = fichaAtualizada.replace(': ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%', `: ᓩ Porcentagem de Resistência: (Controle% da Potência)+${strResistencia}%`);
+                    fichaAtualizada = fichaAtualizada.replace(': ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%', `: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+${strResistencia}%`);
                 }
-                fichaAtualizada = fichaAtualizada.replace(': ᓩ Dano Adicional: (Controle% da Potência)+0%', `: ᓩ Dano Adicional: (Controle% da Potência)+${strDanoAdic}%`);
+                fichaAtualizada = fichaAtualizada.replace(': ᓩ Dano Adicional: (Controle% da Potencialidade)+0%', `: ᓩ Dano Adicional: (Controle% da Potencialidade)+${strDanoAdic}%`);
             } else {
-                // Ao desmarcar, a quebra de linha (\n) é removida para que não fique um buraco na ficha
-                fichaAtualizada = fichaAtualizada.replace('\n: ᓩ Porcentagem de Resistência: (Controle% da Potência)+0%', '');
-                fichaAtualizada = fichaAtualizada.replace('\n: ᓩ Dano Adicional: (Controle% da Potência)+0%', '');
+                fichaAtualizada = fichaAtualizada.replace('\n: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+0%', '');
+                fichaAtualizada = fichaAtualizada.replace('\n: ᓩ Dano Adicional: (Controle% da Potencialidade)+0%', '');
             }
 
-            // Substitui ou remove a linha dependente da Velocidade
-            if (chkVelocidade.checked) {
-                fichaAtualizada = fichaAtualizada.replace(': ᓩ Velocidade Adicional: (Controle% da Velocidade)+0%', `: ᓩ Velocidade Adicional: (Controle% da Velocidade)+${strVelAdic}%`);
+            if (chkCeleridade.checked) {
+                fichaAtualizada = fichaAtualizada.replace(': ᓩ Velocidade Adicional: (Controle% da Celeridade)+0%', `: ᓩ Velocidade Adicional: (Controle% da Celeridade)+${strCelAdic}%`);
             } else {
-                fichaAtualizada = fichaAtualizada.replace('\n: ᓩ Velocidade Adicional: (Controle% da Velocidade)+0%', '');
+                fichaAtualizada = fichaAtualizada.replace('\n: ᓩ Velocidade Adicional: (Controle% da Celeridade)+0%', '');
             }
 
-            // Substitui ou remove a linha dependente do Alcance
             if (chkAlcance.checked) {
                 fichaAtualizada = fichaAtualizada.replace(': ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1', `: ᓩ Multiplicador de Alcance: Alcance ÷ 20 × ${strMultAlcance}`);
             } else {
                 fichaAtualizada = fichaAtualizada.replace('\n: ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1', '');
             }
 
-            // Substitui Vantagens e Desvantagens
             fichaAtualizada = fichaAtualizada.replace(': ᐕ 𝚅𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:\n> : ᓩ ', `: ᐕ 𝚅𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:\n${vantagensText}`);
             fichaAtualizada = fichaAtualizada.replace(': ᐕ 𝙳𝚎𝚜𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:\n> : ᓩ Fraquezas padrão de Akuma no Mi.', `: ᐕ 𝙳𝚎𝚜𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚗𝚜:\n${desvText}`);
 
-            // Substitui "Treinos Necessários" ajustando a palavra treino/treinos
             let palavraTreino = (strTreinos === "1") ? "treino" : "treinos";
             fichaAtualizada = fichaAtualizada.replace(': ᐕ 𝚃𝚎́𝚌𝚗𝚒𝚌𝚊𝚜:\n> : ᓩ X treinos para dominar cada técnica.', `: ᐕ 𝚃𝚎́𝚌𝚗𝚒𝚌𝚊𝚜:\n> : ᓩ ${strTreinos} ${palavraTreino} para dominar cada técnica.`);
 
-            // Se todas as linhas extras (Alcance/Dano/Velocidade/Resistência) foram removidas, sobrava uma linha em branco a mais
-            fichaAtualizada = fichaAtualizada.replace(/(𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: [^\n]*%)\n{3,}/, '$1\n\n');
+            fichaAtualizada = fichaAtualizada.replace(/(𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: [^\n]*%\*)\n{3,}/, '$1\n\n');
 
             displayFichaAkuma.textContent = fichaAtualizada;
 
@@ -4400,12 +4354,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 });
 
-// =============================================================================
-// AKUMA NO MI: donos nas páginas, ficha e sorteador da Área Restrita
-// (a lógica fica aqui; os DADOS - preços e donos - ficam no fim deste arquivo)
-// =============================================================================
 
-// Mostra o dono de cada Fruta na página akuma-no-mi.html (e liga o filtro de Frutas)
 function exibirDonosAkuma() {
     if (!window.location.pathname.includes('akuma-no-mi.html') && !window.location.pathname.endsWith('akuma-no-mi.html')) return;
 
@@ -4480,14 +4429,12 @@ function exibirDonosAkuma() {
     }
 }
 
-// Os dados (donos) são definidos no fim do arquivo, por isso a chamada fica na fila.
 if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', exibirDonosAkuma);
 } else {
     setTimeout(exibirDonosAkuma, 0);
 }
 
-// Ficha de cada Akuma no Mi e Sorteador de Frutas (Área Restrita)
 document.addEventListener('DOMContentLoaded', () => {
     if (!window.location.pathname.includes('area-restrita')) return;
     if (!document.getElementById('btn-sortear-akuma')) return;
@@ -4738,7 +4685,7 @@ document.addEventListener('DOMContentLoaded', () => {
             textoFinal += `${index + 1}. *${nomeBase} - ฿${f.valor.toLocaleString('pt-BR')}*\n`;
         });
 
-        textoFinal += "\nAqui está o link que lhes permite verificar qual é a cada uma das Frutas: https://herikliz.github.io/New-Seas-RPG/akuma-no-mi.html";
+        textoFinal += "\nAqui está o link que lhes permite verificar o que é cada uma das Frutas: https://herikliz.github.io/New-Seas-RPG/akuma-no-mi.html";
 
         preResultado.textContent = textoFinal;
         preResultado.style.color = "var(--text-color)";

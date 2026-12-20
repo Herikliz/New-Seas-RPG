@@ -10,25 +10,22 @@
 <body>
     <button id="theme-toggle" class="theme-toggle-btn">🎨</button>
     <div id="sidebar-container"></div>
-    <div style="position: fixed; bottom: 80px; right: 20px; z-index: 9999;">
-        <button id="toggle-all-btn" class="copy-btn" style="box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);">Retrair Tudo</button>
-    </div>
 
     <main class="main-content">
         <div class="content-wrapper">
             <section class="content-section text-center">
-                <h1 class="title-quantico" style="font-size: 42px; color: var(--accent-color);">TRABALHOS</h1>
+                <h1 class="title-quantico sx105">TRABALHOS</h1>
             </section>
 
             <section class="content-section intro-text">
-                <p style="margin-bottom: 15px; text-align: center; font-size: 1.1em; line-height: 1.6;">Você tem direito a fazer um único trabalho na semana. Cada trabalho deve seguir a quantidade fixa de caracteres. Quando for fazer um trabalho, especifique o tipo e a profissão.</p>
-                <p style="margin-bottom: 15px; text-align: center; font-size: 1.1em; line-height: 1.6; font-weight: bold; color: var(--accent-color);">São permitidos no máximo 4 trabalhos no mês, sem repetir o mesmo tipo.</p>
+                <p class="sx518">Você tem direito a fazer um único trabalho na semana. Cada trabalho deve seguir a quantidade fixa de caracteres. Quando for fazer um trabalho, especifique o tipo e a profissão.</p>
+                <p class="sx519">São permitidos no máximo 4 trabalhos no mês, sem repetir o mesmo tipo.</p>
                 
-                <div style="background-color: rgba(0,0,0,0.05); border-left: 4px solid var(--accent-color); padding: 15px; border-radius: 4px; margin-top: 20px; margin-bottom: 20px;">
-                    <p style="line-height: 1.6;"><strong>Exemplo:</strong> No início do mês, você fez um Trabalho Tipo 1; isso obviamente significa que, nesse mês, você já tem um Trabalho Tipo 1 feito, então se você for fazer outro trabalho na próxima semana, deverá ser um Trabalho Tipo 2, Trabalho Tipo 3 ou Trabalho Tipo 4, pois não poderá mais repetir um Trabalho Tipo 1 nesse mês.</p>
+                <div class="sx520">
+                    <p class="sx307"><strong>Exemplo:</strong> No início do mês, você fez um Trabalho Tipo 1; isso obviamente significa que, nesse mês, você já tem um Trabalho Tipo 1 feito, então se você for fazer outro trabalho na próxima semana, deverá ser um Trabalho Tipo 2, Trabalho Tipo 3 ou Trabalho Tipo 4, pois não poderá mais repetir um Trabalho Tipo 1 nesse mês.</p>
                 </div>
 
-                <p style="margin-bottom: 15px; text-align: center; font-size: 1.1em; line-height: 1.6; color: var(--accent-color);"><strong>Atenção:</strong> As descrições listadas abaixo em cada classe são apenas <strong>exemplos</strong> de como conduzir a narrativa. Sinta-se livre para criar situações diferentes, desde que respeitem a essência, a dificuldade, a escala de cada Tipo e os requisitos da sua profissão.</p>
+                <p class="sx521"><strong>Atenção:</strong> As descrições listadas abaixo em cada classe são apenas <strong>exemplos</strong> de como conduzir a narrativa. Sinta-se livre para criar situações diferentes, desde que respeitem a essência, a dificuldade, a escala de cada Tipo e os requisitos da sua profissão.</p>
             </section>
 
             <section class="content-section">
@@ -38,21 +35,21 @@
                     <div class="input-group">
                         <label>Tipos já feitos este mês</label>
                         <div class="checkbox-group">
-                            <label><input type="checkbox" class="tipo-feito" value="1" onchange="verificarTrabalho()" style="width: auto; height: auto; padding: 0;"> Tipo 1</label>
-                            <label><input type="checkbox" class="tipo-feito" value="2" onchange="verificarTrabalho()" style="width: auto; height: auto; padding: 0;"> Tipo 2</label>
-                            <label><input type="checkbox" class="tipo-feito" value="3" onchange="verificarTrabalho()" style="width: auto; height: auto; padding: 0;"> Tipo 3</label>
-                            <label><input type="checkbox" class="tipo-feito" value="4" onchange="verificarTrabalho()" style="width: auto; height: auto; padding: 0;"> Tipo 4</label>
+                            <label><input type="checkbox" class="tipo-feito sx32" value="1"> Tipo 1</label>
+                            <label><input type="checkbox" class="tipo-feito sx32" value="2"> Tipo 2</label>
+                            <label><input type="checkbox" class="tipo-feito sx32" value="3"> Tipo 3</label>
+                            <label><input type="checkbox" class="tipo-feito sx32" value="4"> Tipo 4</label>
                         </div>
                     </div>
                     
                     <div class="input-group">
                         <label>Pontuação Atual</label>
-                        <input type="text" id="pontos-atuais" placeholder="0" oninput="formatarEVerificar(this)">
+                        <input type="text" id="pontos-atuais" placeholder="0">
                     </div>
                     
                     <div class="input-group">
                         <label>Tipo Desejado</label>
-                        <select id="tipo-desejado" onchange="verificarTrabalho()">
+                        <select id="tipo-desejado">
                             <option value="1">Trabalho Tipo 1 (10.000 pontos)</option>
                             <option value="2">Trabalho Tipo 2 (15.000 pontos)</option>
                             <option value="3">Trabalho Tipo 3 (25.000 pontos)</option>
@@ -67,22 +64,22 @@
                     <div class="verificador-title">Escritor de Cenas</div>
                     
                     <div class="input-group">
-                        <textarea id="info-sceneText" placeholder="Escreva sua narrativa aqui para realizar a contagem de caracteres..." style="min-height: 200px;" disabled></textarea>
+                        <textarea id="info-sceneText" placeholder="Escreva sua narrativa aqui para realizar a contagem de caracteres..." class="sx346" disabled></textarea>
                     </div>
                     
                     <div class="stats-bar">
-                        <span style="color: var(--text-color);"><span class="scene-paras">0</span> Parágrafos</span>
-                        <span style="display: flex; align-items: center; gap: 5px;">Caracteres: <span class="scene-chars" style="font-size: 20px; color: var(--accent-color);">0</span> <span class="scene-status" style="font-size: 14px;"></span></span>
+                        <span class="sx392"><span class="scene-paras">0</span> Parágrafos</span>
+                        <span class="sx339">Caracteres: <span class="scene-chars sx340">0</span> <span class="scene-status sx193"></span></span>
                     </div>
                     
                     <button class="btn-copiar-contador">Copiar Texto</button>
                 </div>
             </section>
 
-            <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
+            <hr class="sx44">
 
             <section class="content-section">
-                <h2 class="highlight-text toggle-title rank-title" style="font-size: 26px; text-align: center; color: #8B4513;">Arqueólogo <span class="toggle-icon">▼</span></h2>
+                <h2 class="highlight-text toggle-title rank-title sx522">Arqueólogo <span class="toggle-icon">▼</span></h2>
                 <div class="toggle-content rank-box">
                     <div class="job-type-container">
                         <h3>Tipo 1</h3>
@@ -116,7 +113,7 @@
             </section>
 
             <section class="content-section">
-                <h2 class="highlight-text toggle-title rank-title" style="font-size: 26px; text-align: center; color: #FF00FF;">Artista <span class="toggle-icon">▼</span></h2>
+                <h2 class="highlight-text toggle-title rank-title sx523">Artista <span class="toggle-icon">▼</span></h2>
                 <div class="toggle-content rank-box">
                     <div class="job-type-container">
                         <h3>Tipo 1</h3>
@@ -150,7 +147,7 @@
             </section>
 
             <section class="content-section">
-                <h2 class="highlight-text toggle-title rank-title" style="font-size: 26px; text-align: center; color: #FF5F15;">Atirador <span class="toggle-icon">▼</span></h2>
+                <h2 class="highlight-text toggle-title rank-title sx524">Atirador <span class="toggle-icon">▼</span></h2>
                 <div class="toggle-content rank-box">
                     <div class="job-type-container">
                         <h3>Tipo 1</h3>
@@ -184,7 +181,7 @@
             </section>
 
             <section class="content-section">
-                <h2 class="highlight-text toggle-title rank-title" style="font-size: 26px; text-align: center; color: #FFBF00;">Carpinteiro <span class="toggle-icon">▼</span></h2>
+                <h2 class="highlight-text toggle-title rank-title sx525">Carpinteiro <span class="toggle-icon">▼</span></h2>
                 <div class="toggle-content rank-box">
                     <div class="job-type-container">
                         <h3>Tipo 1</h3>
@@ -218,7 +215,7 @@
             </section>
 
             <section class="content-section">
-                <h2 class="highlight-text toggle-title rank-title" style="font-size: 26px; text-align: center; color: #00BFFF;">Cientista <span class="toggle-icon">▼</span></h2>
+                <h2 class="highlight-text toggle-title rank-title sx526">Cientista <span class="toggle-icon">▼</span></h2>
                 <div class="toggle-content rank-box">
                     <div class="job-type-container">
                         <h3>Tipo 1</h3>
@@ -252,7 +249,7 @@
             </section>
 
             <section class="content-section">
-                <h2 class="highlight-text toggle-title rank-title" style="font-size: 26px; text-align: center; color: #FF0000;">Combatente <span class="toggle-icon">▼</span></h2>
+                <h2 class="highlight-text toggle-title rank-title sx527">Combatente <span class="toggle-icon">▼</span></h2>
                 <div class="toggle-content rank-box">
                     <div class="job-type-container">
                         <h3>Tipo 1</h3>
@@ -286,7 +283,7 @@
             </section>
 
             <section class="content-section">
-                <h2 class="highlight-text toggle-title rank-title" style="font-size: 26px; text-align: center; color: #FF7034;">Cozinheiro <span class="toggle-icon">▼</span></h2>
+                <h2 class="highlight-text toggle-title rank-title sx528">Cozinheiro <span class="toggle-icon">▼</span></h2>
                 <div class="toggle-content rank-box">
                     <div class="job-type-container">
                         <h3>Tipo 1</h3>
@@ -320,7 +317,7 @@
             </section>
 
             <section class="content-section">
-                <h2 class="highlight-text toggle-title rank-title" style="font-size: 26px; text-align: center; color: #B87333;">Ferreiro <span class="toggle-icon">▼</span></h2>
+                <h2 class="highlight-text toggle-title rank-title sx529">Ferreiro <span class="toggle-icon">▼</span></h2>
                 <div class="toggle-content rank-box">
                     <div class="job-type-container">
                         <h3>Tipo 1</h3>
@@ -354,7 +351,7 @@
             </section>
 
             <section class="content-section">
-                <h2 class="highlight-text toggle-title rank-title" style="font-size: 26px; text-align: center; color: #ADFF2F;">Inventor <span class="toggle-icon">▼</span></h2>
+                <h2 class="highlight-text toggle-title rank-title sx530">Inventor <span class="toggle-icon">▼</span></h2>
                 <div class="toggle-content rank-box">
                     <div class="job-type-container">
                         <h3>Tipo 1</h3>
@@ -388,7 +385,7 @@
             </section>
 
             <section class="content-section">
-                <h2 class="highlight-text toggle-title rank-title" style="font-size: 26px; text-align: center; color: #50C878;">Médico <span class="toggle-icon">▼</span></h2>
+                <h2 class="highlight-text toggle-title rank-title sx531">Médico <span class="toggle-icon">▼</span></h2>
                 <div class="toggle-content rank-box">
                     <div class="job-type-container">
                         <h3>Tipo 1</h3>
@@ -422,7 +419,7 @@
             </section>
 
             <section class="content-section">
-                <h2 class="highlight-text toggle-title rank-title" style="font-size: 26px; text-align: center; color: #1E90FF;">Músico <span class="toggle-icon">▼</span></h2>
+                <h2 class="highlight-text toggle-title rank-title sx532">Músico <span class="toggle-icon">▼</span></h2>
                 <div class="toggle-content rank-box">
                     <div class="job-type-container">
                         <h3>Tipo 1</h3>
@@ -456,7 +453,7 @@
             </section>
 
             <section class="content-section">
-                <h2 class="highlight-text toggle-title rank-title" style="font-size: 26px; text-align: center; color: #0066CC;">Navegador <span class="toggle-icon">▼</span></h2>
+                <h2 class="highlight-text toggle-title rank-title sx533">Navegador <span class="toggle-icon">▼</span></h2>
                 <div class="toggle-content rank-box">
                     <div class="job-type-container">
                         <h3>Tipo 1</h3>

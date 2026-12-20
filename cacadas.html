@@ -6,86 +6,20 @@
     <title>Caçadas - New Seas OP</title>
     <link href="https://fonts.googleapis.com/css?family=Quantico:700|Comfortaa:400,700|Verdana&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/style.css">
-    <style>
-        .rules-table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 20px 0;
-            font-family: 'Comfortaa', sans-serif;
-        }
-        .rules-table th, .rules-table td {
-            border: 1px solid var(--sidebar-border);
-            padding: 12px;
-            text-align: center;
-        }
-        .rules-table th {
-            background-color: var(--sidebar-bg);
-            color: var(--accent-color);
-            font-family: 'Quantico', sans-serif;
-        }
-        .sea-title {
-            font-family: 'Quantico', sans-serif;
-            font-size: 26px;
-            color: var(--accent-color);
-            text-align: center;
-            margin: 40px 0 20px 0;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            padding-bottom: 10px;
-        }
-        .bounty-grid {
-            display: flex !important;
-            flex-wrap: wrap;
-            gap: 30px;
-            padding: 20px 0;
-            justify-content: center;
-            max-width: 1200px;
-            margin: 0 auto 50px auto;
-        }
-        .bounty-grid .bounty-card {
-            width: 350px !important;
-            max-width: 100%;
-        }
-        .bounty-location {
-            font-family: 'Comfortaa', sans-serif;
-            font-size: 14px;
-            margin-top: 12px;
-            opacity: 0.9;
-            background-color: rgba(128, 128, 128, 0.05);
-            background-image: repeating-linear-gradient(45deg, transparent, transparent 5px, rgba(128, 128, 128, 0.05) 5px, rgba(128, 128, 128, 0.05) 10px);
-            border: 1px dashed var(--sidebar-border);
-            border-radius: 6px;
-            padding: 6px 12px;
-            display: inline-block;
-        }
-        @media (max-width: 992px) {
-            .bounty-grid {
-                grid-template-columns: repeat(2, 1fr) !important;
-                gap: 20px;
-            }
-            .bounty-grid .bounty-card {
-                grid-column: auto !important;
-            }
-        }
-        @media (max-width: 768px) {
-            .bounty-grid {
-                grid-template-columns: 1fr !important;
-            }
-        }
-    </style>
 </head>
-<body>
+<body class="pg-cacadas">
     <button id="theme-toggle" class="theme-toggle-btn">🎨</button>
     <div id="sidebar-container"></div>
 
-    <div style="position: fixed; bottom: 80px; right: 20px; z-index: 9999;">
-        <button id="toggle-all-btn" class="copy-btn" style="box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);">Retrair Tudo</button>
-    </div>
 
     <main class="main-content">
         <div class="content-wrapper">
             <section class="content-section text-center">
                 <h1 class="title-quantico">CAÇADAS</h1>
+            </section>
+
+            <section class="content-section">
+                <div class="page-notice">Esta é a página de <strong>Caçadas</strong>. Aqui ficam as regras de caçada e os alvos procurados pela Marinha, separados por localização e com suas recompensas, que os jogadores podem caçar. Se você quer ver as recompensas que estão sobre a cabeça dos próprios jogadores, acesse a página <a href="procurados.html">Procurados</a>.</div>
             </section>
 
             <section class="content-section intro-text">
@@ -111,10 +45,10 @@
                     </tbody>
                 </table>
 
-                <p>Caçadas podem ser narradas por qualquer jogador. Vá no grupo <a href="https://chat.whatsapp.com/JLjPwHDuvPN9xzOwyKFnAZ" target="_blank" class="accent-link" style="text-decoration: underline;">Cɑçɑɗɑs & Dσɱiɳɑçσ̃es 📍</a> e peça por um narrador, já especificando quem você quer caçar; se alguém estiver disponível, responderá você no grupo e algum ADM colocará vocês dois num grupo separado para a Caçada.</p>
+                <p>Caçadas podem ser narradas por qualquer jogador. Vá no grupo <a href="https://chat.whatsapp.com/JLjPwHDuvPN9xzOwyKFnAZ" target="_blank" class="accent-link sx139">Cɑçɑɗɑs & Dσɱiɳɑçσ̃es 📍</a> e peça por um narrador, já especificando quem você quer caçar; se alguém estiver disponível, responderá você no grupo e algum ADM colocará vocês dois num grupo separado para a Caçada.</p>
                 <p>Após o término da Caçada, o jogador terá que esperar 7 dias para começar outra. Caso o jogador não tome um dano considerável, poderá caçar mais uma vez antes de ter que ficar 7 dias sem caçar.</p>
                 <p>Dominação e Caçada juntas são permitidas desde que você se garanta. Caso você vença o procurado enquanto está tentando dominar a ilha, não poderá abandonar a Dominação, senão perderá todo o prêmio da Caçada.</p>
-                <p>NPCs não têm lado muitas das vezes e podem ser desde ex-agentes até pessoas que assassinaram alguém. Não precisam ser necessariamente piratas, revolucionários, ex-marinheiros, ex-governistas, etc.</p>
+                <p>NPCs não têm lado muitas das vezes e podem ser desde ex-agentes até pessoas que assassinaram alguém. Não precisam ser necessariamente piratas, revolucionários, ex-marinheiros, ex-governistas e outros.</p>
                 <p>Conforme forem capturados ou mortos, novos NPCs irão aparecer e os capturados serão tirados da lista.</p>
                 <p>Qualquer jogador tem direito de invadir a Caçada de outro jogador se estiver presente na mesma ilha.</p>
             </section>
@@ -129,11 +63,11 @@
                     </select>
                 </div>
 
-                <div class="sea-title toggle-title" style="cursor: pointer;"><a href="east-blue.html">East Blue</a> <span class="toggle-icon">▼</span></div>
+                <div class="sea-title toggle-title sx226"><a href="east-blue.html">East Blue</a> <span class="toggle-icon">▼</span></div>
                 <div class="toggle-content">
                     <div class="bounty-grid" data-sea="east-blue">
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\East Blue\Cartaz 1.png" alt="Beth" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/East Blue/Cartaz 1.png" alt="Beth" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Beth</h3>
                             <p class="bounty-value">75.000.000</p>
@@ -141,7 +75,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\East Blue\Cartaz 2.png" alt="Bartolomeu Finch" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/East Blue/Cartaz 2.png" alt="Bartolomeu Finch" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Bartolomeu Finch</h3>
                             <p class="bounty-value">40.000.000</p>
@@ -149,7 +83,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\East Blue\Cartaz 3.png" alt="Silas Thorne" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/East Blue/Cartaz 3.png" alt="Silas Thorne" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Silas Thorne</h3>
                             <p class="bounty-value">50.000.000</p>
@@ -157,7 +91,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\East Blue\Cartaz 4.png" alt="Olivia, o Corvo" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/East Blue/Cartaz 4.png" alt="Olivia, o Corvo" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Olivia, o Corvo</h3>
                             <p class="bounty-value">45.000.000</p>
@@ -165,7 +99,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\East Blue\Cartaz 5.png" alt="Jeremy Bouva" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/East Blue/Cartaz 5.png" alt="Jeremy Bouva" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Jeremy Bouva</h3>
                             <p class="bounty-value">60.000.000</p>
@@ -175,12 +109,12 @@
                 </div>
                 </div>
 
-                <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
-                <div class="sea-title toggle-title" style="cursor: pointer;"><a href="south-blue.html">South Blue</a> <span class="toggle-icon">▼</span></div>
+                <hr class="sx44">
+                <div class="sea-title toggle-title sx226"><a href="south-blue.html">South Blue</a> <span class="toggle-icon">▼</span></div>
                 <div class="toggle-content">
                     <div class="bounty-grid" data-sea="south-blue">
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\South Blue\Cartaz 1.png" alt="Volpina" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/South Blue/Cartaz 1.png" alt="Volpina" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Volpina</h3>
                             <p class="bounty-value">50.000.000</p>
@@ -188,7 +122,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\South Blue\Cartaz 2.png" alt="Manon Chamack" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/South Blue/Cartaz 2.png" alt="Manon Chamack" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Manon Chamack</h3>
                             <p class="bounty-value">60.000.000</p>
@@ -196,7 +130,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\South Blue\Cartaz 3.png" alt="Ella e Etta" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/South Blue/Cartaz 3.png" alt="Ella e Etta" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Ella e Etta</h3>
                             <p class="bounty-value">65.000.000</p>
@@ -204,7 +138,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\South Blue\Cartaz 4.png" alt="Cupido Negro" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/South Blue/Cartaz 4.png" alt="Cupido Negro" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Cupido Negro</h3>
                             <p class="bounty-value">55.000.000</p>
@@ -212,7 +146,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\South Blue\Cartaz 5.png" alt="Scarabella" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/South Blue/Cartaz 5.png" alt="Scarabella" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Scarabella</h3>
                             <p class="bounty-value">45.000.000</p>
@@ -222,12 +156,12 @@
                 </div>
                 </div>
 
-                <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
-                <div class="sea-title toggle-title" style="cursor: pointer;"><a href="west-blue.html">West Blue</a> <span class="toggle-icon">▼</span></div>
+                <hr class="sx44">
+                <div class="sea-title toggle-title sx226"><a href="west-blue.html">West Blue</a> <span class="toggle-icon">▼</span></div>
                 <div class="toggle-content">
                     <div class="bounty-grid" data-sea="west-blue">
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\West Blue\Cartaz 1.png" alt="Cazador Szarr" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/West Blue/Cartaz 1.png" alt="Cazador Szarr" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Cazador Szarr</h3>
                             <p class="bounty-value">60.000.000</p>
@@ -235,7 +169,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\West Blue\Cartaz 2.png" alt="Enver Gortash" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/West Blue/Cartaz 2.png" alt="Enver Gortash" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Enver Gortash</h3>
                             <p class="bounty-value">45.000.000</p>
@@ -243,7 +177,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\West Blue\Cartaz 3.png" alt="Kagha" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/West Blue/Cartaz 3.png" alt="Kagha" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Kagha</h3>
                             <p class="bounty-value">50.000.000</p>
@@ -251,7 +185,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\West Blue\Cartaz 4.png" alt="Manto Negro" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/West Blue/Cartaz 4.png" alt="Manto Negro" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Manto Negro</h3>
                             <p class="bounty-value">55.000.000</p>
@@ -259,7 +193,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\West Blue\Cartaz 5.png" alt="Auntie Ethel" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/West Blue/Cartaz 5.png" alt="Auntie Ethel" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Auntie Ethel</h3>
                             <p class="bounty-value">85.000.000</p>
@@ -269,12 +203,12 @@
                 </div>
                 </div>
 
-                <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
-                <div class="sea-title toggle-title" style="cursor: pointer;"><a href="north-blue.html">North Blue</a> <span class="toggle-icon">▼</span></div>
+                <hr class="sx44">
+                <div class="sea-title toggle-title sx226"><a href="north-blue.html">North Blue</a> <span class="toggle-icon">▼</span></div>
                 <div class="toggle-content">
                     <div class="bounty-grid" data-sea="north-blue">
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\North Blue\Cartaz 1.png" alt="Sauron" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/North Blue/Cartaz 1.png" alt="Sauron" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Sauron</h3>
                             <p class="bounty-value">45.000.000</p>
@@ -282,7 +216,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\North Blue\Cartaz 2.png" alt="O Outro" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/North Blue/Cartaz 2.png" alt="O Outro" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">O Outro</h3>
                             <p class="bounty-value">70.000.000</p>
@@ -290,7 +224,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\North Blue\Cartaz 3.png" alt="Ossos Cruzados" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/North Blue/Cartaz 3.png" alt="Ossos Cruzados" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Ossos Cruzados</h3>
                             <p class="bounty-value">30.000.000</p>
@@ -298,7 +232,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\North Blue\Cartaz 4.png" alt="Cersei Lannister" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/North Blue/Cartaz 4.png" alt="Cersei Lannister" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Cersei Lannister</h3>
                             <p class="bounty-value">45.000.000</p>
@@ -306,7 +240,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\North Blue\Cartaz 5.png" alt="Hannibal Lecter" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/North Blue/Cartaz 5.png" alt="Hannibal Lecter" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Hannibal Lecter</h3>
                             <p class="bounty-value">70.000.000</p>
@@ -316,12 +250,12 @@
                 </div>
                 </div>
 
-                <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
-                <div class="sea-title toggle-title" style="cursor: pointer;"><a href="paraiso.html">Paraíso</a> <span class="toggle-icon">▼</span></div>
+                <hr class="sx44">
+                <div class="sea-title toggle-title sx226"><a href="paraiso.html">Paraíso</a> <span class="toggle-icon">▼</span></div>
                 <div class="toggle-content">
                     <div class="bounty-grid" data-sea="grand-line">
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Paraíso\Cartaz 1.png" alt="Long Feng" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Paraíso/Cartaz 1.png" alt="Long Feng" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Long Feng</h3>
                             <p class="bounty-value">350.000.000</p>
@@ -329,7 +263,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Paraíso\Cartaz 2.png" alt="Valdric, o Coveiro" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Paraíso/Cartaz 2.png" alt="Valdric, o Coveiro" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Valdric, o Coveiro</h3>
                             <p class="bounty-value">520.000.000</p>
@@ -337,7 +271,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Paraíso\Cartaz 3.png" alt="Makittuq" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Paraíso/Cartaz 3.png" alt="Makittuq" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Makittuq</h3>
                             <p class="bounty-value">450.000.000</p>
@@ -345,7 +279,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Paraíso\Cartaz 4.png" alt="Klaus" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Paraíso/Cartaz 4.png" alt="Klaus" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Klaus</h3>
                             <p class="bounty-value">300.000.000</p>
@@ -353,7 +287,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Paraíso\Cartaz 5.png" alt="O Colecionador" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Paraíso/Cartaz 5.png" alt="O Colecionador" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">O Colecionador</h3>
                             <p class="bounty-value">390.000.000</p>
@@ -363,12 +297,12 @@
                 </div>
                 </div>
 
-                <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
-                <div class="sea-title toggle-title" style="cursor: pointer;"><a href="novo-mundo.html">Novo Mundo</a> <span class="toggle-icon">▼</span></div>
+                <hr class="sx44">
+                <div class="sea-title toggle-title sx226"><a href="novo-mundo.html">Novo Mundo</a> <span class="toggle-icon">▼</span></div>
                 <div class="toggle-content">
                     <div class="bounty-grid" data-sea="novo-mundo">
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Novo Mundo\Cartaz 1.png" alt="Zephyrus, o Traidor" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Novo Mundo/Cartaz 1.png" alt="Zephyrus, o Traidor" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Zephyrus, o Traidor</h3>
                             <p class="bounty-value">750.000.000</p>
@@ -376,7 +310,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Novo Mundo\Cartaz 2.png" alt="Groal, o Magnífico" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Novo Mundo/Cartaz 2.png" alt="Groal, o Magnífico" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Groal, o Magnífico</h3>
                             <p class="bounty-value">1.200.000.000</p>
@@ -384,7 +318,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Novo Mundo\Cartaz 3.png" alt="Progenitora" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Novo Mundo/Cartaz 3.png" alt="Progenitora" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Progenitora</h3>
                             <p class="bounty-value">1.000.000.000</p>
@@ -392,7 +326,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Novo Mundo\Cartaz 4.png" alt="Ra's Al Ghul" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Novo Mundo/Cartaz 4.png" alt="Ra's Al Ghul" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Ra's Al Ghul</h3>
                             <p class="bounty-value">880.000.000</p>
@@ -400,7 +334,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Novo Mundo\Cartaz 5.png" alt="O Agouro" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Novo Mundo/Cartaz 5.png" alt="O Agouro" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">O Agouro</h3>
                             <p class="bounty-value">900.000.000</p>
@@ -408,7 +342,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Novo Mundo\Cartaz 6.png" alt="Cheung Po Tsai" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Novo Mundo/Cartaz 6.png" alt="Cheung Po Tsai" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Cheung Po Tsai</h3>
                             <p class="bounty-value">699.000.000</p>
@@ -416,7 +350,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Novo Mundo\Cartaz 7.png" alt="Berenice Aldous" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Novo Mundo/Cartaz 7.png" alt="Berenice Aldous" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Berenice Aldous</h3>
                             <p class="bounty-value">780.000.000</p>
@@ -424,7 +358,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Novo Mundo\Cartaz 8.png" alt="Matador Escarlate" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Novo Mundo/Cartaz 8.png" alt="Matador Escarlate" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Matador Escarlate</h3>
                             <p class="bounty-value">820.000.000</p>
@@ -432,7 +366,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Novo Mundo\Cartaz 9.png" alt="Dr. Ignatius Voss" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Novo Mundo/Cartaz 9.png" alt="Dr. Ignatius Voss" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Dr. Ignatius Voss</h3>
                             <p class="bounty-value">1.050.000.000</p>
@@ -440,7 +374,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Novo Mundo\Cartaz 10.png" alt="Brynjolf, o Quebra-Escudos" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Novo Mundo/Cartaz 10.png" alt="Brynjolf, o Quebra-Escudos" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Brynjolf, o Quebra-Escudos</h3>
                             <p class="bounty-value">950.000.000</p>
@@ -448,7 +382,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Novo Mundo\Cartaz 11.png" alt="O Zelador" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Novo Mundo/Cartaz 11.png" alt="O Zelador" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">O Zelador</h3>
                             <p class="bounty-value">1.100.000.000</p>
@@ -456,7 +390,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Novo Mundo\Cartaz 12.png" alt="Dama dos Sussurros" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Novo Mundo/Cartaz 12.png" alt="Dama dos Sussurros" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Dama dos Sussurros</h3>
                             <p class="bounty-value">800.000.000</p>
@@ -464,7 +398,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Novo Mundo\Cartaz 13.png" alt="Akazuki, o Ronin" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Novo Mundo/Cartaz 13.png" alt="Akazuki, o Ronin" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Akazuki, o Ronin</h3>
                             <p class="bounty-value">880.000.000</p>
@@ -472,7 +406,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Novo Mundo\Cartaz 14.png" alt="Madame Bombonière" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Novo Mundo/Cartaz 14.png" alt="Madame Bombonière" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Madame Bombonière</h3>
                             <p class="bounty-value">970.000.000</p>
@@ -480,7 +414,7 @@
                         </div>
                     </div>
                     <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Novo Mundo\Cartaz 15.png" alt="Hakuryū, o Silencioso" class="bounty-image">
+                        <img src="assets/imagens/Cartazes/Caçadas/Novo Mundo/Cartaz 15.png" alt="Hakuryū, o Silencioso" class="bounty-image">
                         <div class="bounty-info">
                             <h3 class="bounty-name">Hakuryū, o Silencioso</h3>
                             <p class="bounty-value">840.000.000</p>
@@ -489,96 +423,10 @@
                     </div>
                 </div>
                 </div>
-
-                <hr style="border: 1px solid var(--sidebar-border); margin: 40px 0;">
-                <div class="sea-title toggle-title" style="cursor: pointer;"><a>Generais Divinos</a> <span class="toggle-icon">▼</span></div>
-                <div class="toggle-content">
-                    <div class="bounty-grid" data-sea="generais-divinos">
-                    <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Generais Divinos\Bastarion.png" alt="Bastarion" class="bounty-image">
-                        <div class="bounty-info">
-                            <h3 class="bounty-name">Bastarion</h3>
-                            <p class="bounty-value">3.347.820.000</p>
-                            <p class="bounty-location">Hachinosu {???}</p>
-                        </div>
-                    </div>
-                    <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Generais Divinos\Caelus.png" alt="Caelus" class="bounty-image">
-                        <div class="bounty-info">
-                            <h3 class="bounty-name">Caelus</h3>
-                            <p class="bounty-value">1.936.480.000</p>
-                            <p class="bounty-location">Hachinosu {???}</p>
-                        </div>
-                    </div>
-                    <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Generais Divinos\Han.png" alt="Han" class="bounty-image">
-                        <div class="bounty-info">
-                            <h3 class="bounty-name">Han</h3>
-                            <p class="bounty-value">1.584.270.000</p>
-                            <p class="bounty-location">Hachinosu {???}</p>
-                        </div>
-                    </div>
-                    <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Generais Divinos\Noctis.png" alt="Noctis" class="bounty-image">
-                        <div class="bounty-info">
-                            <h3 class="bounty-name">Noctis</h3>
-                            <p class="bounty-value">4.783.650.000</p>
-                            <p class="bounty-location">Hachinosu {???}</p>
-                        </div>
-                    </div>
-                    <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Generais Divinos\Ossian.png" alt="Ossian" class="bounty-image">
-                        <div class="bounty-info">
-                            <h3 class="bounty-name">Ossian</h3>
-                            <p class="bounty-value">2.391.750.000</p>
-                            <p class="bounty-location">Hachinosu {???}</p>
-                        </div>
-                    </div>
-                    <div class="bounty-card">
-                        <img src="assets\imagens\Caçadas\Generais Divinos\Thoriel.png" alt="Thoriel" class="bounty-image">
-                        <div class="bounty-info">
-                            <h3 class="bounty-name">Thoriel {Preso}</h3>
-                            <p class="bounty-value">2.864.390.000</p>
-                            <p class="bounty-location">Hachinosu {???}</p>
-                        </div>
-                    </div>
-                </div>
-                </div>
             </section>
         </div>
     </main>
     <script src="assets/js/script.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const select = document.querySelector('.section-sorter');
-            if (!select) return;
-
-            select.addEventListener('change', () => {
-                const sortType = select.value;
-                document.querySelectorAll('.bounty-grid').forEach(grid => {
-                    const cards = Array.from(grid.querySelectorAll('.bounty-card'));
-                    
-                    cards.sort((a, b) => {
-                        const nameA = a.querySelector('.bounty-name').textContent.trim().toLowerCase();
-                        const nameB = b.querySelector('.bounty-name').textContent.trim().toLowerCase();
-                        
-                        const valStrA = a.querySelector('.bounty-value').textContent.replace(/[^0-9]/g, '');
-                        const valStrB = b.querySelector('.bounty-value').textContent.replace(/[^0-9]/g, '');
-                        const valA = parseInt(valStrA, 10) || 0;
-                        const valB = parseInt(valStrB, 10) || 0;
-
-                        if (sortType === 'az') return nameA.localeCompare(nameB);
-                        if (sortType === 'za') return nameB.localeCompare(nameA);
-                        if (sortType === 'val-desc') return valB - valA;
-                        if (sortType === 'val-asc') return valA - valB;
-                        return 0;
-                    });
-
-                    cards.forEach(card => grid.appendChild(card));
-                });
-            });
-            select.dispatchEvent(new Event('change'));
-        });
-    </script>
+    <script src="assets/js/cacadas.js"></script>
 </body>
 </html>

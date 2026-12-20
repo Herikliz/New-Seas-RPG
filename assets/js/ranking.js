@@ -1,24 +1,10 @@
-/* ============================================================================
-   RANKING DE PERSONAGENS
-   Área Restrita > Coisas Guardadas > "Ranking de Personagens"
-
-   Como funciona:
-   - As fichas ficam no Firebase (coleção "fichas_op"). Cada personagem/NPC guarda um
-     pequeno resumo (char.ranking) com os MESMOS números da Ficha Pronta: Base, Total,
-     Akuma no Mi, Espírito e Hakis. Este arquivo só lê esse resumo; não recalcula nada.
-   - O Firebase só é carregado quando a pessoa clica em "Puxar Ranking".
-   - Fichas antigas só aparecem em Total/Akuma/Haki depois de abertas e salvas na Ficha
-     (versão nova). "Base" funciona para todas, pois é calculado direto dos atributos.
-   - IDs NPCS e NPCI só entram com o botão específico, e nesses IDs só entram NPCs.
-   - Cópias "[COMBATE]" (Ficha travada) são ignoradas para ninguém aparecer duplicado.
-   ============================================================================ */
 (function () {
     'use strict';
+    const SCRIPT_SRC = (document.currentScript && document.currentScript.src) || '';
 
     const painel = document.getElementById('container-coisas-guardadas-ranking');
-    if (!painel) return; // esta página não tem o ranking
+    if (!painel) return;
 
-    // Configuração pública do Firebase (a mesma da Ficha).
     const FIREBASE_CONFIG = {
         "apiKey": "AIzaSyDG9zDcphqyTfXXZBWc0-uRV74eeie_tEE",
         "authDomain": "new-seas.firebaseapp.com",
@@ -34,21 +20,10 @@
     ];
     const IDS_ESPECIAIS = ['NPCS', 'NPCI'];
 
-    // Ficha (mesmo domínio deste site): carregada escondida só para usar o motor de cálculo dela.
-    const URL_FICHA = '/New-Seas-RPG-Ficha/index.html';
-    // Versão do resumo de ranking. Tem que ser igual à RANKING_VERSAO do script.js da Ficha.
-    const RANKING_VERSAO = 1;
+    const RANKING_VERSAO = 2;
 
-    // ===== HORÁRIO EM QUE O RANKING PODE SER PUXADO (horário de Brasília) =====
-    // Para mudar o horário, altere só 'inicio' e 'fim' (formato 'HH:MM', 24 horas).
-    //   - 'inicio' é o primeiro minuto liberado e 'fim' é o ÚLTIMO minuto liberado.
-    //   - Pode cruzar a meia-noite (ex.: das 21:00 às 03:59 vale a noite toda).
-    //   - Exemplos: das 22:00 às 05:30 -> inicio '22:00', fim '05:30'
-    //               das 08:00 às 12:59 -> inicio '08:00', fim '12:59'
-    // Para liberar o ranking o dia inteiro, troque 'ativa' para false.
     const JANELA_HORARIO = { ativa: true, inicio: '00:00', fim: '03:59' };
 
-    // Pontuações que podem ser ordenadas. get() devolve null quando a ficha ainda não tem o dado.
     const PONTUACOES = {
         base: { rotulo: 'Base', get: (p) => p.base },
         total: { rotulo: 'Total', get: (p) => p.total },
@@ -75,27 +50,25 @@
     };
 
     const estado = {
-        dados: null, // personagens/NPCs de fichas com ID numérico (null = ainda não puxou)
+        dados: null,
         fichasLidas: 0,
         especiais: { NPCS: null, NPCI: null },
         usarEspeciais: false,
         carregando: false,
         ultimoTexto: '',
-        pendentes: new Set(), // IDs de fichas com personagens sem o resumo do ranking
+        pendentes: new Set(),
         tentados: new Set(),
-        semSolucao: new Set(), // fichas que a Ficha não conseguiu calcular: não são tentadas de novo até recarregar
-        motor: null, // janela da Ficha escondida
+        semSolucao: new Set(),
+        motor: null,
         leituras: 0, atualizadas: 0, semCalculo: 0, erroAtualizacao: '', resumoOk: '',
     };
     let db = null;
 
-    /* ------------------------- janela de horário ------------------------------ */
     const paraMinutos = (hhmm) => {
         const m = /^(\d{1,2}):(\d{2})$/.exec(String(hhmm).trim());
         return m ? Number(m[1]) * 60 + Number(m[2]) : NaN;
     };
 
-    // Hora de Brasília (em minutos desde 00:00) para o instante informado.
     function minutosEmBrasilia(instante) {
         const partes = new Intl.DateTimeFormat('en-GB', {
             timeZone: 'America/Sao_Paulo', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
@@ -105,8 +78,6 @@
         return h * 60 + m;
     }
 
-    // Tenta usar a hora do servidor do site (cabeçalho Date), que não depende do relógio do
-    // aparelho; se não conseguir, usa o relógio do aparelho.
     async function agoraConfiavel() {
         try {
             const ctl = new AbortController();
@@ -116,7 +87,7 @@
             const d = r.headers.get('Date');
             const ms = d ? Date.parse(d) : NaN;
             if (!isNaN(ms)) return new Date(ms);
-        } catch (e) { /* cai no relógio do aparelho */ }
+        } catch (e) {  }
         return new Date();
     }
 
@@ -126,7 +97,7 @@
 
     function dentroDaJanela(instante) {
         if (!JANELA_HORARIO.ativa) return true;
-        if (!janelaValida()) return false; // horário escrito errado: bloqueia por segurança
+        if (!janelaValida()) return false;
         const agora = minutosEmBrasilia(instante);
         const ini = paraMinutos(JANELA_HORARIO.inicio);
         const fim = paraMinutos(JANELA_HORARIO.fim);
@@ -139,7 +110,6 @@
         return 'O ranking só pode ser puxado entre ' + JANELA_HORARIO.inicio + ' e ' + JANELA_HORARIO.fim + ' (horário de Brasília).';
     }
 
-    // Devolve true se pode continuar; senão mostra o aviso e devolve false.
     async function horarioLiberado() {
         if (!JANELA_HORARIO.ativa) return true;
         const agora = await agoraConfiavel();
@@ -149,7 +119,6 @@
         return false;
     }
 
-    /* ------------------------------ utilidades ------------------------------ */
     const fmt = (n) => Number(n).toLocaleString('pt-BR');
     const norm = (t) => String(t == null ? '' : t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
     const soNumero = (t) => parseInt(String(t || '').replace(/\D/g, ''), 10) || 0;
@@ -160,7 +129,6 @@
         el.status.style.display = texto ? 'block' : 'none';
     }
 
-    /* ------------------------------- Firebase -------------------------------- */
     function carregarScript(url) {
         return new Promise((ok, erro) => {
             const s = document.createElement('script');
@@ -182,16 +150,14 @@
         return db;
     }
 
-    // Só os campos usados no ranking são guardados; o resto do documento (inclusive a senha
-    // da ficha) é descartado na hora e nunca fica na memória da página.
     function resumir(idDoc, c, tipo) {
         if (!c || typeof c !== 'object') return null;
         const nome = String(c.name || '').trim();
-        if (/\[COMBATE\]\s*$/i.test(nome)) return null; // cópia de combate (Ficha travada)
+        if (/\[COMBATE\]\s*$/i.test(nome)) return null;
         const info = c.info || {};
         const st = c.stats || {};
         const base = (+st.d || 0) + (+st.f || 0) + (+st.r || 0) + (+st.v || 0);
-        if (!nome && base === 0) return null; // ficha em branco
+        if (!nome && base === 0) return null;
         const rk = c.ranking && typeof c.ranking === 'object' ? c.ranking : null;
         const num = (k) => (rk && Number.isFinite(+rk[k]) ? +rk[k] : null);
         const custom = (valor, nomeCustom) => (valor === 'Outra' && nomeCustom ? nomeCustom : valor) || '';
@@ -230,7 +196,6 @@
         const saida = [];
         ((dados && dados.pcs) || []).forEach((p) => {
             if (!p) return;
-            // IDs especiais: só NPCs. Nos demais, o personagem do slot principal também entra.
             const pcEhNpc = p.pc && p.pc.isNPC === true;
             if (p.pc && (!soNpcs || pcEhNpc)) {
                 const r = resumir(idDoc, p.pc, pcEhNpc ? 'NPC' : 'PC');
@@ -247,7 +212,6 @@
     async function buscarFichasNumericas() {
         const banco = await garantirBanco();
         const idDoc = firebase.firestore.FieldPath.documentId();
-        // IDs que começam com dígito (os de 4 números). Fica de fora: NPCS, NPCI e BACKUP-*.
         const snap = await banco.collection(COLECAO).where(idDoc, '>=', '0').where(idDoc, '<', ':').get();
         const lista = [];
         snap.forEach((doc) => {
@@ -273,7 +237,6 @@
         return (e && e.message) || 'Erro desconhecido ao falar com o Firebase.';
     }
 
-    /* --------------------------- filtros e ordenação -------------------------- */
     function todosOsDados() {
         let lista = estado.dados ? estado.dados.slice() : [];
         if (estado.usarEspeciais) IDS_ESPECIAIS.forEach((id) => { if (estado.especiais[id]) lista = lista.concat(estado.especiais[id]); });
@@ -313,7 +276,7 @@
         lista = lista
             .map((p) => ({ p, valor: def.get(p) }))
             .filter((x) => {
-                if (x.valor === null) { semDado++; return false; } // ficha ainda sem esse dado
+                if (x.valor === null) { semDado++; return false; }
                 return x.valor > 0 && x.valor >= f.minimo;
             });
         const dir = f.ordem === 'asc' ? 1 : -1;
@@ -325,7 +288,6 @@
         return { f, def, total: lista.length, semDado, itens: lista.slice(0, f.top), universo: universo.length };
     }
 
-    /* ------------------------------- renderização ------------------------------ */
     function opcao(valor, texto) {
         const o = document.createElement('option');
         o.value = valor;
@@ -427,44 +389,28 @@
         else mostrarStatus(estado.resumoOk, estado.resumoOk ? 'ok' : '');
     }
 
-    /* --------------------------------- ações ---------------------------------- */
-    const dormir = (ms) => new Promise((ok) => setTimeout(ok, ms));
 
-    // Carrega a Ficha escondida (mesmo domínio) e devolve a janela dela, que tem o motor de cálculo.
     async function obterMotor() {
         if (estado.motor) return estado.motor;
-        const iframe = document.createElement('iframe');
-        iframe.src = URL_FICHA;
-        iframe.title = 'Ficha (oculta, usada só para calcular o ranking)';
-        iframe.setAttribute('aria-hidden', 'true');
-        iframe.tabIndex = -1;
-        iframe.style.cssText = 'position:fixed;left:-9999px;top:0;width:1200px;height:900px;border:0;visibility:hidden;';
-        document.body.appendChild(iframe);
         try {
-            await new Promise((ok, erro) => {
-                iframe.onload = ok;
-                setTimeout(() => erro(new Error('DEMOROU')), 40000);
-            });
-            let janela;
-            try {
-                janela = iframe.contentWindow;
-                if (typeof janela.rankingAtualizarFichas !== 'function') throw new Error('SEM_FUNCAO');
-            } catch (e) {
-                throw e.message === 'SEM_FUNCAO' ? e : new Error('SEM_ACESSO'); // outro domínio bloqueia o acesso
+            if (!window.NSF || !NSF.motor || !NSF.nuvem) {
+                const pasta = SCRIPT_SRC ? SCRIPT_SRC.replace(/[^/]*$/, '') : 'assets/js/';
+                const lista = ['ficha-dados.js', 'ficha-motor.js', 'ficha-nuvem.js'].filter((nome) => {
+                    return !(window.NSF && ((nome === 'ficha-dados.js' && NSF.dados) || (nome === 'ficha-motor.js' && NSF.motor) || (nome === 'ficha-nuvem.js' && NSF.nuvem)));
+                });
+                for (const nome of lista) await carregarScript(pasta + nome);
             }
-            estado.motor = janela;
-            return janela;
+            await NSF.nuvem.iniciar(db);
         } catch (e) {
-            iframe.remove();
-            throw e;
+            throw new Error('SEM_FUNCAO');
         }
+        estado.motor = { rankingAtualizarFichas: (ids, aoProgredir) => NSF.nuvem.atualizarRankings(ids, aoProgredir) };
+        return estado.motor;
     }
 
     function mensagemDoMotor(e) {
         const m = e && e.message;
-        if (m === 'SEM_ACESSO') return 'a Ficha precisa estar no mesmo domínio deste site para o cálculo automático.';
-        if (m === 'SEM_FUNCAO') return 'a Ficha publicada ainda não tem a atualização de ranking (publique o script.js novo da Ficha).';
-        if (m === 'DEMOROU') return 'a Ficha demorou demais para carregar.';
+        if (m === 'SEM_FUNCAO') return 'não foi possível carregar o motor de cálculo da Ficha (arquivos ficha-dados.js, ficha-motor.js e ficha-nuvem.js).';
         return m || 'erro desconhecido.';
     }
 
@@ -476,8 +422,6 @@
         registrarPendencia(id, novos);
     }
 
-    // Pede à Ficha (escondida) para calcular e gravar o resumo das fichas que ainda não o têm.
-    // O resultado volta direto para cá, então não é preciso ler essas fichas de novo.
     async function atualizarPendentes() {
         estado.erroAtualizacao = '';
         const ids = Array.from(estado.pendentes).filter((id) => !estado.tentados.has(id) && !estado.semSolucao.has(id));
@@ -488,7 +432,7 @@
             const r = await motor.rankingAtualizarFichas(ids, (feitos, total) =>
                 mostrarStatus('Atualizando fichas: ' + feitos + ' de ' + total + '...', 'info'));
             ids.forEach((id) => estado.tentados.add(id));
-            estado.leituras += ids.length; // cada ficha é lida de novo dentro da transação de gravação
+            estado.leituras += ids.length;
             r.atualizados.concat(r.semMudanca).forEach((x) => {
                 substituirDocumento(x.id, x.dados);
                 if (x.falhas > 0) estado.semSolucao.add(x.id);
@@ -512,7 +456,7 @@
 
     async function puxar() {
         if (estado.carregando) return;
-        estado.carregando = true; // trava cliques repetidos enquanto confere o horário
+        estado.carregando = true;
         el.btnPuxar.disabled = true;
         let liberado = false;
         try { liberado = await horarioLiberado(); } catch (e) { console.error(e); }
@@ -556,7 +500,7 @@
         if (el.btnEspeciais.disabled || estado.carregando) return;
         estado.usarEspeciais = !estado.usarEspeciais;
         atualizarBotaoEspeciais();
-        if (!estado.dados) return; // entra quando puxar
+        if (!estado.dados) return;
         if (estado.usarEspeciais) {
             estado.carregando = true;
             let liberado = false;
@@ -586,7 +530,6 @@
         renderizar();
     }
 
-    // IDs especiais só têm NPCs: com "Somente personagens" o botão fica desligado.
     function atualizarBotaoEspeciais() {
         const soPcs = el.tipo.value === 'pcs';
         if (soPcs && estado.usarEspeciais) estado.usarEspeciais = false;
@@ -622,7 +565,6 @@
         setTimeout(() => (el.btnCopiar.textContent = original), 1500);
     }
 
-    /* --------------------------------- eventos -------------------------------- */
     let temporizador = null;
     const atrasar = () => { clearTimeout(temporizador); temporizador = setTimeout(renderizar, 200); };
 

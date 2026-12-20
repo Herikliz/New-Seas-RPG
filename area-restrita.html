@@ -7,55 +7,51 @@
     <link href="https://fonts.googleapis.com/css?family=Quantico:700|Comfortaa:400,700|Verdana&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/style.css">
     </head>
-<body>
+<body class="pg-area-restrita">
     <button id="theme-toggle" class="theme-toggle-btn"> </button>
     <div id="sidebar-container"></div>
 
-    <div style="position: fixed; bottom: 80px; right: 20px; z-index: 9999;">
-        <button id="toggle-all-btn" class="copy-btn" style="box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);">Retrair Tudo</button>
-    </div>
 
     <main class="main-content">
         <div class="content-wrapper">
-            <div style="text-align: center; margin-bottom: 20px;">
-                <a href="https://github.com/Herikliz/New-Seas-RPG/" target="_blank" style="color: var(--accent-color); font-weight: bold; font-family: 'Quantico', sans-serif; text-decoration: underline;">GitHub</a>
+            <div class="sx141">
+                <a href="https://github.com/Herikliz/New-Seas-RPG/" target="_blank" class="sx142">GitHub</a>
+                <a href="ficha.html#Ben10" class="sx142">Ficha ADM</a>
             </div>
 
             <section class="content-section text-center">
-                <h1 class="title-quantico" style="font-size: 42px; color: var(--accent-color);">ÁREA RESTRITA</h1>
+                <h1 class="title-quantico sx105">ÁREA RESTRITA</h1>
             </section>
 
             <div class="geo-layout">
 
-                <!-- COISAS GUARDADAS -->
                 <div class="rank-box">
-                    <h2 class="title-quantico rank-title toggle-title collapsed" style="font-size: 26px; border: none; padding: 0; margin-top: 30px; cursor: pointer;">
+                    <h2 class="title-quantico rank-title toggle-title collapsed sx143">
                         COISAS GUARDADAS <span class="toggle-icon">▼</span>
                     </h2>
                     <div class="toggle-content collapsed">
                         <div class="admin-generator-box">
                             <div class="input-group">
-                                <select id="select-coisas-guardadas" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; cursor: pointer; transition: border-color 0.3s ease; margin-bottom: 20px;">
+                                <select id="select-coisas-guardadas" class="sx144">
                                     <option value="akuma-fichas">Akuma no Mi</option>
                                     <option value="ranking">Ranking de Personagens</option>
-                                    <option value="herikliz">Herikliz</option>
+                                    <option value="metragem-recompensas">Metragem de Recompensas</option>
                                 </select>
                             </div>
                             
                             <div id="container-coisas-guardadas-akuma-fichas" class="category-section-coisas-guardadas">
                                 <div class="input-group">
-                                    <select id="select-ficha-akuma" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
+                                    <select id="select-ficha-akuma" class="sx36">
                                         <option value="" disabled selected>Selecione uma Fruta...</option>
                                     </select>
                                 </div>
                                 
                                 <div id="container-display-ficha" style="display: none; margin-top: 20px;">
-                                    <button id="btn-copiar-ficha-akuma" class="btn-admin" style="margin-top: 0; margin-bottom: 15px;">📋 Copiar Ficha</button>
-                                    <div id="ficha-akuma-display" style="padding: 20px; background: rgba(0,0,0,0.2); border: 1px solid var(--accent-color); border-radius: 8px; overflow-x: auto; color: var(--text-color); font-family: monospace; white-space: pre-wrap; font-size: 14px; line-height: 1.5;"></div>
+                                    <button id="btn-copiar-ficha-akuma" class="btn-admin sx145">📋 Copiar Ficha</button>
+                                    <div id="ficha-akuma-display" class="sx146"></div>
                                 </div>
                             </div>
 
-                            <!-- RANKING DE PERSONAGENS (lógica em assets/js/ranking.js) -->
                             <div id="container-coisas-guardadas-ranking" class="category-section-coisas-guardadas" style="display: none; text-align: left;">
                                 <div class="rk-grid">
                                     <div class="input-group">
@@ -121,39 +117,111 @@
                                             </select>
                                         </div>
                                         <div class="input-group"><label for="rk-nome">Nome contém</label><input type="text" id="rk-nome" class="rk-campo" placeholder="Parte do nome..." autocomplete="off"></div>
-                                        <div class="input-group"><label for="rk-minimo">Pontuação mínima</label><input type="text" id="rk-minimo" class="rk-campo" placeholder="Ex.: 10.000" inputmode="numeric" autocomplete="off"></div>
+                                        <div class="input-group"><label for="rk-minimo">Pontuação mínima</label><input type="text" id="rk-minimo" class="rk-campo" placeholder="Exemplo: 10.000" inputmode="numeric" autocomplete="off"></div>
                                     </div>
                                     <button type="button" id="rk-btn-limpar" class="rk-link">Limpar filtros</button>
                                 </details>
 
                                 <p id="rk-aviso-janela" class="rk-janela" style="display: none;"></p>
-                                <button type="button" id="rk-btn-puxar" class="btn-admin" style="margin-top: 0;">🏆 Puxar Ranking</button>
+                                <button type="button" id="rk-btn-puxar" class="btn-admin sx147">🏆 Puxar Ranking</button>
                                 <div id="rk-status" class="rk-status" style="display: none;" role="status" aria-live="polite"></div>
 
                                 <div id="rk-resultado" style="display: none; margin-top: 20px;">
                                     <div id="rk-resumo" class="rk-resumo"></div>
                                     <ol id="rk-lista" class="rk-lista"></ol>
-                                    <button type="button" id="rk-btn-copiar" class="btn-admin" style="margin-top: 15px;">📋 Copiar Ranking</button>
+                                    <button type="button" id="rk-btn-copiar" class="btn-admin sx48">📋 Copiar Ranking</button>
+                                </div>
+                            </div>
+
+                            <div id="container-coisas-guardadas-metragem-recompensas" class="category-section-coisas-guardadas" style="display: none; text-align: left;">
+                                <h3 class="mr-titulo">Metragem de Recompensas</h3>
+                                <h4 class="mr-grupo">Geral do RPG</h4>
+                                <div class="mr-grid">
+                                    <div class="mr-card">
+                                        <h5 class="mr-card-titulo">Eventos em OFF</h5>
+                                        <ul class="mr-lista">
+                                            <li class="mr-linha"><span class="mr-rotulo">Pontos</span><span class="mr-valor">750 (900 para o maior colocado, se o evento for de rank)</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">Berries</span><span class="mr-valor">฿250.000.000</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mr-card">
+                                        <h5 class="mr-card-titulo">Aniversário de Player</h5>
+                                        <ul class="mr-lista">
+                                            <li class="mr-linha"><span class="mr-rotulo">Pontos</span><span class="mr-valor">500 (máximo)</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">Berries</span><span class="mr-valor">฿400.000.000</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mr-card">
+                                        <h5 class="mr-card-titulo">Mini Eventos</h5>
+                                        <ul class="mr-lista">
+                                            <li class="mr-linha"><span class="mr-rotulo">Pontos</span><span class="mr-valor">500</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">Berries</span><span class="mr-valor">฿350.000.000</span></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <h4 class="mr-grupo">Caçadas ou Dominações</h4>
+                                <div class="mr-grid">
+                                    <div class="mr-card">
+                                        <h5 class="mr-card-titulo">Blues</h5>
+                                        <ul class="mr-lista">
+                                            <li class="mr-linha"><span class="mr-rotulo">Pontos máximos</span><span class="mr-valor">1.000 (para cada tipo)</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">Berries máximos</span><span class="mr-valor">฿300.000.000 (para cada tipo)</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">Recompensa pela cabeça</span><span class="mr-valor">aumento de ฿0 a ฿50.000.000 por feito</span></li>
+                                            <li class="mr-linha mr-ilha"><span class="mr-rotulo">Ilha importante</span><span class="mr-valor">1.500 pontos | ฿500.000.000 | recompensa estimável de ฿0 a ฿70.000.000</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mr-card">
+                                        <h5 class="mr-card-titulo">Grand Line</h5>
+                                        <ul class="mr-lista">
+                                            <li class="mr-linha"><span class="mr-rotulo">Pontos máximos</span><span class="mr-valor">1.500</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">Berries</span><span class="mr-valor">de ฿0 a ฿700.000.000</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">Alcunhas</span><span class="mr-valor">de até 10% (um único atributo; no máximo dois, de acordo com os feitos)</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">Recompensa pela cabeça</span><span class="mr-valor">aumento de ฿50.000.000 a ฿150.000.000, com base nos feitos</span></li>
+                                            <li class="mr-linha mr-ilha"><span class="mr-rotulo">Ilha importante</span><span class="mr-valor">2.000 pontos | ฿1.000.000.000 | recompensa pela cabeça de até ฿250.000.000</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mr-card">
+                                        <h5 class="mr-card-titulo">Novo Mundo</h5>
+                                        <ul class="mr-lista">
+                                            <li class="mr-linha"><span class="mr-rotulo">Pontos máximos</span><span class="mr-valor">3.000</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">Berries máximos</span><span class="mr-valor">฿1.000.000.000</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">Alcunhas</span><span class="mr-valor">de até 20%</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">Recompensa pela cabeça</span><span class="mr-valor">aumento de até ฿300.000.000</span></li>
+                                            <li class="mr-linha mr-ilha"><span class="mr-rotulo">Ilha importante</span><span class="mr-valor">4.000 pontos | ฿2.000.000.000 | alcunhas de até 25% | recompensa pela cabeça de até ฿400.000.000</span></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <h4 class="mr-grupo">Eventos em On (Lore)</h4>
+                                <div class="mr-grid">
+                                    <div class="mr-card">
+                                        <h5 class="mr-card-titulo">Eventos de Lore</h5>
+                                        <ul class="mr-lista">
+                                            <li class="mr-linha"><span class="mr-rotulo">Pontos máximos</span><span class="mr-valor">5.000 (8.000 para eventos globais de larga escala e desenvolvimento)</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">Berries máximos</span><span class="mr-valor">฿2.500.000.000</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">Alcunhas</span><span class="mr-valor">de acordo com os feitos (consultar a administração)</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">Itens</span><span class="mr-valor">???</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">Recompensa</span><span class="mr-valor">??? (de acordo com os feitos)</span></li>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
 
                             <div id="container-coisas-guardadas-herikliz" class="category-section-coisas-guardadas" style="display: none; text-align: left;">
                                 <h3 class="hk-nome">Herikliz</h3>
-                                <p id="hk-trava" class="rk-status rk-aviso" style="display: block;">🔒 Esta área está bloqueada.</p>
                                 <div id="hk-form" style="display: none;">
-                                    <p class="rk-nota" style="margin: 0 0 15px 0;">Localiza um texto exato em um campo de TODAS as fichas salvas e troca por outro. Primeiro clique em "Localizar" (só mostra, não grava); depois, "Substituir".</p>
+                                    <p class="rk-nota sx149">Troca um texto por outro em TODAS as fichas salvas. Escolha o que trocar, escreva o texto atual (igualzinho ao da ficha) e o texto novo. Clique em "Localizar" (só mostra, não grava) e, se estiver certo, em "Substituir".</p>
                                     <div class="input-group">
-                                        <label for="hk-campo">Campo</label>
-                                        <input type="text" id="hk-campo" class="rk-campo" placeholder="Ex: alcunhaAtiva" autocomplete="off" spellcheck="false">
-                                        <small class="rk-nota">Nome do campo do personagem (ex.: alcunhaAtiva, raca). Para campos mais fundos use ponto e [] para listas (ex.: info.alcunhasList[].buffs[].stat).</small>
+                                        <label for="hk-tipo">O que trocar</label>
+                                        <select id="hk-tipo" class="rk-campo"><option value="alcunhaAtiva">Alcunha ativa</option><option value="name">Nome do personagem</option><option value="raca,raca2">Raça (primeira e segunda)</option><option value="linhagem">Linhagem</option><option value="patente">Patente</option><option value="estilo1,estilo2,estilo3,estilo4">Estilos de luta (os quatro)</option><option value="akumaNome,akumaId">Fruta (nome)</option><option value="tripulacao">Tripulação</option><option value="localizacao">Localização</option><option value="nacionalidade">Nacionalidade</option><option value="classe,classe2,classe3,classe4,classe5,classe6,classe7,classe8">Classes (todas)</option><option value="outro">Outro campo (avançado)</option></select>
+                                        <input type="text" id="hk-campo" class="rk-campo" placeholder="Exemplo: info.alcunhasList[].nome" autocomplete="off" spellcheck="false" style="display: none; margin-top: 8px;">
                                     </div>
                                     <div class="rk-grid">
-                                        <div class="input-group"><label for="hk-localizar">Localizar</label><input type="text" id="hk-localizar" class="rk-campo" placeholder="Ex: Punho Cavaleiro" autocomplete="off" spellcheck="false"></div>
-                                        <div class="input-group"><label for="hk-substituir">Substituir</label><input type="text" id="hk-substituir" class="rk-campo" placeholder="Ex: Perna Cavaleira" autocomplete="off" spellcheck="false"></div>
+                                        <div class="input-group"><label for="hk-localizar">Localizar</label><input type="text" id="hk-localizar" class="rk-campo" placeholder="Exemplo: Punho Cavaleiro" autocomplete="off" spellcheck="false"></div>
+                                        <div class="input-group"><label for="hk-substituir">Substituir</label><input type="text" id="hk-substituir" class="rk-campo" placeholder="Exemplo: Perna Cavaleira" autocomplete="off" spellcheck="false"></div>
                                     </div>
-                                    <label style="display: flex; align-items: center; gap: 8px; margin: 0 0 15px 0; font-size: 13px; cursor: pointer;"><input type="checkbox" id="hk-especiais" checked style="width: auto; height: auto; padding: 0;"> Incluir também as fichas NPCS e NPCI</label>
-                                    <button type="button" id="hk-btn-localizar" class="btn-admin" style="margin-top: 0;">🔍 Localizar</button>
-                                    <button type="button" id="hk-btn-substituir" class="btn-admin" style="margin-top: 10px;" disabled>✏️ Substituir em todas as fichas</button>
+                                    <label class="sx150"><input type="checkbox" id="hk-especiais" checked class="sx32"> Incluir também as fichas NPCS e NPCI</label>
+                                    <button type="button" id="hk-btn-localizar" class="btn-admin sx147">🔍 Localizar</button>
+                                    <button type="button" id="hk-btn-substituir" class="btn-admin sx151" disabled>✏️ Substituir em todas as fichas</button>
                                     <div id="hk-status" class="rk-status" style="display: none;" role="status" aria-live="polite"></div>
                                     <div id="hk-resultado" style="display: none; margin-top: 20px;">
                                         <div id="hk-resumo" class="rk-resumo"></div>
@@ -165,15 +233,14 @@
                     </div>
                 </div>
                 
-                <!-- EVENTOS -->
                 <div class="rank-box">
-                    <h2 class="title-quantico rank-title toggle-title collapsed" style="font-size: 26px; border: none; padding: 0; margin-top: 30px; cursor: pointer;">
+                    <h2 class="title-quantico rank-title toggle-title collapsed sx143">
                         EVENTOS <span class="toggle-icon">▼</span>
                     </h2>
                     <div class="toggle-content collapsed">
                         <div class="admin-generator-box">
                             <div class="input-group">
-                                <select id="select-eventos" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; cursor: pointer; transition: border-color 0.3s ease; margin-bottom: 20px;">
+                                <select id="select-eventos" class="sx144">
                                     <option value="batalha-naval">Batalha Naval</option>
                                     <option value="bingo">Bingo</option>
                                 </select>
@@ -181,138 +248,137 @@
 
                             <div id="container-eventos-batalha-naval" class="category-section-eventos">
                                 <div id="admin-generator-batalha">
-                                    <div class="input-group" style="max-width: 300px; margin: 0 auto 15px auto; text-align: center;">
+                                    <div class="input-group sx152">
                                         <label>Quantidade de Jogadores</label>
-                                        <input type="number" id="batalha-qtd-jogadores" min="2" max="30" value="7" style="text-align: center;">
+                                        <input type="number" id="batalha-qtd-jogadores" min="2" max="30" value="7" class="sx106">
                                     </div>
 
-                                    <div style="text-align: center; margin-bottom: 20px;">
-                                        <button id="btn-preencher-auto" class="btn-toggle-nav" style="background: var(--sidebar-bg); border-color: var(--accent-color); color: var(--accent-color); font-weight: bold;">⚡ Preencher Automaticamente</button>
+                                    <div class="sx141">
+                                        <button id="btn-preencher-auto" class="btn-toggle-nav sx153">⚡ Preencher Automaticamente</button>
                                         
                                         <div id="container-auto-porcentagem" style="display: none; margin-top: 10px; background: rgba(0,0,0,0.1); padding: 15px; border-radius: 8px; border: 1px dashed var(--sidebar-border); max-width: 300px; margin-left: auto; margin-right: auto;">
-                                            <label style="display: block; font-size: 14px; margin-bottom: 8px;">Quantos % preencher?</label>
-                                            <div style="display: flex; gap: 10px;">
-                                                <input type="number" id="auto-porcentagem" min="1" max="100" value="80" style="flex: 1; padding: 8px; border-radius: 4px; border: 1px solid var(--sidebar-border); background: var(--bg-color); color: var(--text-color); text-align: center; font-family: 'Quantico', sans-serif;">
-                                                <button id="btn-aplicar-auto" class="btn-admin" style="margin: 0; padding: 8px 15px; width: auto; font-size: 14px;">Aplicar</button>
+                                            <label class="sx154">Quantos % preencher?</label>
+                                            <div class="sx45">
+                                                <input type="number" id="auto-porcentagem" min="1" max="100" value="80" class="sx155">
+                                                <button id="btn-aplicar-auto" class="btn-admin sx156">Aplicar</button>
                                             </div>
                                         </div>
                                     </div>
 
-                                    <p style="text-align: center; margin-bottom: 15px; color: var(--text-color); font-family: 'Comfortaa', sans-serif;">Preencha a quantidade de cada prêmio. O restante será preenchido com ⭕.</p>
+                                    <p class="sx157">Preencha a quantidade de cada prêmio. O restante será preenchido com ⭕.</p>
                                     
-                                    <div class="output-container" style="display: block; margin-bottom: 15px;">
-                                        <pre id="resultado-batalha-board" style="margin-bottom: 0; font-size: 18px; line-height: 1.4;"></pre>
+                                    <div class="output-container sx158">
+                                        <pre id="resultado-batalha-board" class="sx159"></pre>
                                     </div>
 
-                                    <div style="display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap;">
-                                        <button id="btn-randomizar-batalha" class="btn-admin" style="margin-top: 0; flex: 1; min-width: 150px;">🎲 Randomizar</button>
-                                        <button id="btn-copiar-batalha" class="btn-admin" style="margin-top: 0; flex: 1; min-width: 150px;">📋 Copiar Batalha</button>
-                                        <button id="btn-copiar-tabela-batalha" class="btn-admin" style="margin-top: 0; flex: 1; min-width: 150px;">📋 Copiar Tabela</button>
-                                        <button id="btn-tela-jogador" class="btn-admin" style="margin-top: 0; flex: 1; min-width: 150px; background-color: #2196F3; border-color: #2196F3; color: #fff;">👁️ Tela do Jogador</button>
+                                    <div class="sx160">
+                                        <button id="btn-randomizar-batalha" class="btn-admin sx161">🎲 Randomizar</button>
+                                        <button id="btn-copiar-batalha" class="btn-admin sx161">📋 Copiar Batalha</button>
+                                        <button id="btn-copiar-tabela-batalha" class="btn-admin sx161">📋 Copiar Tabela</button>
+                                        <button id="btn-tela-jogador" class="btn-admin sx162">👁️ Tela do Jogador</button>
                                         <button id="btn-copiar-resultado-atual" class="btn-admin" style="margin-top: 0; flex: 1; min-width: 150px; display: none; background-color: #9C27B0; border-color: #9C27B0; color: #fff;">📋 Copiar Resultado Atual</button>
                                     </div>
 
-                                    <div style="text-align: center; margin-bottom: 15px; font-family: 'Quantico', sans-serif; font-size: 18px; color: var(--text-color);">
+                                    <div class="sx163">
                                         Total: <span id="batalha-total">0</span> / <span id="batalha-max">81</span>
                                     </div>
 
-                                    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;">
-                                        <div class="input-group" style="margin-bottom: 0;"><label>⚜️ Rei</label><input type="number" class="batalha-input" data-id="rei" min="0" max="81" placeholder="0"></div>
-                                        <div class="input-group" style="margin-bottom: 0;"><label>🧑‍🧑‍🧒 50 NPCs</label><input type="number" class="batalha-input" data-id="npc50" min="0" max="81" placeholder="0"></div>
-                                        <div class="input-group" style="margin-bottom: 0;"><label>🧑‍🧑‍🧒‍🧒 100 NPCs</label><input type="number" class="batalha-input" data-id="npc100" min="0" max="81" placeholder="0"></div>
-                                        <div class="input-group" style="margin-bottom: 0;"><label>🚹 Especial</label><input type="number" class="batalha-input" data-id="esp" min="0" max="81" placeholder="0"></div>
-                                        <div class="input-group" style="margin-bottom: 0;"><label>🪙 25M</label><input type="number" class="batalha-input" data-id="25m" min="0" max="81" placeholder="0"></div>
-                                        <div class="input-group" style="margin-bottom: 0;"><label>💸 75M</label><input type="number" class="batalha-input" data-id="75m" min="0" max="81" placeholder="0"></div>
-                                        <div class="input-group" style="margin-bottom: 0;"><label>💰 150M</label><input type="number" class="batalha-input" data-id="150m" min="0" max="81" placeholder="0"></div>
-                                        <div class="input-group" style="margin-bottom: 0;"><label>🆓 Treino</label><input type="number" class="batalha-input" data-id="treino" min="0" max="81" placeholder="0"></div>
-                                        <div class="input-group" style="margin-bottom: 0;"><label>🆕 Redistribuição</label><input type="number" class="batalha-input" data-id="redis" min="0" max="81" placeholder="0"></div>
-                                        <div class="input-group" style="margin-bottom: 0;"><label>🆒 Navegação</label><input type="number" class="batalha-input" data-id="nav" min="0" max="81" placeholder="0"></div>
-                                        <div class="input-group" style="margin-bottom: 0;"><label>🆙 Linhagem</label><input type="number" class="batalha-input" data-id="linhagem" min="0" max="81" placeholder="0"></div>
-                                        <div class="input-group" style="margin-bottom: 0;"><label>❌ Perde Tudo</label><input type="number" class="batalha-input" data-id="perde" min="0" max="81" placeholder="0"></div>
-                                        <div class="input-group" style="margin-bottom: 0;"><label>♻️ Roubar</label><input type="number" class="batalha-input" data-id="roubar" min="0" max="81" placeholder="0"></div>
-                                        <div class="input-group" style="margin-bottom: 0;"><label>🚤 Escuna</label><input type="number" class="batalha-input" data-id="escuna" min="0" max="81" placeholder="0"></div>
-                                        <div class="input-group" style="margin-bottom: 0;"><label>🛥️ Brigue</label><input type="number" class="batalha-input" data-id="brigue" min="0" max="81" placeholder="0"></div>
-                                        <div class="input-group" style="margin-bottom: 0;"><label>🛳️ Caravela</label><input type="number" class="batalha-input" data-id="caravela" min="0" max="81" placeholder="0"></div>
-                                        <div class="input-group" style="margin-bottom: 0;"><label>🔪 Meitō</label><input type="number" class="batalha-input" data-id="meito" min="0" max="81" placeholder="0"></div>
-                                        <div class="input-group" style="margin-bottom: 0;"><label>🍆 Zoan</label><input type="number" class="batalha-input" data-id="zoan" min="0" max="81" placeholder="0"></div>
-                                        <div class="input-group" style="margin-bottom: 0;"><label>🍑 Paramecia</label><input type="number" class="batalha-input" data-id="para" min="0" max="81" placeholder="0"></div>
+                                    <div class="sx164">
+                                        <div class="input-group sx31"><label>⚜️ Rei</label><input type="number" class="batalha-input" data-id="rei" min="0" max="81" placeholder="0"></div>
+                                        <div class="input-group sx31"><label>🧑‍🧑‍🧒 50 NPCs</label><input type="number" class="batalha-input" data-id="npc50" min="0" max="81" placeholder="0"></div>
+                                        <div class="input-group sx31"><label>🧑‍🧑‍🧒‍🧒 100 NPCs</label><input type="number" class="batalha-input" data-id="npc100" min="0" max="81" placeholder="0"></div>
+                                        <div class="input-group sx31"><label>🚹 Especial</label><input type="number" class="batalha-input" data-id="esp" min="0" max="81" placeholder="0"></div>
+                                        <div class="input-group sx31"><label>🪙 25M</label><input type="number" class="batalha-input" data-id="25m" min="0" max="81" placeholder="0"></div>
+                                        <div class="input-group sx31"><label>💸 75M</label><input type="number" class="batalha-input" data-id="75m" min="0" max="81" placeholder="0"></div>
+                                        <div class="input-group sx31"><label>💰 150M</label><input type="number" class="batalha-input" data-id="150m" min="0" max="81" placeholder="0"></div>
+                                        <div class="input-group sx31"><label>🆓 Treino</label><input type="number" class="batalha-input" data-id="treino" min="0" max="81" placeholder="0"></div>
+                                        <div class="input-group sx31"><label>🆕 Redistribuição</label><input type="number" class="batalha-input" data-id="redis" min="0" max="81" placeholder="0"></div>
+                                        <div class="input-group sx31"><label>🆒 Navegação</label><input type="number" class="batalha-input" data-id="nav" min="0" max="81" placeholder="0"></div>
+                                        <div class="input-group sx31"><label>🆙 Linhagem</label><input type="number" class="batalha-input" data-id="linhagem" min="0" max="81" placeholder="0"></div>
+                                        <div class="input-group sx31"><label>❌ Perde Tudo</label><input type="number" class="batalha-input" data-id="perde" min="0" max="81" placeholder="0"></div>
+                                        <div class="input-group sx31"><label>♻️ Roubar</label><input type="number" class="batalha-input" data-id="roubar" min="0" max="81" placeholder="0"></div>
+                                        <div class="input-group sx31"><label>🚤 Escuna</label><input type="number" class="batalha-input" data-id="escuna" min="0" max="81" placeholder="0"></div>
+                                        <div class="input-group sx31"><label>🛥️ Brigue</label><input type="number" class="batalha-input" data-id="brigue" min="0" max="81" placeholder="0"></div>
+                                        <div class="input-group sx31"><label>🛳️ Caravela</label><input type="number" class="batalha-input" data-id="caravela" min="0" max="81" placeholder="0"></div>
+                                        <div class="input-group sx31"><label>🔪 Meitō</label><input type="number" class="batalha-input" data-id="meito" min="0" max="81" placeholder="0"></div>
+                                        <div class="input-group sx31"><label>🍆 Zoan</label><input type="number" class="batalha-input" data-id="zoan" min="0" max="81" placeholder="0"></div>
+                                        <div class="input-group sx31"><label>🍑 Paramecia</label><input type="number" class="batalha-input" data-id="para" min="0" max="81" placeholder="0"></div>
                                     </div>
                                     
-                                    <hr style="border: 1px dashed var(--sidebar-border); margin: 30px 0;">
-                                    <h3 style="text-align: center; color: var(--accent-color); font-family: 'Quantico', sans-serif; margin-bottom: 20px;">Resultados dos Jogadores</h3>
+                                    <hr class="sx165">
+                                    <h3 class="sx166">Resultados dos Jogadores</h3>
                                     
-                                    <div id="container-batalha-jogadores" style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 15px;">
-                                        <div class="batalha-jogador-row" style="display: flex; gap: 10px; align-items: center;">
-                                            <button class="btn-mover-cima-jogador btn-admin" style="margin: 0; padding: 10px; width: auto; background-color: transparent; border-color: var(--sidebar-border);" title="Mover para cima">⬆️</button>
-                                            <button class="btn-mover-baixo-jogador btn-admin" style="margin: 0; padding: 10px; width: auto; background-color: transparent; border-color: var(--sidebar-border);" title="Mover para baixo">⬇️</button>
-                                            <input type="text" class="batalha-jogador-nome" placeholder="Nome do Jogador" style="flex: 1; padding: 12px; border-radius: 8px; border: 1px solid var(--sidebar-border); background: var(--bg-color); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
-                                            <input type="text" class="batalha-jogador-emojis" placeholder="Emojis (Ex: 🪙🆒🆕🆓💸)" style="flex: 2; padding: 12px; border-radius: 8px; border: 1px solid var(--sidebar-border); background: var(--bg-color); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
-                                            <button class="btn-roubar-jogador btn-admin" style="margin: 0; padding: 10px 15px; width: auto; background-color: transparent; border-color: var(--sidebar-border);" title="Usar Roubar">♻️</button>
-                                            <button class="btn-remover-jogador-batalha btn-clear-admin" style="margin: 0; padding: 10px 15px; width: auto;">❌</button>
+                                    <div id="container-batalha-jogadores" class="sx167">
+                                        <div class="batalha-jogador-row sx58">
+                                            <button class="btn-mover-cima-jogador btn-admin sx79" title="Mover para cima">⬆️</button>
+                                            <button class="btn-mover-baixo-jogador btn-admin sx79" title="Mover para baixo">⬇️</button>
+                                            <input type="text" class="batalha-jogador-nome sx80" placeholder="Nome do Jogador">
+                                            <input type="text" class="batalha-jogador-emojis sx81" placeholder="Emojis (Exemplo: 🪙🆒🆕🆓💸)">
+                                            <button class="btn-roubar-jogador btn-admin sx82" title="Usar Roubar">♻️</button>
+                                            <button class="btn-remover-jogador-batalha btn-clear-admin sx83">❌</button>
                                         </div>
                                     </div>
 
-                                    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-                                        <button id="btn-add-jogador-batalha" class="btn-admin" style="margin-top: 0; padding: 8px; flex: 1; min-width: 150px;">➕ Adicionar Jogador</button>
-                                        <button id="btn-copiar-resultados-jogadores" class="btn-admin" style="margin-top: 0; padding: 8px; flex: 1; min-width: 150px;">📋 Copiar Resultados</button>
+                                    <div class="sx168">
+                                        <button id="btn-add-jogador-batalha" class="btn-admin sx169">➕ Adicionar Jogador</button>
+                                        <button id="btn-copiar-resultados-jogadores" class="btn-admin sx169">📋 Copiar Resultados</button>
                                     </div>
                                 </div>
                             </div>
 
                             <div id="container-eventos-bingo" class="category-section-eventos" style="display: none;">
                                 <div id="admin-generator-bingo">
-                                    <h3 style="font-family: 'Quantico', sans-serif; color: var(--accent-color); text-align: center; margin-bottom: 15px;">🎟️ Cartela</h3>
-                                    <p style="text-align: center; margin-bottom: 15px; color: var(--text-color); font-family: 'Comfortaa', sans-serif;">Digite os números de 00 a 99 ou clique em Randomizar. Casas vazias aparecem como x.</p>
+                                    <h3 class="sx170">🎟️ Cartela</h3>
+                                    <p class="sx157">Digite os números de 00 a 99 ou clique em Randomizar. Casas vazias aparecem como x.</p>
 
-                                    <div id="bingo-grid" style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; max-width: 360px; margin: 0 auto 10px auto;"></div>
+                                    <div id="bingo-grid" class="sx171"></div>
                                     <p id="bingo-aviso-repetidos" style="display: none; text-align: center; color: #f44336; font-family: 'Comfortaa', sans-serif; font-size: 14px; margin-bottom: 10px;">⚠️ Há números repetidos na cartela (marcados em vermelho).</p>
 
-                                    <div class="output-container" style="display: block; margin-bottom: 15px;">
-                                        <pre id="bingo-cartela-texto" class="active" style="margin-bottom: 0;"></pre>
+                                    <div class="output-container sx158">
+                                        <pre id="bingo-cartela-texto" class="active sx31"></pre>
                                     </div>
 
-                                    <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 10px;">
-                                        <button id="bingo-btn-randomizar" class="btn-admin" style="margin-top: 0; flex: 1; min-width: 150px;">🎲 Randomizar Cartela</button>
-                                        <button id="bingo-btn-limpar" class="btn-clear-admin" style="margin-top: 0; flex: 1; min-width: 150px;">🧹 Limpar Cartela</button>
-                                        <button id="bingo-btn-copiar" class="btn-admin" style="margin-top: 0; flex: 1; min-width: 150px;">📋 Copiar Cartela</button>
+                                    <div class="sx172">
+                                        <button id="bingo-btn-randomizar" class="btn-admin sx161">🎲 Randomizar Cartela</button>
+                                        <button id="bingo-btn-limpar" class="btn-clear-admin sx161">🧹 Limpar Cartela</button>
+                                        <button id="bingo-btn-copiar" class="btn-admin sx161">📋 Copiar Cartela</button>
                                     </div>
 
-                                    <hr style="border: 1px dashed var(--sidebar-border); margin: 30px 0;">
+                                    <hr class="sx165">
 
-                                    <h3 style="font-family: 'Quantico', sans-serif; color: var(--accent-color); text-align: center; margin-bottom: 15px;">🎰 Sorteio dos Números</h3>
+                                    <h3 class="sx170">🎰 Sorteio dos Números</h3>
 
-                                    <div id="bingo-ultimo" style="text-align: center; font-family: 'Quantico', sans-serif; margin-bottom: 15px;">
-                                        <div style="font-size: 14px; color: var(--text-color); opacity: 0.8;">Último número sorteado</div>
-                                        <div id="bingo-ultimo-num" style="font-size: 64px; line-height: 1.1; color: var(--accent-color);">--</div>
+                                    <div id="bingo-ultimo" class="sx173">
+                                        <div class="sx174">Último número sorteado</div>
+                                        <div id="bingo-ultimo-num" class="sx175">--</div>
                                     </div>
 
-                                    <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 10px;">
-                                        <button id="bingo-btn-sortear-um" class="btn-admin" style="margin-top: 0; flex: 1; min-width: 200px;">Sortear o Primeiro Número</button>
-                                        <button id="bingo-btn-sortear-todos" class="btn-admin" style="margin-top: 0; flex: 1; min-width: 200px;">Sortear Todos os Números Restantes</button>
-                                        <button id="bingo-btn-reiniciar" class="btn-clear-admin" style="margin-top: 0; flex: 1; min-width: 150px;">🔄 Reiniciar Sorteio</button>
+                                    <div class="sx172">
+                                        <button id="bingo-btn-sortear-um" class="btn-admin sx176">Sortear o Primeiro Número</button>
+                                        <button id="bingo-btn-sortear-todos" class="btn-admin sx176">Sortear Todos os Números Restantes</button>
+                                        <button id="bingo-btn-reiniciar" class="btn-clear-admin sx161">🔄 Reiniciar Sorteio</button>
                                     </div>
 
-                                    <div style="text-align: center; margin-bottom: 10px; font-family: 'Quantico', sans-serif; font-size: 16px; color: var(--text-color);">
+                                    <div class="sx177">
                                         Sorteados: <span id="bingo-contagem">0</span> / 100
                                     </div>
 
-                                    <div id="bingo-sorteados" style="display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-bottom: 15px;"></div>
+                                    <div id="bingo-sorteados" class="sx178"></div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- RECOMPENSAS -->
                 <div class="rank-box">
-                    <h2 class="title-quantico rank-title toggle-title collapsed" style="font-size: 26px; border: none; padding: 0; margin-top: 30px; cursor: pointer;">
+                    <h2 class="title-quantico rank-title toggle-title collapsed sx143">
                         RECOMPENSAS <span class="toggle-icon">▼</span>
                     </h2>
                     
                     <div class="toggle-content collapsed">
                         <div class="admin-generator-box">
                             <div class="input-group">
-                                <select id="select-recompensas" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; cursor: pointer; transition: border-color 0.3s ease; margin-bottom: 20px;">
+                                <select id="select-recompensas" class="sx144">
                                     <option value="aniversario">Aniversário</option>
                                     <option value="cacada">Caçadas</option>
                                     <option value="dominacao">Dominações</option>
@@ -325,10 +391,10 @@
                                 <div id="admin-generator-aniversario">
                                     <div class="input-group">
                                         <label for="textoAniversario">Texto de Aniversário</label>
-                                        <textarea id="textoAniversario" class="contador-textarea" placeholder="Escreva o texto aqui..." rows="1" style="width: 100%; height: 36px; line-height: 1.5; padding: 6px 12px; resize: none; overflow-y: hidden;" oninput="this.style.height = 'auto'; this.style.height = (this.scrollHeight) + 'px'"></textarea>
+                                        <textarea id="textoAniversario" class="contador-textarea sx179" placeholder="Escreva o texto aqui..." rows="1"></textarea>
                                     </div>
-                                    <div class="admin-checkbox-group" style="margin-bottom: 15px;">
-                                        <label><input type="checkbox" id="checkCompartilhouAniversario" style="width: auto; height: auto; padding: 0;"> Compartilhou?</label>
+                                    <div class="admin-checkbox-group sx37">
+                                        <label><input type="checkbox" id="checkCompartilhouAniversario" class="sx32"> Compartilhou?</label>
                                     </div>
                                     <div class="output-container">
                                         <pre id="resultadoAniversario" class="active" style="display: none;"></pre>
@@ -341,46 +407,51 @@
                                 <div id="admin-generator-cacada">
                                     <div class="input-group">
                                         <label id="label-procurados-cacados">Procurado Caçado</label>
-                                        <div id="container-procurados" style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 10px;">
-                                            <div class="procurado-row" style="display: flex; gap: 10px;">
-                                                <select class="select-procurado" style="flex: 2;">
+                                        <div id="container-procurados" class="sx180">
+                                            <div class="procurado-row sx45">
+                                                <select class="select-procurado sx29">
                                                     <option value="" disabled selected>Carregando procurados...</option>
                                                 </select>
                                                 <input type="text" class="input-procurado-manual" placeholder="Procurado (Manual)" style="flex: 2; display: none;">
                                                 <input type="text" class="input-valor-manual" placeholder="Recompensa (฿)" style="flex: 1; display: none;">
                                             </div>
                                         </div>
-                                        <div style="display: flex; gap: 10px;">
-                                            <button id="btn-add-procurado" class="btn-admin" style="margin-top: 0; padding: 8px;">➕ Adicionar</button>
-                                            <button id="btn-rem-procurado" class="btn-clear-admin" style="margin-top: 0; padding: 8px;">➖ Remover</button>
+                                        <div class="sx45">
+                                            <button id="btn-add-procurado" class="btn-admin sx181">➕ Adicionar</button>
+                                            <button id="btn-rem-procurado" class="btn-clear-admin sx181">➖ Remover</button>
                                         </div>
                                     </div>
                                     
-                                    <div class="input-group" style="margin-top: 15px;">
+                                    <div class="input-group sx48">
                                         <label id="label-jogadores-cacadores">Jogador Caçador</label>
-                                        <div id="container-jogadores-cacada" style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 10px;">
-                                            <div class="jogador-row" style="border: 1px dashed var(--sidebar-border); padding: 15px; border-radius: var(--border-radius);">
-                                                <input type="text" class="nome-jogador-cacada" placeholder="Nome do Jogador" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; margin-bottom: 10px;">
-                                                <div class="admin-checkbox-group" style="margin-bottom: 0;">
-                                                    <label><input type="checkbox" class="check-haki-cacada" style="width: auto; height: auto; padding: 0;"> Tem Haki?</label>
-                                                    <label><input type="checkbox" class="check-akuma-cacada" style="width: auto; height: auto; padding: 0;"> Tem Fruta?</label>
-                                                    <label><input type="checkbox" class="check-40k-cacada" style="width: auto; height: auto; padding: 0;"> <span class="lbl-40k-cacada">Tem 40.000 pontos ou mais?</span></label>
+                                        <div id="container-jogadores-cacada" class="sx180">
+                                            <div class="jogador-row sx89">
+                                                <input type="text" class="nome-jogador-cacada sx30" placeholder="Nome do Jogador">
+                                                <div class="admin-checkbox-group sx31">
+                                                    <label><input type="checkbox" class="check-haki-cacada sx32"> Tem Haki?</label>
+                                                    <label><input type="checkbox" class="check-akuma-cacada sx32"> Tem Fruta?</label>
+                                                    <label><input type="checkbox" class="check-40k-cacada sx32"> <span class="lbl-40k-cacada">Tem 40.000 pontos ou mais?</span></label>
+                                                </div>
+                                                <div class="input-group sx35">
+                                                    <label>Porcentagem da recompensa do procurado na cabeça (0 a 50)</label>
+                                                    <input type="number" class="pct-cabeca-cacada sx36" min="0" max="50" step="1" value="0">
+                                                    <small class="dica-pct-cabeca-cacada"></small>
                                                 </div>
                                             </div>
                                         </div>
-                                        <div style="display: flex; gap: 10px;">
-                                            <button id="btn-add-jogador-cacada" class="btn-admin" style="margin-top: 0; padding: 8px;">➕ Adicionar</button>
-                                            <button id="btn-rem-jogador-cacada" class="btn-clear-admin" style="margin-top: 0; padding: 8px;">➖ Remover</button>
+                                        <div class="sx45">
+                                            <button id="btn-add-jogador-cacada" class="btn-admin sx181">➕ Adicionar</button>
+                                            <button id="btn-rem-jogador-cacada" class="btn-clear-admin sx181">➖ Remover</button>
                                         </div>
                                     </div>
 
-                                    <div class="admin-checkbox-group" style="margin-bottom: 15px;">
+                                    <div class="admin-checkbox-group sx37">
                                         <label><input type="checkbox" id="checkNarradorVenceuCacada"> Narrador Venceu?</label>
                                     </div>
 
                                     <div class="input-group">
                                         <label for="narradoresCacada">Número de Narradores</label>
-                                        <input type="number" id="narradoresCacada" value="1" min="1" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
+                                        <input type="number" id="narradoresCacada" value="1" min="1" class="sx36">
                                     </div>
 
                                     <div id="container-nomes-narradores">
@@ -402,14 +473,14 @@
                                 <div id="admin-generator-dominacao">
                                     <div class="input-group">
                                         <label for="selectIlhaDominacao">Ilha Dominada</label>
-                                        <select id="selectIlhaDominacao" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
+                                        <select id="selectIlhaDominacao" class="sx36">
                                             <option value="" disabled selected>Carregando ilhas...</option>
                                         </select>
                                     </div>
 
                                     <div class="input-group" id="container-ilha-manual-dom" style="display: none;">
-                                        <input type="text" id="inputIlhaManualDom" placeholder="Nome da Ilha (Manual)" style="margin-bottom: 10px;">
-                                        <select id="selectMarManualDom" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
+                                        <input type="text" id="inputIlhaManualDom" placeholder="Nome da Ilha (Manual)" class="sx17">
+                                        <select id="selectMarManualDom" class="sx36">
                                             <option value="East Blue">East Blue</option>
                                             <option value="South Blue">South Blue</option>
                                             <option value="West Blue">West Blue</option>
@@ -420,45 +491,45 @@
                                         </select>
                                     </div>
 
-                                    <div class="admin-checkbox-group" style="margin-bottom: 15px; align-items: center; display: flex; gap: 10px;">
-                                        <label style="flex: 1;"><input type="checkbox" id="checkGanhouPtsDom" checked> Recebe Pontos?</label>
-                                        <input type="text" id="inputPtsDom" placeholder="Pontos (ver limites do Mar)" style="flex: 2; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
+                                    <div class="admin-checkbox-group sx182">
+                                        <label class="sx47"><input type="checkbox" id="checkGanhouPtsDom" checked> Recebe Pontos?</label>
+                                        <input type="text" id="inputPtsDom" placeholder="Pontos (ver limites do Mar)" class="sx183">
                                     </div>
 
-                                    <div class="admin-checkbox-group" style="margin-bottom: 15px; align-items: center; display: flex; gap: 10px;">
-                                        <label style="flex: 1;"><input type="checkbox" id="checkGanhouBerriesDom" checked> Recebe Berries?</label>
-                                        <input type="text" id="inputBerriesDom" placeholder="Berries (ver limites do Mar)" style="flex: 2; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
+                                    <div class="admin-checkbox-group sx182">
+                                        <label class="sx47"><input type="checkbox" id="checkGanhouBerriesDom" checked> Recebe Berries?</label>
+                                        <input type="text" id="inputBerriesDom" placeholder="Berries (ver limites do Mar)" class="sx183">
                                     </div>
 
-                                    <div class="admin-checkbox-group" style="margin-bottom: 20px;">
+                                    <div class="admin-checkbox-group sx184">
                                         <label><input type="checkbox" id="checkGanhouNPCDom" checked> Recebe NPCs Comuns?</label>
                                     </div>
 
-                                    <div class="input-group" style="margin-top: 15px;">
+                                    <div class="input-group sx48">
                                         <label id="label-jogadores-dominacao">Jogador Dominador</label>
-                                        <div id="container-jogadores-dominacao" style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 10px;">
-                                            <div class="jogador-row-dom" style="border: 1px dashed var(--sidebar-border); padding: 15px; border-radius: var(--border-radius);">
-                                                <input type="text" class="nome-jogador-dominacao" placeholder="Nome do Jogador" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; margin-bottom: 10px;">
-                                                <div class="admin-checkbox-group" style="margin-bottom: 0;">
-                                                    <label><input type="checkbox" class="check-haki-dominacao" style="width: auto; height: auto; padding: 0;"> Tem Haki?</label>
-                                                    <label><input type="checkbox" class="check-akuma-dominacao" style="width: auto; height: auto; padding: 0;"> Tem Fruta?</label>
-                                                    <label><input type="checkbox" class="check-40k-dominacao" style="width: auto; height: auto; padding: 0;"> <span class="lbl-40k-dom">Tem 40.000 pontos ou mais?</span></label>
+                                        <div id="container-jogadores-dominacao" class="sx180">
+                                            <div class="jogador-row-dom sx89">
+                                                <input type="text" class="nome-jogador-dominacao sx30" placeholder="Nome do Jogador">
+                                                <div class="admin-checkbox-group sx31">
+                                                    <label><input type="checkbox" class="check-haki-dominacao sx32"> Tem Haki?</label>
+                                                    <label><input type="checkbox" class="check-akuma-dominacao sx32"> Tem Fruta?</label>
+                                                    <label><input type="checkbox" class="check-40k-dominacao sx32"> <span class="lbl-40k-dom">Tem 40.000 pontos ou mais?</span></label>
                                                 </div>
                                             </div>
                                         </div>
-                                        <div style="display: flex; gap: 10px;">
-                                            <button id="btn-add-jogador-dominacao" class="btn-admin" style="margin-top: 0; padding: 8px;">➕ Adicionar</button>
-                                            <button id="btn-rem-jogador-dominacao" class="btn-clear-admin" style="margin-top: 0; padding: 8px;">➖ Remover</button>
+                                        <div class="sx45">
+                                            <button id="btn-add-jogador-dominacao" class="btn-admin sx181">➕ Adicionar</button>
+                                            <button id="btn-rem-jogador-dominacao" class="btn-clear-admin sx181">➖ Remover</button>
                                         </div>
                                     </div>
 
-                                    <div class="admin-checkbox-group" style="margin-bottom: 15px;">
+                                    <div class="admin-checkbox-group sx37">
                                         <label><input type="checkbox" id="checkNarradorVenceuDom"> Narrador Venceu?</label>
                                     </div>
 
                                     <div class="input-group">
                                         <label for="narradoresDominacao">Número de Narradores</label>
-                                        <input type="number" id="narradoresDominacao" value="1" min="1" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
+                                        <input type="number" id="narradoresDominacao" value="1" min="1" class="sx36">
                                     </div>
 
                                     <div id="container-nomes-narradores-dominacao">
@@ -480,31 +551,31 @@
                                 <div id="admin-generator-extra">
                                     <div class="input-group">
                                         <label for="pontosBase">Pontos de Atributo</label>
-                                        <input type="text" id="pontosBase" placeholder="Ex: 2.000">
+                                        <input type="text" id="pontosBase" placeholder="Exemplo: 2.000">
                                     </div>
 
                                     <div class="input-group">
                                         <label for="extra-mar">Mar Atual</label>
-                                        <select id="extra-mar" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
+                                        <select id="extra-mar" class="sx36">
                                             <option value="outros">Paraíso / Novo Mundo / Calm Belt</option>
                                             <option value="blues">Blues (East, West, North, South)</option>
                                         </select>
                                     </div>
 
                                     <div class="admin-checkbox-group">
-                                        <label><input type="checkbox" id="checkHaki" style="width: auto; height: auto; padding: 0;"> Tem Haki?</label>
-                                        <label><input type="checkbox" id="checkAkuma" style="width: auto; height: auto; padding: 0;"> Tem Fruta?</label>
-                                        <label><input type="checkbox" id="check40k" style="width: auto; height: auto; padding: 0;"> <span id="lbl-40k-extra">Tem 40.000 pontos ou mais?</span></label>
+                                        <label><input type="checkbox" id="checkHaki" class="sx32"> Tem Haki?</label>
+                                        <label><input type="checkbox" id="checkAkuma" class="sx32"> Tem Fruta?</label>
+                                        <label><input type="checkbox" id="check40k" class="sx32"> <span id="lbl-40k-extra">Tem 40.000 pontos ou mais?</span></label>
                                     </div>
 
                                     <div class="input-group">
                                         <label>Barco Conquistado</label>
                                         <div class="admin-checkbox-group" id="radios-barco">
-                                            <label><input type="radio" name="barco" value="Bote" style="width: auto; height: auto; padding: 0;"> Bote</label>
-                                            <label><input type="radio" name="barco" value="Barco Pesqueiro" style="width: auto; height: auto; padding: 0;"> Barco Pesqueiro</label>
-                                            <label><input type="radio" name="barco" value="Escuna" style="width: auto; height: auto; padding: 0;"> Escuna</label>
-                                            <label><input type="radio" name="barco" value="Brigue" style="width: auto; height: auto; padding: 0;"> Brigue</label>
-                                            <label><input type="radio" name="barco" value="Caravela" style="width: auto; height: auto; padding: 0;"> Caravela</label>
+                                            <label><input type="radio" name="barco" value="Bote" class="sx32"> Bote</label>
+                                            <label><input type="radio" name="barco" value="Barco Pesqueiro" class="sx32"> Barco Pesqueiro</label>
+                                            <label><input type="radio" name="barco" value="Escuna" class="sx32"> Escuna</label>
+                                            <label><input type="radio" name="barco" value="Brigue" class="sx32"> Brigue</label>
+                                            <label><input type="radio" name="barco" value="Caravela" class="sx32"> Caravela</label>
                                         </div>
                                         <button class="btn-clear-admin" id="btn-clear-barco">Desmarcar Barco</button>
                                     </div>
@@ -560,7 +631,7 @@
                                 <div id="admin-generator-missao-narrada">
                                     <div class="input-group">
                                         <label for="mn-org">Organização</label>
-                                        <select id="mn-org" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
+                                        <select id="mn-org" class="sx36">
                                             <option value="governo">Governo Mundial</option>
                                             <option value="marinha">Marinha</option>
                                             <option value="vpr">Vanguarda Popular Revolucionária</option>
@@ -569,39 +640,39 @@
 
                                     <div class="input-group">
                                         <label for="mn-nivel" id="mn-nivel-label">Nível da Missão</label>
-                                        <select id="mn-nivel" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif;"></select>
+                                        <select id="mn-nivel" class="sx36"></select>
                                     </div>
 
-                                    <div class="admin-checkbox-group" style="margin-bottom: 15px;">
-                                        <label><input type="checkbox" id="mn-anormalidade" style="width: auto; height: auto; padding: 0;"> Missão de Anormalidade?</label>
+                                    <div class="admin-checkbox-group sx37">
+                                        <label><input type="checkbox" id="mn-anormalidade" class="sx32"> Missão de Anormalidade?</label>
                                     </div>
 
                                     <div class="input-group" id="mn-ego-box" style="display: none;">
                                         <label for="mn-ego">Nível dos Equipamentos E.G.O. desbloqueados</label>
-                                        <select id="mn-ego" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif;"></select>
+                                        <select id="mn-ego" class="sx36"></select>
                                     </div>
 
-                                    <div class="input-group" style="margin-top: 15px;">
+                                    <div class="input-group sx48">
                                         <label>Jogadores</label>
-                                        <div id="mn-jogadores" style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 10px;">
-                                            <div class="mn-jogador-row" style="border: 1px dashed var(--sidebar-border); padding: 15px; border-radius: var(--border-radius);">
-                                                <input type="text" class="mn-nome-jogador" placeholder="Nome do Personagem" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; margin-bottom: 10px;">
-                                                <div class="admin-checkbox-group" style="margin-bottom: 0;">
-                                                    <label><input type="checkbox" class="mn-haki" style="width: auto; height: auto; padding: 0;"> Tem Haki?</label>
-                                                    <label><input type="checkbox" class="mn-akuma" style="width: auto; height: auto; padding: 0;"> Tem Fruta?</label>
-                                                    <label><input type="checkbox" class="mn-40k" style="width: auto; height: auto; padding: 0;"> Tem 40.000 pontos ou mais?</label>
+                                        <div id="mn-jogadores" class="sx180">
+                                            <div class="mn-jogador-row sx89">
+                                                <input type="text" class="mn-nome-jogador sx30" placeholder="Nome do Personagem">
+                                                <div class="admin-checkbox-group sx31">
+                                                    <label><input type="checkbox" class="mn-haki sx32"> Tem Haki?</label>
+                                                    <label><input type="checkbox" class="mn-akuma sx32"> Tem Fruta?</label>
+                                                    <label><input type="checkbox" class="mn-40k sx32"> Tem 40.000 pontos ou mais?</label>
                                                 </div>
                                             </div>
                                         </div>
-                                        <div style="display: flex; gap: 10px;">
-                                            <button id="mn-btn-add-jogador" class="btn-admin" style="margin-top: 0; padding: 8px;">➕ Adicionar</button>
-                                            <button id="mn-btn-rem-jogador" class="btn-clear-admin" style="margin-top: 0; padding: 8px;">➖ Remover</button>
+                                        <div class="sx45">
+                                            <button id="mn-btn-add-jogador" class="btn-admin sx181">➕ Adicionar</button>
+                                            <button id="mn-btn-rem-jogador" class="btn-clear-admin sx181">➖ Remover</button>
                                         </div>
                                     </div>
 
                                     <div class="input-group">
                                         <label for="mn-num-narradores">Número de Narradores</label>
-                                        <input type="number" id="mn-num-narradores" value="1" min="1" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
+                                        <input type="number" id="mn-num-narradores" value="1" min="1" class="sx36">
                                     </div>
 
                                     <div id="mn-nomes-narradores"></div>
@@ -617,16 +688,15 @@
                     </div>
                 </div>
 
-                <!-- STAFF -->
                 <div class="rank-box">
-                    <h2 class="title-quantico rank-title toggle-title collapsed" style="font-size: 26px; border: none; padding: 0; margin-top: 30px; cursor: pointer;">
+                    <h2 class="title-quantico rank-title toggle-title collapsed sx143">
                         STAFF <span class="toggle-icon">▼</span>
                     </h2>
                     
                     <div class="toggle-content collapsed">
                         <div class="admin-generator-box">
                             <div class="input-group">
-                                <select id="select-staff" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background-color: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif; cursor: pointer; transition: border-color 0.3s ease; margin-bottom: 20px;">
+                                <select id="select-staff" class="sx144">
                                     <option value="cartaz">Cartaz de Procurado</option>
                                     <option value="akuma">Sorteador de Akuma no Mi</option>
                                     <option value="sangue">Sorteador de Tipo Sanguíneo</option>
@@ -634,74 +704,51 @@
                             </div>
 
                             <div id="container-staff-cartaz" class="category-section-staff">
-                                <div style="text-align: center;">
-                                    <style>
-                                        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap');
-                                        
-                                        .cartaz-container {
-                                            position: relative;
-                                            width: 100%;
-                                            max-width: 350px;
-                                            margin: 0 auto 20px auto;
-                                            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-                                            border-radius: 4px;
-                                            overflow: hidden;
-                                            background: #e4d5b7;
-                                        }
-                                        #cartaz-canvas {
-                                            width: 100%;
-                                            height: auto;
-                                            display: block;
-                                            cursor: grab;
-                                        }
-                                        #cartaz-canvas:active {
-                                            cursor: grabbing;
-                                        }
-                                    </style>
+                                <div class="sx106">
 
                                     <div class="cartaz-container">
                                         <canvas id="cartaz-canvas" width="700" height="914"></canvas>
                                     </div>
                                     
-                                    <div class="input-group" style="text-align: left;">
+                                    <div class="input-group sx185">
                                         <label>Imagem de Fundo (Envie, cole com Ctrl+V ou use o botão. Mova tocando no cartaz)</label>
-                                        <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: stretch;">
+                                        <div class="sx186">
                                             <input type="file" id="cartaz-upload" accept="image/*" style="display: none;">
-                                            <button type="button" id="btn-escolher-imagem" class="btn-admin" style="margin: 0; flex: 1; min-width: 140px; padding: 10px; white-space: nowrap;" onclick="document.getElementById('cartaz-upload').click()">📁 Escolher Imagem</button>
-                                            <button id="btn-colar-imagem" class="btn-admin" style="margin: 0; flex: 1; min-width: 140px; padding: 10px; white-space: nowrap;">📋 Colar Imagem</button>
+                                            <button type="button" id="btn-escolher-imagem" class="btn-admin sx187">📁 Escolher Imagem</button>
+                                            <button id="btn-colar-imagem" class="btn-admin sx187">📋 Colar Imagem</button>
                                         </div>
                                     </div>
                                     
-                                    <div class="input-group" style="text-align: left;">
-                                        <label style="margin-bottom: 5px; display: block;">Ajuste da Imagem:</label>
-                                        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
-                                            <span style="font-size: 14px; min-width: 45px;">Zoom:</span>
-                                            <input type="range" id="cartaz-zoom" min="0.01" max="5" step="0.01" value="1" style="flex: 1;">
+                                    <div class="input-group sx185">
+                                        <label class="sx188">Ajuste da Imagem:</label>
+                                        <div class="sx189">
+                                            <span class="sx190">Zoom:</span>
+                                            <input type="range" id="cartaz-zoom" min="0.01" max="5" step="0.01" value="1" class="sx47">
                                         </div>
-                                        <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-                                            <span style="font-size: 14px; min-width: 45px;">Largura:</span>
-                                            <input type="number" id="cartaz-img-w" style="width: 80px; padding: 5px; border: 1px solid var(--sidebar-border); border-radius: 4px; background: var(--sidebar-bg); color: var(--text-color);">
-                                            <span style="font-size: 14px;">Altura:</span>
-                                            <input type="number" id="cartaz-img-h" style="width: 80px; padding: 5px; border: 1px solid var(--sidebar-border); border-radius: 4px; background: var(--sidebar-bg); color: var(--text-color);">
-                                            <label style="font-size: 14px; display: flex; align-items: center; gap: 5px; cursor: pointer;">
+                                        <div class="sx191">
+                                            <span class="sx190">Largura:</span>
+                                            <input type="number" id="cartaz-img-w" class="sx192">
+                                            <span class="sx193">Altura:</span>
+                                            <input type="number" id="cartaz-img-h" class="sx192">
+                                            <label class="sx194">
                                                 <input type="checkbox" id="cartaz-lock-ratio" checked> Proporção
                                             </label>
                                         </div>
                                     </div>
 
-                                    <div class="input-group" style="text-align: left;">
+                                    <div class="input-group sx185">
                                         <label for="cartaz-nome">Nome do Procurado</label>
-                                        <input type="text" id="cartaz-nome" placeholder="Ex: Monkey D. Luffy">
+                                        <input type="text" id="cartaz-nome" placeholder="Exemplo: Nome do Personagem">
                                     </div>
                                     
-                                    <div class="input-group" style="text-align: left;">
+                                    <div class="input-group sx185">
                                         <label for="cartaz-recompensa">Recompensa</label>
-                                        <input type="text" id="cartaz-recompensa" placeholder="Ex: 30.000.000">
+                                        <input type="text" id="cartaz-recompensa" placeholder="Exemplo: 30.000.000">
                                     </div>
 
-                                    <div style="display: flex; gap: 10px; margin-top: 10px;">
-                                        <button id="btn-copiar-cartaz" class="btn-admin" style="flex: 1; margin: 0;">📋 Copiar Cartaz</button>
-                                        <button id="btn-baixar-cartaz" class="btn-admin" style="flex: 1; margin: 0;">📥 Baixar Cartaz</button>
+                                    <div class="sx195">
+                                        <button id="btn-copiar-cartaz" class="btn-admin sx60">📋 Copiar Cartaz</button>
+                                        <button id="btn-baixar-cartaz" class="btn-admin sx60">📥 Baixar Cartaz</button>
                                     </div>
                                 </div>
                             </div>
@@ -710,7 +757,7 @@
                                 <div class="calc-grid">
                                     <div class="input-group">
                                         <label for="sorteio-min">Valor Mínimo</label>
-                                        <input type="text" id="sorteio-min" value="" placeholder="Ex: 100.000.000">
+                                        <input type="text" id="sorteio-min" value="" placeholder="Exemplo: 100.000.000">
                                     </div>
                                     <div class="input-group">
                                         <label for="sorteio-max">Valor Máximo</label>
@@ -720,9 +767,9 @@
                                 <div class="calc-grid">
                                     <div class="input-group">
                                         <label>Quantidade de Frutas (Mín - Máx)</label>
-                                        <div style="display: flex; gap: 10px;">
-                                            <input type="number" id="sorteio-qtd-min" value="1" min="1" max="20" placeholder="Mín" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
-                                            <input type="number" id="sorteio-qtd-max" value="1" min="1" max="20" placeholder="Máx" style="width: 100%; padding: 12px; border: 1px solid var(--sidebar-border); border-radius: var(--border-radius); background: var(--sidebar-bg); color: var(--text-color); font-family: 'Comfortaa', sans-serif;">
+                                        <div class="sx45">
+                                            <input type="number" id="sorteio-qtd-min" value="1" min="1" max="20" placeholder="Mín" class="sx196">
+                                            <input type="number" id="sorteio-qtd-max" value="1" min="1" max="20" placeholder="Máx" class="sx196">
                                         </div>
                                     </div>
                                     <div class="input-group">
@@ -758,7 +805,7 @@
                                     </div>
                                 </div>
                                 
-                                <div class="admin-checkbox-group" style="margin-top: 5px; margin-bottom: 20px;">
+                                <div class="admin-checkbox-group sx197">
                                     <label><input type="checkbox" id="sorteio-incluir-donos"> Incluir Frutas com donos (ou perdidas) no sorteio</label>
                                 </div>
                                 
@@ -766,16 +813,16 @@
                                 <button id="btn-sorteio-semanal" class="btn-admin">Sorteio Semanal Rápido</button>
                                 
                                 <div class="output-container" style="display: none;" id="container-resultado-sorteio">
-                                    <pre id="resultado-sorteio" style="margin-bottom: 15px;"></pre>
-                                    <button id="btn-copiar-sorteio" class="btn-admin" style="margin-top: 0;">Copiar Resultado</button>
+                                    <pre id="resultado-sorteio" class="sx37"></pre>
+                                    <button id="btn-copiar-sorteio" class="btn-admin sx147">Copiar Resultado</button>
                                 </div>
                             </div>
 
                             <div id="container-staff-sangue" class="category-section-staff" style="display: none;">
                                 <button id="btn-sortear-sangue" class="btn-admin">Sortear Tipo Sanguíneo</button>
                                 <div class="output-container" style="display: none;" id="container-resultado-sangue">
-                                    <pre id="resultado-sangue" style="margin-bottom: 15px;"></pre>
-                                    <button id="btn-copiar-sangue" class="btn-admin" style="margin-top: 0;">Copiar Resultado</button>
+                                    <pre id="resultado-sangue" class="sx37"></pre>
+                                    <button id="btn-copiar-sangue" class="btn-admin sx147">Copiar Resultado</button>
                                 </div>
                             </div>
                         </div>

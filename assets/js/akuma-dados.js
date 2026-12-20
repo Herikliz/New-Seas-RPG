@@ -1,13 +1,3 @@
-// =============================================================================
-// DADOS DAS AKUMA NO MI (preços e donos). ESTE É O ÚNICO ARQUIVO PARA EDIÇÃO MANUAL.
-// Ele é carregado pelas páginas ANTES do akuma-fichas.js. O akuma-fichas.js não contém
-// mais nenhum dado de Frutas, então substituí-lo nunca apaga o que você editou aqui.
-// =============================================================================
-
-// =============================================================================
-// PREÇOS DAS AKUMA NO MI (em berries). Para mudar um preço ou incluir uma Fruta,
-// edite/adicione uma linha: {nome: "Nome (descrição)", valor: 100000000},
-// =============================================================================
 window.precosDeAkuma = [
     {nome: "Ame Ame no Mi (Fruta do Melaço)", valor: 1200000000},
     {nome: "Ami Ami no Mi (Fruta da Rede)", valor: 500000000},
@@ -219,85 +209,17 @@ window.precosDeAkuma = [
     {nome: "Zushi Zushi no Mi (Fruta da Gravidade)", valor: 2600000000}
 ];
 
-// =============================================================================
-// DONOS DAS AKUMA NO MI. "Nome da Fruta": "Nome do Dono"
-//   "???"                                   -> tem dono, mas o nome ainda não foi revelado
-//   "Bloqueada"                             -> fora do sorteio; na página não mostra dono
-//   "🔒FRUTA PERDIDA PELO MUNDO🔒"           -> Fruta perdida
-//   "AGORAAGORA"                            -> entra obrigatoriamente no próximo sorteio
-// Fruta que não estiver na lista abaixo é considerada LIVRE.
-// =============================================================================
 window.donosDeAkuma = {
-    "Aro Aro no Mi": "???", // Nerobasta (Quincas)
-    "Baku Baku no Mi": "Rhaast",
-    "Bane Bane no Mi": "???", // Ling Yao (Leandro Moraes)
-    "Batto Batto no Mi, Modelo: Vampiro": "Astarion Ancunín",
-    "Buku Buku no Mi": "Patchouli Quazar",
-    "Chikyū Chikyū no Mi": "Ra's Al Ghul",
-    "Chiyu Chiyu no Mi": "Bloqueada",
-    "Deka Deka no Mi": "Valkaria Laufey",
-    "Doa Doa no Mi": "Chester",
-    "Fude Fude no Mi": "Thomeraux Gan",
-    "Fuwa Fuwa no Mi": "Satoshi Fujiwara",
-    "Gasha Gasha no Mi": "Aze Gan",
-    "Gasu Gasu no Mi": "Pietro",
-    "Gomu Gomu no Mi": "Edward T. Bennett",
-    "Goro Goro no Mi": "Kael Murio",
-    "Gura Gura no Mi": "Sakazuki Itadori",
-    "Hana Hana no Mi": "Bloqueada",
-    "Hebi Hebi no Mi, Modelo: Anaconda": "Máng Shé",
-    "Hebi Hebi no Mi, Modelo: Kaijū [Original do RPG]": "Raidjinn Le Laufey",
-    "Hebi Hebi no Mi, Modelo: Yamata no Orochi": "Enk Edwards",
-    "Hemo Hemo no Mi": "Sakazuki Choso",
-    "Hie Hie no Mi": "Astarion D. Emiri",
     "Hito Hito no Mi, Modelo: Daibutsu": "🔒FRUTA PERDIDA PELO MUNDO🔒",
-    "Hito Hito no Mi, Modelo: Estátua [Original do RPG]": "David The Statue",
     "Hito Hito no Mi, Modelo: O Anfitrião [Original do RPG]": "Alastor",
     "Hobi Hobi no Mi": "🔒FRUTA PERDIDA PELO MUNDO🔒",
-    "Hone Hone no Mi": "Ossian",
-    "Horu Horu no Mi": "Vito Velvet",
-    "Inu Inu no Mi, Modelo: Cérbero [Original do RPG]": "Dante Salvatore",
-    "Inu Inu no Mi, Modelo: Ōkuchi no Makami": "Yuu D'Couteau",
-    "Ito Ito no Mi": "Thaddeus Vanderwood",
-    "Kage Kage no Mi": "Noctis",
-    "Kaze Kaze no Mi": "Starrk Beckman",
-    "Kobu Kobu no Mi": "???",
-    "Kumo Kumo no Mi": "Caelus",
-    "Magu Magu no Mi": "Cheung Po Tsai",
-    "Maki Maki no Mi": "Han",
-    "Memo Memo no Mi": "Harvey Dent",
-    "Mera Mera no Mi": "Calamitas Donquixote",
+    "Kage Kage no Mi": "???",
+    "Maki Maki no Mi": "???",
     "Mero Mero no Mi": "🔒FRUTA PERDIDA PELO MUNDO🔒",
-    "Mira Mira no Mi": "Bastian Locke",
-    "Mochi Mochi no Mi": "Hikaru Chinjao",
     "Modo Modo no Mi": "🔒FRUTA PERDIDA PELO MUNDO🔒",
-    "Mori Mori no Mi": "Bastarion",
-    "Mosa Mosa no Mi": "???", // Kanae Kocho
-    "Nagi Nagi no Mi": "Ask D. Question",
-    "Neko Neko no Mi, Modelo: Leão": "Aveline Jackman",
-    "Nomi Nomi no Mi": "Goetthe Al'mann",
-    "Ope Ope no Mi": "Morgana Du'lor",
-    "Poke Poke no Mi": "Katanasuke Sushimoto",
-    "Rokku Rokku no Mi": "Lexa",
-    "Ryū Ryū no Mi, Modelo: Dragão Ocidental [Original do RPG]": "Galan'd Von Antares",
     "Ryū Ryū no Mi, Modelo: Kirin": "🔒FRUTA PERDIDA PELO MUNDO🔒",
-    "Ryū Ryū no Mi, Modelo: Pteranodonte": "Issei Sagawa",
-    "Ryū Ryū no Mi, Modelo: Tiranossauro Rex [Original do RPG]": "Atō",
-    "Soru Soru no Mi": "Kozuki Ryōshū",
-    "Suke Suke no Mi": "Kamish",
-    "Suna Suna no Mi": "BladeHawk",
-    "Supa Supa no Mi": "Ari",
-    "Susu Susu no Mi": "Iori",
+    "Soru Soru no Mi": "???",
     "Toki Toki no Mi": "🔒FRUTA PERDIDA PELO MUNDO🔒",
-    "Tori Tori no Mi, Modelo: Falcão": "Bayek D. Nefertari",
-    "Tori Tori no Mi, Modelo: Nue": "???", // Narração do Korite
-    "Tori Tori no Mi, Modelo: Pássaro de Cinzas [Original do RPG]": "Genma Gan",
-    "Tori Tori no Mi, Modelo: Thunderbird [Original do RPG]": "Thoriel",
-    "Uma Uma no Mi": "Mǎ",
-    "Uo Uo no Mi, Modelo: Carpa Seiryū": "Keigo Kiyosaki",
-    "Uta Uta no Mi": "???",
-    "Wapu Wapu no Mi": "Alucard Augur",
-    "Yami Yami no Mi": "Andrial D. Oran",
-    "Yomi Yomi no Mi": "La Muerte",
-    "Zushi Zushi no Mi": "Sorum"
+    "Yami Yami no Mi": "🔒FRUTA PERDIDA PELO MUNDO🔒",
+    "Yomi Yomi no Mi": "🔒FRUTA PERDIDA PELO MUNDO🔒"
 };
