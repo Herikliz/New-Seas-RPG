@@ -445,6 +445,20 @@
         if (has("Fúria Ardente")) out.push(F({ p: "info.habFuriaArdenteAttr", r: "FÚRIA ARDENTE: ATRIBUTO", t: "sel", semVazio: true, op: ATTRS_DF, ler: function (c2) { return c2.info.habFuriaArdenteAttr || "f"; } }));
         if (has("Herança Celestial")) out.push(F({ p: "info.habHerancaCelestialAttr", r: "HERANÇA CELESTIAL: FORÇA OU DESTREZA", t: "sel", semVazio: true, op: ATTRS_DF, ler: function (c2) { return c2.info.habHerancaCelestialAttr || "f"; } }));
         if (has("Treinamento de Cavaleiro")) out.push(F({ p: "info.habCavaleiroAttr", r: "TREINAMENTO DE CAVALEIRO: ATRIBUTO", t: "sel", semVazio: true, op: ATTRS, ler: function (c2) { return c2.info.habCavaleiroAttr || "f"; } }));
+        if (S.adm || S.admSenha) {
+            Object.keys(D.habilidadesEstagios).forEach(function (h) {
+                if (!has(h)) return;
+                var est = D.habilidadesEstagios[h], livre = est[0].pontos === 0;
+                out.push(F({ p: "info.habEstagios." + h, r: h.toUpperCase() + ": NÍVEL", t: "sel", semVazio: true, foco: "habEstagio",
+                    op: function (c2, R2) {
+                        var l = livre ? [] : [["0", "Ainda não despertada"]];
+                        est.forEach(function (e, k) { l.push([String(k + 1), e.nome, R2.totalBase < e.pontos]); });
+                        return l;
+                    },
+                    ler: function (c2) { return String(M.estagioHab(c2.info, h, S.R ? S.R.totalBase : 0)); },
+                    ao: function (v, c2) { c2.info.habEstagios = c2.info.habEstagios || {}; c2.info.habEstagios[h] = parseInt(v, 10) || 0; return false; } }));
+            });
+        }
         if (has("Espírito Contagiante")) out.push(F({ p: "info.aliadosEspiritoContagiante", r: "ESPÍRITO CONTAGIANTE: ALIADOS RECEBENDO O BÔNUS", t: "num", mostrarZero: true }));
         return out;
     }
@@ -460,12 +474,12 @@
         }, "nsf-btn-pri");
         aoRedesenhar(function (c, R) {
             var i = c.info, mand = M.habilidadesObrigatorias(i, R.ln), fem = R.fem;
-            var chave = JSON.stringify([i.habilidadesExclusivas, mand, Math.min(6, Math.floor(R.totalBase / 5000)), fem, S.somenteLeitura]);
+            var chave = JSON.stringify([i.habilidadesExclusivas, mand, Math.min(6, Math.floor(R.totalBase / 5000)), fem, S.somenteLeitura, i.habEstagios || null]);
             reconstruirSe(lista, chave, function (ul) {
                 if (!i.habilidadesExclusivas.length) ul.appendChild(el("li", { class: "nsf-vazio", text: "Nenhuma habilidade ainda." }));
                 i.habilidadesExclusivas.forEach(function (h) {
                     var obrig = mand.indexOf(h) >= 0;
-                    var d = T.descHab(h, R.totalBase) || "";
+                    var d = T.descHab(h, R.totalBase, i) || "";
                     var bruto = D.habilidades[h] || "";
                     var rm = U.botao("Remover", function () {
                         var c2 = U.char();
@@ -493,7 +507,7 @@
                 disp.forEach(function (h) { addSel.appendChild(el("option", { value: h, text: M.nomeHabilidade(h, fem) })); });
             }
             addSel.disabled = btnAdd.disabled = S.somenteLeitura;
-            var chaveAt = JSON.stringify([i.habilidadesExclusivas, R.totalBase >= 25000 ? 3 : R.totalBase >= 15000 ? 2 : 1]);
+            var chaveAt = JSON.stringify([i.habilidadesExclusivas, R.totalBase >= 25000 ? 3 : R.totalBase >= 15000 ? 2 : 1, !!(S.adm || S.admSenha)]);
             if (caixaAtivos.__chaveAt !== chaveAt) {
                 caixaAtivos.__chaveAt = chaveAt;
                 S.campos = S.campos.filter(function (r) { return !caixaAtivos.contains(r.entrada); });

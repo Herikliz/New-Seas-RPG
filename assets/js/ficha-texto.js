@@ -135,23 +135,24 @@
         return M.ehFeminino(i) ? "𝐃ɪsᴄɪ́ᴘᴜʟᴀ ᴅᴇ 𝐂ᴏᴍʙᴀᴛᴇɴᴛᴇ" : "𝐃ɪsᴄɪ́ᴘᴜʟᴏ ᴅᴇ 𝐂ᴏᴍʙᴀᴛᴇɴᴛᴇ";
     }
 
-    function descHab(h, tb) {
+    function descHab(h, tb, info) {
+        var est = M.estagioHab(info || {}, h, tb);
         function f(v5, v15, v25) { return tb >= 25000 ? v25 : tb >= 15000 ? v15 : tb >= 5000 ? v5 : ""; }
         switch (h) {
             case "Arte da Esgrima": return f("+10% Destreza, -20% gasto de Estamina.", "+15% Destreza, -20% gasto de Estamina.", "+20% Destreza, -20% gasto de Estamina.");
             case "Batedor de Carteiras": return f("+15% Destreza.", "+20% Destreza.", "+25% Destreza.");
             case "Caminho do Atirador": return f("+5% Destreza (+10% atirando).", "+10% Destreza (+15% atirando).", "+15% Destreza (+20% atirando).");
             case "Constituição Demoníaca":
-                return tb >= 30000 ? "+20% Força e Resistência, -15% de dano físico recebido." : tb >= 20000 ? "+15% Força e Resistência, -10% de dano físico recebido." : tb >= 10000 ? "+10% Força e Resistência, -5% de dano físico recebido." : "+5% Força e Resistência.";
+                return ["+5% Força e Resistência.", "+10% Força e Resistência, -5% de dano físico recebido.", "+15% Força e Resistência, -10% de dano físico recebido.", "+20% Força e Resistência, -15% de dano físico recebido."][est - 1];
             case "Constituição Única": return "+10% Força, +15% Resistência.";
             case "Contração Muscular": return tb >= 15000 ? "+20% Força e Resistência." : tb >= 5000 ? "+10% Força e Resistência." : "";
             case "Espírito Contagiante": return "Aliados recebem buffs em todos os atributos.";
             case "Estoque Negro": return "Até duas Akuma no Mi em estoque, compra fora da ilha do sorteio e descontos no Submundo.";
             case "Favoritismo Armista": return tb >= 5000 ? "Atributos dinâmicos por arma selecionada." : "";
             case "Filho do Mar": return f("+5% Reflexo e Resistência.", "+10% Reflexo e Resistência.", "+15% Reflexo e Resistência.");
-            case "Herança Celestial": return tb >= 20000 ? "+10% Força ou Destreza, +15% Resistência, +15% Velocidade Corporal." : "";
+            case "Herança Celestial": return est >= 1 ? "+10% Força ou Destreza, +15% Resistência, +15% Velocidade Corporal." : "";
             case "Herança dos Gigantes":
-                return tb >= 20000 ? "+15% Força, +20% Resistência, +10% de HP." : tb >= 10000 ? "+10% Força e Resistência, +5% de HP." : "+5% Força e Resistência.";
+                return ["+5% Força e Resistência.", "+10% Força e Resistência, +5% de HP.", "+15% Força, +20% Resistência, +10% de HP."][est - 1];
             case "O Escolhido": return f("+5% em todos os Hakis.", "+10% em todos os Hakis.", "+15% em todos os Hakis.");
             case "Pensamento Acelerado": return tb >= 15000 ? "+25% Reflexos." : tb >= 5000 ? "+20% Reflexos." : "";
             case "Potencial Extraordinário": return "+10% no atributo escolhido, limite passivo +5%, +5% ativo uma vez por combate.";
@@ -451,7 +452,7 @@
             var lin = (D.habilidadesLinhagem[R.ln] || []).indexOf(h) >= 0;
             var rac = !lin && mand.indexOf(h) >= 0;
             var spec = lin ? " _*(Linhagem)*_" : rac ? " _*(Raça Exclusiva)*_" : "";
-            var desc = descHab(h, R.totalBase);
+            var desc = descHab(h, R.totalBase, i);
             o += "> " + M.nomeHabilidade(h, fem) + (desc ? ": " + desc : "") + spec + "\n";
         });
         return o + "\n";

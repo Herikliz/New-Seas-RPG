@@ -7,7 +7,7 @@
     var ADM = window.location.hash === "#Ben10";
 
     var S = {
-        adm: ADM,
+        adm: ADM, admSenha: false,
         docId: null, doc: null, sincronizado: null,
         pc: 0, npc: -1,
         somenteLeitura: true,

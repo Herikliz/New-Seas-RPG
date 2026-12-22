@@ -4740,14 +4740,26 @@ function initGalleryMultipleImages() {
     });
 }
 
+function protegerImagensGaleria() {
+    if (!document.querySelector('.gallery-img')) return;
+    document.querySelectorAll('.gallery-img').forEach(img => { img.draggable = false; });
+    const bloquear = (e) => {
+        if (e.target && e.target.closest && e.target.closest('.gallery-img')) e.preventDefault();
+    };
+    document.addEventListener('contextmenu', bloquear);
+    document.addEventListener('dragstart', bloquear);
+}
+
 if (document.readyState === 'loading') { 
     document.addEventListener('DOMContentLoaded', () => {
         initGallerySort();
         initGalleryMultipleImages();
+        protegerImagensGaleria();
     }); 
 } else { 
     initGallerySort(); 
     initGalleryMultipleImages();
+    protegerImagensGaleria();
 }
 
 (function initGlobalImageCopy() {
@@ -4761,7 +4773,9 @@ if (document.readyState === 'loading') {
             const parent = img.parentElement;
             
             let baseFileName = 'imagem-new-seas';
-            if (img.alt && img.alt.trim() !== '') {
+            if (img.classList.contains('gallery-img')) {
+                baseFileName = 'Imagem';
+            } else if (img.alt && img.alt.trim() !== '') {
                 baseFileName = img.alt.trim();
             } else {
                 try {

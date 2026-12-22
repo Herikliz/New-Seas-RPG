@@ -123,6 +123,17 @@
         return h;
     }
 
+    function estagioHab(i, h, tb) {
+        var lista = D.habilidadesEstagios[h];
+        if (!lista) return 0;
+        var minimo = lista[0].pontos === 0 ? 1 : 0;
+        var m = parseInt(i && i.habEstagios ? i.habEstagios[h] : NaN, 10);
+        if (isNaN(m)) m = minimo;
+        m = Math.max(minimo, Math.min(lista.length, m));
+        while (m > 0 && n(tb) < lista[m - 1].pontos) m--;
+        return m;
+    }
+
     function acumularBuffs(lista, alvoPct, alvoFlat, fechado) {
         (lista || []).forEach(function (b) {
             var alvos = [b.stat];
@@ -255,7 +266,7 @@
             if (i.habCaminhoAtiradorAtivo) bon.d += pick(f3, [0.1, 0.15, 0.2]);
         }
         if (tem("Constituição Demoníaca")) {
-            var cd = totalBase >= 30000 ? 0.2 : totalBase >= 20000 ? 0.15 : totalBase >= 10000 ? 0.1 : 0.05;
+            var cd = [0.05, 0.1, 0.15, 0.2][estagioHab(i, "Constituição Demoníaca", totalBase) - 1];
             bon.f += cd; bon.r += cd;
         }
         if (tem("Constituição Única")) { bon.f += 0.1; bon.r += 0.15; }
@@ -285,12 +296,12 @@
         if (tem("Filho do Mar")) { var fm = pick(f3, [0.05, 0.1, 0.15]); bon.refl += fm; bon.r += fm; }
         if (tem("Flexibilidade")) bon.v += totalBase >= 15000 ? 0.2 : totalBase >= 5000 ? 0.1 : 0;
         if (tem("Fúria Ardente")) add(i.habFuriaArdenteAttr || "f", pick(f3, [0.05, 0.1, 0.15]));
-        if (tem("Herança Celestial") && totalBase >= 20000) {
+        if (tem("Herança Celestial") && estagioHab(i, "Herança Celestial", totalBase) >= 1) {
             add(i.habHerancaCelestialAttr === "d" ? "d" : "f", 0.1);
             bon.r += 0.15; bon.vcorp += 0.15;
         }
         if (tem("Herança dos Gigantes")) {
-            var fg = totalBase >= 20000 ? 2 : totalBase >= 10000 ? 1 : 0;
+            var fg = estagioHab(i, "Herança dos Gigantes", totalBase) - 1;
             bon.f += [0.05, 0.1, 0.15][fg]; bon.r += [0.05, 0.1, 0.2][fg]; hpPct = [0, 5, 10][fg];
         }
         if (tem("Treinamento de Cavaleiro")) add(i.habCavaleiroAttr || "f", pick(f3, [0.1, 0.15, 0.2]));
@@ -623,6 +634,14 @@
         var fem = ehFeminino(i);
         lista.sort(function (a, b) { return nomeHabilidade(a, fem).toLowerCase().localeCompare(nomeHabilidade(b, fem).toLowerCase()); });
         i.habilidadesExclusivas = lista;
+        if (i.habEstagios !== undefined) {
+            var he = i.habEstagios && typeof i.habEstagios === "object" ? i.habEstagios : {}, heLimpo = {};
+            Object.keys(D.habilidadesEstagios).forEach(function (h) {
+                var v = parseInt(he[h], 10);
+                if (!isNaN(v)) heLimpo[h] = Math.max(0, Math.min(D.habilidadesEstagios[h].length, v));
+            });
+            if (Object.keys(heLimpo).length) i.habEstagios = heLimpo; else delete i.habEstagios;
+        }
 
         if (!(ehZoan(i) || i.akumaNome === "Suji Suji no Mi")) {
             i.zoanBuffF = 0; i.zoanBuffD = 0; i.zoanBuffR = 0; i.zoanBuffV = 0; i.zoanForma = "Comum";
@@ -931,7 +950,7 @@
         RANKING_VERSAO: RANKING_VERSAO, CIBORGUE: CIBORGUE, CLASSES_EXTRAS: CLASSES_EXTRAS, CONFLITO_CLASSE: CONFLITO_CLASSE,
         ORDEM: ORDEM, ATTR4: ATTR4, AMI5: AMI5,
         calcular: calcular, normalizar: normalizar, infoPatente: infoPatente, exigencia: exigencia, salarioDe: salarioDe,
-        habilidadesObrigatorias: habilidadesObrigatorias, nomeHabilidade: nomeHabilidade, linhagemEfetiva: linhagemEfetiva,
+        habilidadesObrigatorias: habilidadesObrigatorias, estagioHab: estagioHab, nomeHabilidade: nomeHabilidade, linhagemEfetiva: linhagemEfetiva,
         buffsEscolhiveis: buffsEscolhiveis, opcoesBuffRaca: opcoesBuffRaca,
         condicoesHaki: condicoesHaki, calcularEstamina: calcularEstamina, calcularDano: calcularDano,
         ehFeminino: ehFeminino, ehZoan: ehZoan, temAkuma: temAkuma, classeDominada: classeDominada, niveisDeClasse: niveisDeClasse,

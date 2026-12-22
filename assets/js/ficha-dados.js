@@ -1462,6 +1462,22 @@ NS.dados={
    "linhagem": "Shinryoku"
   }
  },
+ "habilidadesEstagios": {
+  "Constituição Demoníaca": [
+   { "nome": "Estágio I — Herança Oni", "pontos": 0 },
+   { "nome": "Estágio II — Despertar Demoníaco", "pontos": 10000 },
+   { "nome": "Estágio III — Constituição Ancestral", "pontos": 20000 },
+   { "nome": "Estágio IV — Oni Primordial", "pontos": 30000 }
+  ],
+  "Herança Celestial": [
+   { "nome": "Estágio Único — Legado Lunarian", "pontos": 20000 }
+  ],
+  "Herança dos Gigantes": [
+   { "nome": "Estágio I — Sangue Ancestral", "pontos": 0 },
+   { "nome": "Estágio II — Herança Despertada", "pontos": 10000 },
+   { "nome": "Estágio III — Legado dos Gigantes", "pontos": 20000 }
+  ]
+ },
  "limites": {
   "maximoRpg": 100000,
   "espirito": {

@@ -284,7 +284,7 @@
     function esconderSenha() { inSenha.hidden = true; entSenha.value = ""; btnCriar.hidden = true; pendente = null; }
     function fecharFicha() {
         clearTimeout(S.temporizador);
-        S.doc = null; S.docId = null; S.sujo = false; S.somenteLeitura = true; S.sincronizado = null;
+        S.doc = null; S.docId = null; S.sujo = false; S.somenteLeitura = true; S.sincronizado = null; S.admSenha = false;
         topoDoc.hidden = true; wrapAbas.hidden = true; form.hidden = true; fecharMenus();
         document.body.classList.remove("nsf-colunas");
         U.mostrarEstadoSalvar();
@@ -330,13 +330,13 @@
     entId.addEventListener("input", function () { aoMudarId(); });
     entSenha.addEventListener("input", function () {
         if (!pendente || pendente.criar) return;
-        if (entSenha.value === pendente.doc.password || ehSenhaAdm(entSenha.value)) { var p = pendente; abrirDoc(p.id, p.doc, true); }
+        if (entSenha.value === pendente.doc.password || ehSenhaAdm(entSenha.value)) { var p = pendente; abrirDoc(p.id, p.doc, true, ehSenhaAdm(entSenha.value)); }
     });
     entSenha.addEventListener("keydown", function (ev) {
         if (ev.key !== "Enter" || !pendente) return;
         ev.preventDefault();
         if (pendente.criar) tentarCriar();
-        else if (entSenha.value === pendente.doc.password || ehSenhaAdm(entSenha.value)) abrirDoc(pendente.id, pendente.doc, true);
+        else if (entSenha.value === pendente.doc.password || ehSenhaAdm(entSenha.value)) abrirDoc(pendente.id, pendente.doc, true, ehSenhaAdm(entSenha.value));
         else msg("Senha incorreta.", "nsf-erro");
     });
     async function tentarCriar() {
@@ -354,10 +354,10 @@
     function avisoAberta() {
         return "Ficha " + S.docId + " aberta. As alterações são salvas " + (S.doc && S.doc.saveMode === "manual" ? "quando você usar \"Salvar agora\"." : "automaticamente.");
     }
-    function abrirDoc(id, doc, edita) {
+    function abrirDoc(id, doc, edita, viaAdm) {
         U.completarDocumento(doc);
         esconderSenha();
-        S.docId = id; S.doc = doc; S.sincronizado = copiaProfunda(doc); S.somenteLeitura = !edita; S.sujo = false;
+        S.docId = id; S.doc = doc; S.sincronizado = copiaProfunda(doc); S.somenteLeitura = !edita; S.sujo = false; S.admSenha = !!viaAdm;
         S.pc = 0; S.npc = -1;
         selSalvar.value = doc.saveMode === "manual" ? "manual" : "auto";
         selSalvar.disabled = S.somenteLeitura;
