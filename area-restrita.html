@@ -36,6 +36,7 @@
                                     <option value="akuma-fichas">Akuma no Mi</option>
                                     <option value="ranking">Ranking de Personagens</option>
                                     <option value="metragem-recompensas">Metragem de Recompensas</option>
+                                    <option value="salario-adm">Salário: Semana de ADM</option>
                                 </select>
                             </div>
                             
@@ -122,7 +123,6 @@
                                     <button type="button" id="rk-btn-limpar" class="rk-link">Limpar filtros</button>
                                 </details>
 
-                                <p id="rk-aviso-janela" class="rk-janela" style="display: none;"></p>
                                 <button type="button" id="rk-btn-puxar" class="btn-admin sx147">🏆 Puxar Ranking</button>
                                 <div id="rk-status" class="rk-status" style="display: none;" role="status" aria-live="polite"></div>
 
@@ -201,6 +201,117 @@
                                             <li class="mr-linha"><span class="mr-rotulo">Alcunhas</span><span class="mr-valor">de acordo com os feitos (consultar a administração)</span></li>
                                             <li class="mr-linha"><span class="mr-rotulo">Itens</span><span class="mr-valor">???</span></li>
                                             <li class="mr-linha"><span class="mr-rotulo">Recompensa</span><span class="mr-valor">??? (de acordo com os feitos)</span></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div id="container-coisas-guardadas-salario-adm" class="category-section-coisas-guardadas" style="display: none; text-align: left;">
+                                <h3 class="mr-titulo">Salário: Semana de ADM</h3>
+                                <p class="sa-intro">Uma vez por mês, mesmo sem mandar nenhuma cena no ON, você pode considerar que já completou todas as coisas da semana ao mesmo tempo, e então pegar suas recompensas. Se usado em uma Semana em Dobro, consegue o dobro:</p>
+                                <div class="mr-grid">
+                                    <div class="mr-card">
+                                        <h5 class="mr-card-titulo">Auto-narrada</h5>
+                                        <ul class="mr-lista">
+                                            <li class="mr-linha"><span class="mr-rotulo">BERRIES</span><span class="mr-valor">฿50.000.000</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">PONTOS</span><span class="mr-valor">250</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">AKUMA NO MI OU HAKI</span><span class="mr-valor">200</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mr-card">
+                                        <h5 class="mr-card-titulo">Interação</h5>
+                                        <ul class="mr-lista">
+                                            <li class="mr-linha"><span class="mr-rotulo">PONTOS</span><span class="mr-valor">300</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">AKUMA NO MI OU HAKI</span><span class="mr-valor">250</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">TT</span><span class="mr-valor">4</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mr-card">
+                                        <h5 class="mr-card-titulo">Recrutar NPCs</h5>
+                                        <ul class="mr-lista">
+                                            <li class="mr-linha"><span class="mr-rotulo">NPCS</span><span class="mr-valor">50 Humanos ou 50 Tontattas ou 50 Tritões ou 40 Sereianos ou 40 Minks</span></li>
+                                            <li class="mr-linha mr-ilha"><span class="mr-rotulo">AVISO</span><span class="mr-valor">É NECESSÁRIO ESTAR NA ILHA CORRETA PARA PEGAR ESSES NPCS</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mr-card">
+                                        <h5 class="mr-card-titulo">Trabalho</h5>
+                                        <ul class="mr-lista">
+                                            <li class="mr-linha"><span class="mr-rotulo">TIPO 1</span><span class="mr-valor">฿30.000.000</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">TIPO 2</span><span class="mr-valor">฿60.000.000</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">TIPO 3</span><span class="mr-valor">฿100.000.000</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">TIPO 4</span><span class="mr-valor">฿350.000.000</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mr-card">
+                                        <h5 class="mr-card-titulo">Treino de Técnicas</h5>
+                                        <ul class="mr-lista">
+                                            <li class="mr-linha"><span class="mr-rotulo">PONTOS</span><span class="mr-valor">150</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">AKUMA NO MI OU HAKI</span><span class="mr-valor">120</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">TT</span><span class="mr-valor">6</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mr-card">
+                                        <h5 class="mr-card-titulo">Treino Padrão</h5>
+                                        <ul class="mr-lista">
+                                            <li class="mr-linha"><span class="mr-rotulo">PONTOS</span><span class="mr-valor">250</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">AKUMA NO MI OU HAKI</span><span class="mr-valor">200</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">TT</span><span class="mr-valor">2</span></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <h4 class="mr-grupo">Lista de quem já resgatou esse mês</h4>
+<script type="text/plain" id="salario-adm-dados">
+* Cherry: Não
+* CJ: Não
+* Éricles: Não
+* GH: Não
+* JG: Não
+* Kasoki: Não
+* Morgana: Não
+* Quincas: Não
+</script>
+                                <div id="sa-resumo" class="rk-resumo"></div>
+                                <ul id="sa-lista" class="sa-adms"></ul>
+                                <details class="rk-filtros sa-ferramenta" style="display: none;">
+                                    <summary>✏️ Atualizar a lista</summary>
+                                    <p class="rk-nota sa-nota">Marque quem resgatou e confira a data (já vem com a de hoje). Nada é salvo por aqui: a página só monta o Localizar e o Substituir para você usar no VSCode, no arquivo area-restrita.html.</p>
+                                    <ul id="sa-linhas" class="sa-linhas"></ul>
+                                    <button type="button" id="sa-btn-limpar" class="rk-link">Novo mês: desmarcar todos</button>
+                                    <div id="sa-status" class="rk-status rk-info" role="status" aria-live="polite"></div>
+                                    <div class="rk-grid sa-saidas">
+                                        <div class="input-group">
+                                            <label for="sa-localizar">Localizar <small class="sa-dica">texto atual do arquivo (Ctrl+F)</small></label>
+                                            <textarea id="sa-localizar" class="rk-campo sa-texto" rows="8" wrap="off" readonly spellcheck="false"></textarea>
+                                            <button type="button" id="sa-btn-localizar" class="btn-admin">📋 Copiar Localizar</button>
+                                        </div>
+                                        <div class="input-group">
+                                            <label for="sa-substituir">Substituir <small class="sa-dica">texto novo (Ctrl+H)</small></label>
+                                            <textarea id="sa-substituir" class="rk-campo sa-texto" rows="8" wrap="off" readonly spellcheck="false" placeholder="Marque quem resgatou."></textarea>
+                                            <button type="button" id="sa-btn-substituir" class="btn-admin" disabled>📋 Copiar Substituir</button>
+                                        </div>
+                                    </div>
+                                    <p class="rk-nota sa-nota">No VSCode, abra area-restrita.html, aperte Ctrl+H, cole o Localizar no campo de cima e o Substituir no de baixo e clique em Substituir Tudo.</p>
+                                </details>
+                                <h4 class="mr-grupo">Total</h4>
+                                <div class="mr-grid">
+                                    <div class="mr-card">
+                                        <h5 class="mr-card-titulo">Semana normal</h5>
+                                        <ul class="mr-lista">
+                                            <li class="mr-linha"><span class="mr-rotulo">BERRIES</span><span class="mr-valor">฿80.000.000 ou ฿110.000.000 ou ฿150.000.000 ou ฿400.000.000</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">PONTOS</span><span class="mr-valor">950</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">AKUMA NO MI OU HAKI</span><span class="mr-valor">770</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">TT</span><span class="mr-valor">12</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">NPCS</span><span class="mr-valor">50 Humanos ou 50 Tontattas ou 50 Tritões ou 40 Sereianos ou 40 Minks</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mr-card">
+                                        <h5 class="mr-card-titulo">Semana em Dobro</h5>
+                                        <ul class="mr-lista">
+                                            <li class="mr-linha"><span class="mr-rotulo">BERRIES</span><span class="mr-valor">฿1.180.000.000</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">PONTOS</span><span class="mr-valor">1.900</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">AKUMA NO MI OU HAKI</span><span class="mr-valor">1.540</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">TT</span><span class="mr-valor">24</span></li>
+                                            <li class="mr-linha"><span class="mr-rotulo">NPCS</span><span class="mr-valor">100 Humanos ou 100 Tontattas ou 100 Tritões ou 80 Sereianos ou 80 Minks</span></li>
                                         </ul>
                                     </div>
                                 </div>
@@ -838,5 +949,6 @@
     <script src="assets/js/script.js"></script>
 <script src="assets/js/ranking.js"></script>
 <script src="assets/js/herikliz.js"></script>
+<script src="assets/js/salario-adm.js"></script>
 </body>
 </html>

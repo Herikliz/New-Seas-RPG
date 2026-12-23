@@ -1,9 +1,18 @@
+const FERRAMENTAS_ADM_LIBERADAS = false;
+
 (function () {
     'use strict';
     const SCRIPT_SRC = (document.currentScript && document.currentScript.src) || '';
 
     const painel = document.getElementById('container-coisas-guardadas-ranking');
     if (!painel) return;
+
+    if (!FERRAMENTAS_ADM_LIBERADAS) {
+        painel.remove();
+        const opcaoRanking = document.querySelector('#select-coisas-guardadas option[value="ranking"]');
+        if (opcaoRanking) opcaoRanking.remove();
+        return;
+    }
 
     const FIREBASE_CONFIG = {
         "apiKey": "AIzaSyDG9zDcphqyTfXXZBWc0-uRV74eeie_tEE",
@@ -21,8 +30,6 @@
     const IDS_ESPECIAIS = ['NPCS', 'NPCI'];
 
     const RANKING_VERSAO = 2;
-
-    const JANELA_HORARIO = { ativa: true, inicio: '00:00', fim: '03:59' };
 
     const PONTUACOES = {
         base: { rotulo: 'Base', get: (p) => p.base },
@@ -46,7 +53,6 @@
         akuma: $('rk-akuma'), tripulacao: $('rk-tripulacao'), nome: $('rk-nome'), minimo: $('rk-minimo'),
         btnLimpar: $('rk-btn-limpar'), btnPuxar: $('rk-btn-puxar'), status: $('rk-status'),
         resultado: $('rk-resultado'), resumo: $('rk-resumo'), lista: $('rk-lista'), btnCopiar: $('rk-btn-copiar'),
-        janela: $('rk-aviso-janela'),
     };
 
     const estado = {
@@ -63,61 +69,6 @@
         leituras: 0, atualizadas: 0, semCalculo: 0, erroAtualizacao: '', resumoOk: '',
     };
     let db = null;
-
-    const paraMinutos = (hhmm) => {
-        const m = /^(\d{1,2}):(\d{2})$/.exec(String(hhmm).trim());
-        return m ? Number(m[1]) * 60 + Number(m[2]) : NaN;
-    };
-
-    function minutosEmBrasilia(instante) {
-        const partes = new Intl.DateTimeFormat('en-GB', {
-            timeZone: 'America/Sao_Paulo', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
-        }).formatToParts(instante);
-        const h = Number(partes.find((p) => p.type === 'hour').value);
-        const m = Number(partes.find((p) => p.type === 'minute').value);
-        return h * 60 + m;
-    }
-
-    async function agoraConfiavel() {
-        try {
-            const ctl = new AbortController();
-            const t = setTimeout(() => ctl.abort(), 4000);
-            const r = await fetch(location.pathname + '?_=' + Date.now(), { method: 'HEAD', cache: 'no-store', signal: ctl.signal });
-            clearTimeout(t);
-            const d = r.headers.get('Date');
-            const ms = d ? Date.parse(d) : NaN;
-            if (!isNaN(ms)) return new Date(ms);
-        } catch (e) {  }
-        return new Date();
-    }
-
-    function janelaValida() {
-        return !isNaN(paraMinutos(JANELA_HORARIO.inicio)) && !isNaN(paraMinutos(JANELA_HORARIO.fim));
-    }
-
-    function dentroDaJanela(instante) {
-        if (!JANELA_HORARIO.ativa) return true;
-        if (!janelaValida()) return false;
-        const agora = minutosEmBrasilia(instante);
-        const ini = paraMinutos(JANELA_HORARIO.inicio);
-        const fim = paraMinutos(JANELA_HORARIO.fim);
-        return ini <= fim ? (agora >= ini && agora <= fim) : (agora >= ini || agora <= fim);
-    }
-
-    function textoDaJanela() {
-        if (!JANELA_HORARIO.ativa) return '';
-        if (!janelaValida()) return 'O horário configurado em JANELA_HORARIO (ranking.js) está inválido; o ranking está bloqueado até corrigir.';
-        return 'O ranking só pode ser puxado entre ' + JANELA_HORARIO.inicio + ' e ' + JANELA_HORARIO.fim + ' (horário de Brasília).';
-    }
-
-    async function horarioLiberado() {
-        if (!JANELA_HORARIO.ativa) return true;
-        const agora = await agoraConfiavel();
-        if (dentroDaJanela(agora)) return true;
-        const hora = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(agora);
-        mostrarStatus('Fora do horário. ' + textoDaJanela() + ' Agora são ' + hora + ' em Brasília.', 'erro');
-        return false;
-    }
 
     const fmt = (n) => Number(n).toLocaleString('pt-BR');
     const norm = (t) => String(t == null ? '' : t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
@@ -458,13 +409,6 @@
         if (estado.carregando) return;
         estado.carregando = true;
         el.btnPuxar.disabled = true;
-        let liberado = false;
-        try { liberado = await horarioLiberado(); } catch (e) { console.error(e); }
-        if (!liberado) {
-            estado.carregando = false;
-            el.btnPuxar.disabled = false;
-            return;
-        }
         estado.leituras = 0; estado.atualizadas = 0; estado.semCalculo = 0; estado.erroAtualizacao = '';
         estado.pendentes.clear(); estado.tentados.clear();
         mostrarStatus('Carregando as fichas do Firebase...', 'info');
@@ -503,14 +447,6 @@
         if (!estado.dados) return;
         if (estado.usarEspeciais) {
             estado.carregando = true;
-            let liberado = false;
-            try { liberado = await horarioLiberado(); } catch (e) { console.error(e); }
-            if (!liberado) {
-                estado.usarEspeciais = false;
-                atualizarBotaoEspeciais();
-                estado.carregando = false;
-                return;
-            }
             mostrarStatus('Carregando os IDs NPCS e NPCI...', 'info');
             try {
                 await carregarEspeciais();
@@ -577,9 +513,5 @@
     [el.top, el.nome, el.minimo].forEach((c) => c.addEventListener('input', atrasar));
     painel.querySelectorAll('[data-top]').forEach((b) => b.addEventListener('click', () => { el.top.value = b.dataset.top; renderizar(); }));
 
-    if (el.janela) {
-        el.janela.textContent = textoDaJanela();
-        el.janela.style.display = textoDaJanela() ? 'block' : 'none';
-    }
     atualizarBotaoEspeciais();
 })();
