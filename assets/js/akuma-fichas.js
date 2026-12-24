@@ -723,9 +723,9 @@ Ficha de Akuma no Mi
           *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟷,𝟸𝟻%*
 
 : ᓩ Multiplicador de Alcance: Alcance ÷ 20 × 1,5
-: ᓩ Dano Adicional: (Controle% da Potencialidade)+35%
-: ᓩ Velocidade Adicional: (Controle% da Celeridade)+35%
-: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+35%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+50%
+: ᓩ Velocidade Adicional: (Controle% da Celeridade)+50%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+50%
 
 *————————————————————————*
 
@@ -1943,8 +1943,8 @@ Ficha de Akuma no Mi
     : ᓩ 𝙿𝚘𝚝𝚎𝚗𝚌𝚒𝚊𝚕𝚒𝚍𝚊𝚍𝚎: 𝟶
       *: ᓩ 𝙲𝚘𝚗𝚝𝚛𝚘𝚕𝚎: 𝟸,𝟻𝟶%*
 
-: ᓩ Dano Adicional: (Controle% da Potencialidade)+50%
-: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+50%
+: ᓩ Dano Adicional: (Controle% da Potencialidade)+85%
+: ᓩ Porcentagem de Resistência: (Controle% da Potencialidade)+85%
 
 *————————————————————————*
 
@@ -4451,9 +4451,9 @@ document.addEventListener('DOMContentLoaded', () => {
     if (btnSorteioSemanal) {
         btnSorteioSemanal.addEventListener('click', () => {
             if (inputMin) inputMin.value = "700.000.000";
-            if (inputMax) inputMax.value = "4.600.000.000";
+            if (inputMax) inputMax.value = Math.max(...listaFrutas.map(f => f.valor)).toLocaleString('pt-BR');
             if (inputQtdMin) inputQtdMin.value = "5";
-            if (inputQtdMax) inputQtdMax.value = "8";
+            if (inputQtdMax) inputQtdMax.value = "5";
             const checkboxIncluir = document.getElementById('sorteio-incluir-donos');
             if (checkboxIncluir) checkboxIncluir.checked = false;
             const selectMar = document.getElementById('sorteio-mar');
