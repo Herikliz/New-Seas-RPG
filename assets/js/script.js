@@ -298,6 +298,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 <ul class="sub-menu">
                     <li><a href="acao-oculta.html">AÇÃO OCULTA</a></li>
                     <li><a href="cacadas.html">CAÇADAS</a></li>
+                    <li><a href="construcao-naval.html">CONSTRUÇÃO NAVAL</a></li>
                     <li><a href="criacao-de-experimentos.html">CRIAÇÃO DE EXPERIMENTOS</a></li>
                     <li><a href="criacao-de-meitos.html">CRIAÇÃO DE MEITŌS</a></li>
                     <li><a href="descoberta-de-artefatos.html">DESCOBERTA DE ARTEFATOS</a></li>
