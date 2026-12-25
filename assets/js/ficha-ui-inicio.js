@@ -95,7 +95,7 @@
         el("p", { id: "nsf-msg-topo", class: "nsf-aviso-linha nsf-info", role: "status", text: MSG_INICIAL }),
         topoDoc, inputArquivo,
     ]);
-    document.body.classList.add("sidebar-collapsed");
+    if (!window.matchMedia("(max-width: 768px)").matches) document.body.classList.add("sidebar-collapsed");
     setTimeout(function () { var e = inId.querySelector("input"); if (e) { e.focus(); e.select(); } }, 0);
     var wrapAbas = el("div", { id: "nsf-abas-area" }, [abas, acoesAbas]);
     wrapAbas.hidden = true;

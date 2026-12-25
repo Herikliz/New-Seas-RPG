@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construção Naval - New Seas OP</title>
+    <link href="https://fonts.googleapis.com/css?family=Quantico:700|Comfortaa:400,700|Verdana&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="pg-construcao-naval">
+    <button id="theme-toggle" class="theme-toggle-btn">🎨</button>
+    <div id="sidebar-container"></div>
+
+    <main class="main-content">
+        <div class="content-wrapper">
+            <section class="content-section text-center">
+                <h1 class="title-quantico sx105">CONSTRUÇÃO NAVAL</h1>
+            </section>
+
+            <section class="content-section intro-text">
+                <div class="rank-box sx106">
+                    <p class="sx31">O Sistema de Construção Naval define como as embarcações são projetadas, construídas, personalizadas, mantidas, evoluídas e usadas em combate. Todos os navios da Loja de Barcos já seguem este sistema, e as calculadoras desta página montam o projeto de qualquer embarcação e conferem se ele respeita todos os limites.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <p class="sx121">Procurando navios prontos? Veja a <a href="loja-de-barcos.html">Loja de Barcos</a>. Precisa de madeiras e materiais? Veja a <a href="loja-de-carpinteiros.html">Loja de Carpinteiros</a>.</p>
+            </section>
+
+            <hr class="sx44">
+
+            <section class="content-section" id="calculadora-naval">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    CALCULADORA DE CONSTRUÇÃO NAVAL <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box naval-secao-calc">
+                    <p class="sx37">Escolha o porte, distribua os atributos, selecione os módulos e acompanhe os Pontos de Atributo Naval, os Pontos de Construção, as instalações de armamento, a Velocidade e os Pontos de Integridade no painel que acompanha a rolagem. No final, a calculadora lista os materiais necessários, o tempo e o investimento de construção, o nível de carpinteiro sugerido e a Ficha Naval pronta para copiar. Também é possível carregar qualquer navio da Loja de Barcos, ou o projeto de exemplo Mastro Negro, e modificá-lo.</p>
+                    <div id="naval-calculadora"></div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    CALCULADORA DE CONDIÇÃO DO NAVIO <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Informe os Pontos de Integridade atuais e máximos do navio para descobrir sua condição estrutural e a penalidade que ele recebe em testes navais.</p>
+                    <div id="naval-condicao"></div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    CALCULADORA DE EVOLUÇÃO DE ATRIBUTOS <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Informe o nível atual e o nível desejado de um atributo para descobrir quantos Pontos de Construção de melhoria a evolução custa.</p>
+                    <div id="naval-evolucao"></div>
+                </div>
+            </section>
+
+            <hr class="sx44">
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    FUNDAMENTOS DO SISTEMA <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">A construção naval utiliza três elementos principais:</p>
+                    <ul class="sx116">
+                        <li class="sx101"><strong>Pontos de Construção (PC):</strong> representam a complexidade, os recursos e o trabalho necessários para construir uma embarcação. São utilizados para adquirir equipamentos, estruturas, sistemas e melhorias.</li>
+                        <li class="sx101"><strong>Pontos de Atributo Naval (PAN):</strong> determinam a qualidade das seis características fundamentais do navio.</li>
+                        <li class="sx101"><strong>Berries (฿):</strong> representam o investimento financeiro necessário para adquirir materiais, contratar profissionais e executar a construção.</li>
+                    </ul>
+                    <p class="sx37">Cada embarcação deverá possuir uma ficha própria, contendo suas dimensões, capacidade, atributos, equipamentos, materiais, características especiais e histórico de melhorias.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    CATEGORIAS DE EMBARCAÇÃO <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">O primeiro passo é determinar o porte do navio. O tamanho influencia diretamente sua capacidade de transporte, resistência, quantidade de equipamentos e complexidade de construção.</p>
+                    <div class="naval-rolagem" data-naval="categorias"></div>
+                    <ul class="sx116">
+                        <li class="sx101"><strong>Embarcações pequenas:</strong> indicadas para exploração, transporte reduzido, viagens rápidas e operações discretas.</li>
+                        <li class="sx101"><strong>Embarcações médias:</strong> oferecem equilíbrio entre capacidade, resistência, velocidade e espaço interno.</li>
+                        <li class="sx101"><strong>Embarcações grandes:</strong> permitem transportar tripulações numerosas, armamentos pesados, instalações especiais e grandes estoques.</li>
+                        <li class="sx101"><strong>Embarcações colossais:</strong> projetos excepcionais, capazes de abrigar estruturas complexas, grandes contingentes e sistemas avançados. Exigem investimentos e manutenção consideravelmente maiores.</li>
+                    </ul>
+                    <p class="sx37">O porte determina o orçamento inicial de construção. Não é permitido comprar módulos com Pontos de Construção negativos.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    ATRIBUTOS NAVAIS <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Toda embarcação possui seis atributos, classificados de 0 a 4 na construção inicial. Cada ponto de atributo custa 1 Ponto de Atributo Naval.</p>
+                    <div class="naval-rolagem" data-naval="pan"></div>
+                    <p class="sx37">Os pontos podem ser distribuídos livremente entre os seis atributos, respeitando o limite inicial de 4.</p>
+                    <div data-naval="atributos"></div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    PONTOS DE INTEGRIDADE E DESEMPENHO <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Os atributos determinam os valores básicos da embarcação.</p>
+                    <h4 class="highlight-text sx107">Pontos de Integridade</h4>
+                    <div class="naval-rolagem" data-naval="integridade-base"></div>
+                    <p class="sx37"><strong>Fórmula:</strong> Pontos de Integridade máximos = Integridade base + (Casco × 20).</p>
+                    <p class="sx37"><strong>Exemplo:</strong> um navio médio com Casco 3 terá 140 + (3 × 20) = <strong>200 Pontos de Integridade</strong>.</p>
+                    <h4 class="highlight-text sx107">Velocidade naval</h4>
+                    <p class="sx37"><strong>Velocidade = 2 + (Propulsão × 2) + bônus de propulsão.</strong> O resultado representa unidades de deslocamento por turno de navegação, conforme a escala definida pelo mestre.</p>
+                    <p class="sx37"><strong>Escala deste RPG:</strong> Tempo por Quadrado = 14 − Velocidade, com mínimo de 1 hora. É esse o tempo mostrado na Loja de Barcos e usado pela calculadora de rota dos mapas.</p>
+                    <div class="naval-rolagem" data-naval="escala-velocidade"></div>
+                    <h4 class="highlight-text sx107">Capacidade de manobra</h4>
+                    <p class="sx37">Manobra = atributo Manobrabilidade + bônus de equipamentos.</p>
+                    <h4 class="highlight-text sx107">Eficiência de navegação</h4>
+                    <p class="sx37">Navegação = atributo Navegação + bônus de instrumentos.</p>
+                    <h4 class="highlight-text sx107">Eficiência de armamento</h4>
+                    <p class="sx37">Armamento = atributo Armamento + bônus de instalação.</p>
+                    <h4 class="highlight-text sx107">Eficiência dos sistemas</h4>
+                    <p class="sx37">Sistemas = atributo Sistemas + bônus tecnológicos.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    MATERIAIS DE CONSTRUÇÃO <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Os materiais determinam a qualidade física da embarcação. O material principal é aquele utilizado na construção predominante do casco. Materiais secundários podem ser utilizados em reforços, estruturas internas e componentes específicos.</p>
+                    <h4 class="highlight-text sx107">Madeiras</h4>
+                    <div class="naval-rolagem" data-naval="madeiras"></div>
+                    <h4 class="highlight-text sx107">Revestimento de Pedra do Mar</h4>
+                    <ul class="sx116">
+                        <li class="sx101">Pode ser aplicado em partes específicas do casco.</li>
+                        <li class="sx101">Dificulta a identificação da embarcação por determinados animais marinhos, como Reis dos Mares, conforme as regras do mestre.</li>
+                        <li class="sx101">Não torna o navio invisível nem elimina todos os riscos marítimos.</li>
+                        <li class="sx101">Seu uso exige especialistas e materiais raros.</li>
+                    </ul>
+                    <h4 class="highlight-text sx107">Liga metálica reforçada</h4>
+                    <ul class="sx116">
+                        <li class="sx101">Permite reforçar estruturas e pontos de impacto.</li>
+                        <li class="sx101">+10 Pontos de Integridade máximos quando aplicada em reforços estruturais.</li>
+                        <li class="sx101">Aumenta o peso da embarcação e pode reduzir sua manobrabilidade.</li>
+                    </ul>
+                    <p class="sx37"><strong>Regra de materiais:</strong> os bônus de integridade dos materiais não se acumulam integralmente. Apenas o material principal e um reforço estrutural podem fornecer bônus de integridade.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    ESTRUTURA E COMPARTIMENTOS <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Toda embarcação possui uma estrutura básica, mas o construtor pode personalizar os ambientes internos.</p>
+                    <h4 class="highlight-text sx107">Estruturas básicas gratuitas</h4>
+                    <p class="sx37">Toda embarcação recebe:</p>
+                    <ul class="sx116" data-naval="estruturas-basicas"></ul>
+                    <p class="sx37">Esses componentes são considerados parte da construção básica e não consomem Pontos de Construção.</p>
+                    <h4 class="highlight-text sx107">Compartimentos adicionais</h4>
+                    <div class="naval-rolagem" data-naval="compartimentos"></div>
+                    <p class="sx37">Cada compartimento deve ter uma localização definida na planta da embarcação. O mestre poderá limitar a quantidade de compartimentos de acordo com o espaço disponível.</p>
+                    <h4 class="highlight-text sx107">Capacidade interna</h4>
+                    <p class="sx37">Um dormitório coletivo comporta aproximadamente:</p>
+                    <div class="naval-rolagem" data-naval="capacidade-dormitorio"></div>
+                    <p class="sx37">Esses valores podem ser multiplicados mediante a compra de dormitórios adicionais, desde que exista espaço disponível.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    SISTEMAS DE PROPULSÃO <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">O sistema de propulsão determina como a embarcação se movimenta. O construtor deverá escolher um sistema principal.</p>
+                    <div class="naval-rolagem" data-naval="propulsao"></div>
+                    <p class="sx37">No sistema híbrido, o custo já inclui os dois sistemas combinados.</p>
+                    <h4 class="highlight-text sx107">Melhorias de propulsão</h4>
+                    <div class="naval-rolagem" data-naval="melhorias"></div>
+                    <p class="sx37">O bônus total de velocidade proveniente de melhorias comuns não poderá ultrapassar +3.</p>
+                    <p class="sx121">Os custos em Pontos de Construção das melhorias de propulsão não constam nas regras originais; os valores desta tabela são provisórios.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    EQUIPAMENTOS E INSTALAÇÕES <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Esta etapa permite personalizar as funções da embarcação.</p>
+                    <h4 class="highlight-text sx107">Equipamentos de navegação</h4>
+                    <div class="naval-rolagem" data-naval="navegacao"></div>
+                    <p class="sx37">A aquisição de Log Pose e Eternal Pose depende da disponibilidade desses instrumentos no cenário.</p>
+                    <h4 class="highlight-text sx107">Equipamentos de sobrevivência</h4>
+                    <div class="naval-rolagem" data-naval="sobrevivencia"></div>
+                    <p class="sx121">A Câmara frigorífica aparece nesta tabela e na de compartimentos, mas é uma única instalação: seu custo é pago uma só vez.</p>
+                    <h4 class="highlight-text sx107">Sistemas especiais</h4>
+                    <div class="naval-rolagem" data-naval="especiais"></div>
+                    <p class="sx37">Sistemas especiais precisam de espaço, energia e profissionais capazes de instalá-los.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    ARMAMENTOS NAVAIS <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">O navio pode receber armamentos ofensivos e defensivos. Cada equipamento precisa de espaço de instalação, estrutura de sustentação e operadores.</p>
+                    <div class="naval-rolagem" data-naval="armamentos"></div>
+                    <p class="sx37">O custo representa a instalação, não a quantidade de munição.</p>
+                    <h4 class="highlight-text sx107">Limite de armamentos por porte</h4>
+                    <div class="naval-rolagem" data-naval="limite-instalacoes"></div>
+                    <p class="sx37">Uma instalação pode conter mais de uma peça de artilharia, caso o projeto possua estrutura e espaço compatíveis. O mestre deverá aprovar instalações excepcionalmente pesadas.</p>
+                    <h4 class="highlight-text sx107">Proteções defensivas</h4>
+                    <div class="naval-rolagem" data-naval="defesas"></div>
+                    <p class="sx37">Cada defesa possui uma função específica. Não é permitido somar bônus de maneira indiscriminada para tornar o navio invulnerável.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    SISTEMAS EXCLUSIVOS E PERSONALIZAÇÃO <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Esta categoria permite criar embarcações verdadeiramente únicas. Diferentemente dos equipamentos convencionais, os sistemas exclusivos podem apresentar efeitos que não existem em navios comuns. Cada sistema exclusivo precisa de uma descrição, custo em Pontos de Construção, requisitos, limitações e efeitos mecânicos.</p>
+                    <div class="naval-rolagem" data-naval="exclusivos"></div>
+                    <h4 class="highlight-text sx107">Criação de sistemas personalizados</h4>
+                    <p class="sx37">Os jogadores podem propor sistemas que não estejam na tabela. Para isso, deverão apresentar:</p>
+                    <ol class="sx116">
+                        <li class="sx101">Nome do sistema.</li>
+                        <li class="sx101">Descrição visual.</li>
+                        <li class="sx101">Finalidade.</li>
+                        <li class="sx101">Funcionamento.</li>
+                        <li class="sx101">Custo em Pontos de Construção.</li>
+                        <li class="sx101">Requisitos de instalação.</li>
+                        <li class="sx101">Limitações.</li>
+                        <li class="sx101">Possíveis riscos.</li>
+                    </ol>
+                    <p class="sx37">O mestre determinará o custo de acordo com a complexidade. Sistemas que ofereçam múltiplas vantagens deverão ter custos adicionais ou limitações proporcionais.</p>
+                    <div class="naval-rolagem" data-naval="escala-personalizados"></div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    TRIPULAÇÃO E PROFISSÕES <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Uma embarcação depende de pessoas para funcionar corretamente. Mesmo um navio extremamente avançado pode apresentar problemas quando não possui profissionais qualificados. Cada tripulante pode ocupar uma função principal.</p>
+                    <div class="naval-rolagem" data-naval="profissoes"></div>
+                    <h4 class="highlight-text sx107">Qualidade da tripulação</h4>
+                    <div class="naval-rolagem" data-naval="qualificacoes"></div>
+                    <p class="sx37">O bônus é aplicado apenas quando a profissão corresponde à atividade executada. Exemplo: um carpinteiro especialista concede +2 em testes de reparo estrutural, mas não concede o mesmo bônus em testes de navegação.</p>
+                    <h4 class="highlight-text sx107">Tripulação mínima operacional</h4>
+                    <p class="sx37">Para manter uma embarcação em funcionamento:</p>
+                    <div class="naval-rolagem" data-naval="tripulacao-minima"></div>
+                    <p class="sx37">Esses números representam o mínimo para operar os sistemas básicos. Não representam a tripulação ideal para combate, navegação contínua ou utilização simultânea de todos os equipamentos.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    MECÂNICA DE TESTES NAVAIS <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Todas as ações relacionadas à embarcação utilizarão uma mecânica comum.</p>
+                    <h4 class="highlight-text sx107">Rolagem padrão</h4>
+                    <p class="sx37"><strong>2d6 + Atributo + Bônus.</strong> O resultado será comparado com uma dificuldade estabelecida pelo mestre.</p>
+                    <div class="naval-rolagem" data-naval="dificuldades"></div>
+                    <h4 class="highlight-text sx107">Exemplos de testes</h4>
+                    <ul class="sx116">
+                        <li class="sx101">Atravessar uma tempestade: 2d6 + Navegação.</li>
+                        <li class="sx101">Realizar uma curva extremamente fechada: 2d6 + Manobrabilidade.</li>
+                        <li class="sx101">Escapar de uma perseguição: 2d6 + Propulsão.</li>
+                        <li class="sx101">Resistir a uma colisão: 2d6 + Casco.</li>
+                        <li class="sx101">Operar um sistema experimental: 2d6 + Sistemas.</li>
+                        <li class="sx101">Realizar um disparo naval: 2d6 + Armamento.</li>
+                    </ul>
+                    <p class="sx37">O profissional responsável poderá acrescentar seu bônus de qualificação.</p>
+                    <h4 class="highlight-text sx107">Graus de resultado</h4>
+                    <div class="naval-rolagem">
+                        <table>
+                            <thead>
+                                <tr><th>Resultado</th><th>Consequência</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>5 ou mais acima da dificuldade</td><td>Sucesso excepcional</td></tr>
+                                <tr><td>Igual ou acima</td><td>Sucesso</td></tr>
+                                <tr><td>Até 2 abaixo</td><td>Sucesso parcial, com complicação</td></tr>
+                                <tr><td>3 a 5 abaixo</td><td>Falha</td></tr>
+                                <tr><td>6 ou mais abaixo</td><td>Falha crítica</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="sx37">O mestre determina a consequência de acordo com a situação. Um sucesso parcial pode significar que o navio atravessa uma tempestade, mas sofre danos, perde equipamentos ou consome recursos adicionais.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    CONSTRUÇÃO E PROFISSÃO DE CARPINTEIRO <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">A construção naval exige um profissional especializado. O carpinteiro é responsável por transformar os materiais em uma embarcação funcional, executar projetos, supervisionar a montagem e garantir a integridade estrutural.</p>
+                    <h4 class="highlight-text sx107">Etapas obrigatórias</h4>
+                    <ol class="sx116">
+                        <li class="sx101"><strong>Projeto naval:</strong> o carpinteiro deverá apresentar a planta da embarcação, incluindo dimensões, distribuição dos ambientes, estrutura e sistemas.</li>
+                        <li class="sx101"><strong>Aquisição de materiais:</strong> os materiais deverão ser adquiridos ou encontrados durante aventuras.</li>
+                        <li class="sx101"><strong>Preparação estrutural:</strong> o casco, as vigas, as anteparas e os suportes deverão ser preparados.</li>
+                        <li class="sx101"><strong>Montagem:</strong> a estrutura principal será construída e os compartimentos serão instalados.</li>
+                        <li class="sx101"><strong>Instalação dos sistemas:</strong> propulsão, direção, equipamentos, armamentos e mecanismos especiais serão instalados.</li>
+                        <li class="sx101"><strong>Finalização:</strong> o carpinteiro realizará os acabamentos, verificações e testes de funcionamento.</li>
+                        <li class="sx101"><strong>Teste marítimo:</strong> a embarcação deverá realizar uma viagem experimental antes de ser considerada oficialmente concluída.</li>
+                    </ol>
+                    <h4 class="highlight-text sx107">Tempo de construção</h4>
+                    <div class="naval-rolagem" data-naval="tempo-construcao"></div>
+                    <p class="sx37">O tempo representa trabalho contínuo de uma equipe adequada, não necessariamente dias de interpretação em campanha. Projetos especiais, materiais raros ou falta de profissionais podem aumentar esse período.</p>
+                    <h4 class="highlight-text sx107">Bônus do carpinteiro</h4>
+                    <div class="naval-rolagem" data-naval="carpinteiro"></div>
+                    <p class="sx37">O nível do carpinteiro não substitui os requisitos materiais ou financeiros. Os cinco níveis acima correspondem aos cinco níveis da classe Carpinteiro, descritos em <a href="classes.html">Classes</a>.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    CUSTOS FINANCEIROS <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Os Pontos de Construção determinam a complexidade do projeto, enquanto os Berries representam o investimento financeiro. Como referência econômica inicial:</p>
+                    <div class="naval-rolagem" data-naval="investimento"></div>
+                    <p class="sx37">O investimento-base contempla a estrutura convencional, mão de obra comum e materiais de qualidade adequada. Os seguintes elementos podem aumentar o custo:</p>
+                    <ul class="sx116">
+                        <li class="sx101">Madeiras raras.</li>
+                        <li class="sx101">Metais especiais.</li>
+                        <li class="sx101">Equipamentos experimentais.</li>
+                        <li class="sx101">Armamentos avançados.</li>
+                        <li class="sx101">Mecanismos personalizados.</li>
+                        <li class="sx101">Mão de obra especializada.</li>
+                        <li class="sx101">Construção em estaleiros de alto nível.</li>
+                    </ul>
+                    <p class="sx37">O mestre poderá ajustar os valores de acordo com a economia do cenário.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    DANOS E DESTRUIÇÃO NAVAL <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Durante batalhas, acidentes e eventos marítimos, os navios poderão sofrer danos estruturais. A integridade será dividida em cinco condições.</p>
+                    <div class="naval-rolagem" data-naval="condicoes-dano"></div>
+                    <h4 class="highlight-text sx107">Danos localizados</h4>
+                    <p class="sx37">Além dos Pontos de Integridade gerais, o mestre poderá utilizar pontos estruturais específicos:</p>
+                    <ul class="sx116">
+                        <li class="sx101">Casco.</li>
+                        <li class="sx101">Mastro.</li>
+                        <li class="sx101">Velas.</li>
+                        <li class="sx101">Leme.</li>
+                        <li class="sx101">Hélices.</li>
+                        <li class="sx101">Convés.</li>
+                        <li class="sx101">Armamentos.</li>
+                        <li class="sx101">Sistemas internos.</li>
+                    </ul>
+                    <p class="sx37">Quando um componente recebe um ataque direcionado, o mestre poderá determinar um teste de resistência utilizando Casco ou Sistemas. Um componente incapacitado não poderá funcionar até ser reparado.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    MANUTENÇÃO E REPAROS <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Navios precisam de manutenção regular. A cada viagem importante, o mestre poderá solicitar uma avaliação de conservação.</p>
+                    <div class="naval-rolagem">
+                        <table>
+                            <thead>
+                                <tr><th>Estado</th><th>Consequência</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Conservado</td><td>Nenhuma penalidade</td></tr>
+                                <tr><td>Desgastado</td><td>Pequenas falhas</td></tr>
+                                <tr><td>Danificado</td><td>-1 em testes relacionados à estrutura afetada</td></tr>
+                                <tr><td>Abandonado</td><td>Risco de falhas graves</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <h4 class="highlight-text sx107">Reparos</h4>
+                    <div class="naval-rolagem">
+                        <table>
+                            <thead>
+                                <tr><th>Serviço</th><th>Custo em Pontos de Construção de trabalho</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Reparo superficial</td><td>1</td></tr>
+                                <tr><td>Reparo estrutural simples</td><td>2</td></tr>
+                                <tr><td>Reparo estrutural complexo</td><td>4</td></tr>
+                                <tr><td>Recuperação de componente</td><td>3</td></tr>
+                                <tr><td>Reconstrução de compartimento</td><td>4</td></tr>
+                                <tr><td>Reconstrução de casco</td><td>6</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="sx37">Esses valores representam esforço técnico, não Pontos de Construção adicionais permanentes. O custo em Berries dependerá da quantidade de material e da mão de obra necessária. Um reparo não poderá ultrapassar a integridade máxima da embarcação, salvo quando envolver uma melhoria estrutural aprovada.</p>
+                    <h4 class="highlight-text sx107">Desgaste em viagem</h4>
+                    <p class="sx37">Cada madeira da <a href="loja-de-carpinteiros.html">Loja de Carpinteiros</a> informa quantos Pontos de Integridade o navio perde por navegação, e os eventos de viagem de cada Mar, descritos em <a href="geografia.html">Geografia</a>, também retiram Pontos de Integridade do navio.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    COMBATE NAVAL <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">O combate entre embarcações será dividido em rodadas. Cada rodada representa um intervalo de combate definido pelo mestre, normalmente de alguns minutos.</p>
+                    <h4 class="highlight-text sx107">Ordem de combate</h4>
+                    <ol class="sx116">
+                        <li class="sx101">Identificação das embarcações.</li>
+                        <li class="sx101">Determinação da distância.</li>
+                        <li class="sx101">Teste de iniciativa naval.</li>
+                        <li class="sx101">Movimentação.</li>
+                        <li class="sx101">Ações de artilharia.</li>
+                        <li class="sx101">Ações especiais.</li>
+                        <li class="sx101">Aplicação dos danos.</li>
+                    </ol>
+                    <h4 class="highlight-text sx107">Iniciativa naval</h4>
+                    <p class="sx37">Cada embarcação realiza 2d6 + Manobrabilidade + bônus. A tripulação com maior resultado age primeiro.</p>
+                    <h4 class="highlight-text sx107">Distâncias</h4>
+                    <div class="naval-rolagem">
+                        <table>
+                            <thead>
+                                <tr><th>Distância</th><th>Classificação</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>0 a 50 metros</td><td>Curta</td></tr>
+                                <tr><td>51 a 150 metros</td><td>Média</td></tr>
+                                <tr><td>151 a 300 metros</td><td>Longa</td></tr>
+                                <tr><td>301 a 500 metros</td><td>Muito longa</td></tr>
+                                <tr><td>Acima de 500 metros</td><td>Fora do alcance convencional</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <h4 class="highlight-text sx107">Disparos</h4>
+                    <p class="sx37">O operador do armamento realiza 2d6 + Armamento + qualificação. O resultado é comparado à dificuldade de acerto, definida pela distância, movimentação e condições ambientais.</p>
+                    <div class="naval-rolagem" data-naval="dano-armamentos"></div>
+                    <p class="sx37">Os valores representam dano em Pontos de Integridade antes de defesas e modificadores. Armas especiais deverão possuir regras próprias, especialmente quando causarem incêndios, perfurações ou danos em áreas específicas.</p>
+                    <h4 class="highlight-text sx107">Colisões</h4>
+                    <p class="sx37">Uma colisão será resolvida utilizando o atributo Casco e a velocidade relativa das embarcações. O mestre determinará o dano de acordo com o porte, a velocidade e a estrutura envolvida. Navios com reforço de proa recebem vantagem defensiva nas colisões.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    EVOLUÇÃO E MELHORIAS <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Uma embarcação pode evoluir durante a campanha. Entretanto, melhorias não são gratuitas e precisam respeitar a estrutura original. O jogador poderá investir em:</p>
+                    <ul class="sx116">
+                        <li class="sx101">Aumento de integridade.</li>
+                        <li class="sx101">Melhoria de propulsão.</li>
+                        <li class="sx101">Ampliação de compartimentos.</li>
+                        <li class="sx101">Instalação de armamentos.</li>
+                        <li class="sx101">Sistemas tecnológicos.</li>
+                        <li class="sx101">Reforços estruturais.</li>
+                        <li class="sx101">Modificações estéticas.</li>
+                        <li class="sx101">Sistemas exclusivos.</li>
+                    </ul>
+                    <h4 class="highlight-text sx107">Evolução de atributos</h4>
+                    <div class="naval-rolagem" data-naval="evolucao"></div>
+                    <p class="sx37">O nível 5 representa uma embarcação excepcional e exige aprovação do mestre, além de materiais e profissionais adequados. O limite de atributo poderá ultrapassar o limite inicial somente por meio de melhorias justificadas.</p>
+                    <h4 class="highlight-text sx107">Expansão do navio</h4>
+                    <p class="sx37">Uma embarcação poderá mudar de categoria, mas isso exige uma reforma estrutural completa ou uma reconstrução parcial. Por exemplo, transformar um navio médio em grande exige:</p>
+                    <ul class="sx116">
+                        <li class="sx101">Nova planta estrutural.</li>
+                        <li class="sx101">Ampliação do casco.</li>
+                        <li class="sx101">Reforço das vigas.</li>
+                        <li class="sx101">Adaptação da propulsão.</li>
+                        <li class="sx101">Ampliação dos sistemas internos.</li>
+                        <li class="sx101">Reavaliação da capacidade de tripulação.</li>
+                    </ul>
+                    <p class="sx37">Não basta acrescentar compartimentos para transformar um navio médio em grande.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    REGRAS ESPECIAIS DOS MARES <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">O sistema deverá considerar as particularidades dos mares do mapa.</p>
+                    <ul class="sx116">
+                        <li class="sx101"><strong>Reverse Mountain:</strong> atravessar a montanha exige projeto estrutural apropriado, propulsão suficiente e navegação especializada. Um navio convencional não recebe automaticamente capacidade para atravessá-la.</li>
+                        <li class="sx101"><strong>Calm Belt:</strong> atravessar essas águas exige preparação específica, considerando a ausência de ventos convencionais e a presença de Reis dos Mares.</li>
+                        <li class="sx101"><strong>Grand Line:</strong> exige Log Pose ou outro meio válido de orientação. Bússolas convencionais não são suficientes para navegar normalmente pela região.</li>
+                        <li class="sx101"><strong>Novo Mundo:</strong> condições climáticas extremamente instáveis podem exigir sistemas especiais, profissionais experientes e testes de navegação mais difíceis.</li>
+                        <li class="sx101"><strong>Ilha dos Homens-Peixe:</strong> a submersão exige uma estrutura preparada para suportar pressão e impedir infiltrações. O revestimento de bolhas utilizado para alcançar a ilha não deve ser confundido com um casco submarino. Isso não transforma o casco em uma estrutura permanentemente reforçada.</li>
+                        <li class="sx101"><strong>Tecnologia de Vegapunk:</strong> projetos inspirados em tecnologias extraordinárias devem exigir materiais, conhecimentos, autorização narrativa e custos compatíveis com sua raridade.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    REGRAS DE APROVAÇÃO <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Toda embarcação deverá passar por uma avaliação antes de ser utilizada oficialmente. O mestre deverá verificar:</p>
+                    <ul class="sx116">
+                        <li class="sx101">Se o porte corresponde às dimensões.</li>
+                        <li class="sx101">Se os atributos respeitam os Pontos de Atributo Naval disponíveis.</li>
+                        <li class="sx101">Se os módulos respeitam os Pontos de Construção disponíveis.</li>
+                        <li class="sx101">Se os compartimentos cabem na estrutura.</li>
+                        <li class="sx101">Se a capacidade de tripulação é coerente.</li>
+                        <li class="sx101">Se os sistemas possuem energia e espaço suficientes.</li>
+                        <li class="sx101">Se os armamentos respeitam os limites.</li>
+                        <li class="sx101">Se os materiais estão disponíveis.</li>
+                        <li class="sx101">Se o projeto respeita as condições do universo.</li>
+                    </ul>
+                    <p class="sx37">Nenhum navio poderá receber uma habilidade especial apenas por possuir um nome grandioso ou uma aparência diferenciada.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    MODELO OFICIAL DE FICHA NAVAL <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Este é o modelo oficial da ficha de uma embarcação. A calculadora de construção gera a ficha já preenchida com os valores do projeto.</p>
+                    <div data-naval="modelo-ficha"></div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    EXEMPLO DE APLICAÇÃO: MASTRO NEGRO <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Para demonstrar como o sistema funciona, imagine a construção de um navio pirata de porte médio: o projeto demonstrativo <strong>Mastro Negro</strong>, uma embarcação média com 30 Pontos de Construção disponíveis.</p>
+                    <h4 class="highlight-text sx107">Distribuição de atributos</h4>
+                    <div class="naval-rolagem" data-naval="exemplo-atributos"></div>
+                    <h4 class="highlight-text sx107">Integridade</h4>
+                    <p class="sx37">140 + (3 × 20) = 200 Pontos de Integridade, antes dos materiais.</p>
+                    <h4 class="highlight-text sx107">Distribuição dos Pontos de Construção</h4>
+                    <div class="naval-rolagem" data-naval="exemplo-pc"></div>
+                    <p class="sx37">O exemplo é uma demonstração de distribuição de orçamento, não uma ficha final de construção. Os espaços físicos e os requisitos dos sistemas ainda precisam ser conferidos na planta.</p>
+                    <button type="button" class="naval-botao naval-botao-largo" id="naval-carregar-exemplo-regras">Abrir o Mastro Negro na calculadora</button>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    OBSERVAÇÕES DE BALANCEAMENTO <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Para evitar problemas durante as campanhas, recomenda-se:</p>
+                    <ol class="sx116">
+                        <li class="sx101">O limite inicial de atributos é 4. O nível 5 é reservado para projetos excepcionais.</li>
+                        <li class="sx101">Um navio não pode acumular melhorias ilimitadas de velocidade ou resistência.</li>
+                        <li class="sx101">Materiais raros precisam ser encontrados, comprados ou conquistados em aventuras.</li>
+                        <li class="sx101">Sistemas especiais precisam de profissionais compatíveis.</li>
+                        <li class="sx101">Um navio grande não é automaticamente mais rápido ou mais resistente que um pequeno.</li>
+                        <li class="sx101">A quantidade de equipamentos precisa respeitar o espaço físico.</li>
+                    </ol>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    QUANTIDADE DE MATERIAIS POR PORTE DE NAVIO <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Os valores abaixo representam uma embarcação convencional de madeira, incluindo casco, estrutura, convés, mastros, velas e componentes básicos. Para facilitar a administração no RPG, utilizaremos seis tipos de recursos:</p>
+                    <ul class="sx116" data-naval="recursos"></ul>
+                    <div class="naval-rolagem" data-naval="materiais-porte"></div>
+                    <p class="sx37">Essas quantidades são referências de projeto para o RPG, não especificações de engenharia naval real.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    MATERIAIS ADICIONAIS PARA CONSTRUÇÕES ESPECIAIS <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Os materiais básicos não contemplam equipamentos especiais, armamentos ou instalações personalizadas.</p>
+                    <div class="naval-rolagem" data-naval="materiais-extras"></div>
+                    <p class="sx37">Essas quantidades são adicionais ao projeto básico.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="title-quantico toggle-title rank-title sx43">
+                    MATERIAIS ESPECIAIS E AQUISIÇÃO <span class="toggle-icon">▼</span>
+                </h2>
+                <div class="toggle-content rank-box">
+                    <p class="sx37">Algumas embarcações podem utilizar madeiras e recursos raros.</p>
+                    <h4 class="highlight-text sx107">Madeira de Adam (Árvore do Tesouro Adão)</h4>
+                    <ul class="sx116">
+                        <li class="sx101">Substitui a madeira convencional na estrutura que receber esse material.</li>
+                        <li class="sx101">Sua quantidade necessária permanece igual à quantidade de madeira prevista no projeto.</li>
+                        <li class="sx101">Sua aquisição é extremamente difícil.</li>
+                    </ul>
+                    <h4 class="highlight-text sx107">Madeira de Ébano</h4>
+                    <ul class="sx116">
+                        <li class="sx101">Pode substituir a madeira convencional.</li>
+                        <li class="sx101">Oferece maior densidade e resistência, com aumento do peso estrutural.</li>
+                    </ul>
+                    <h4 class="highlight-text sx107">Metal especial</h4>
+                    <ul class="sx116">
+                        <li class="sx101">Utilizado em estruturas reforçadas, armamentos, mecanismos e equipamentos experimentais.</li>
+                    </ul>
+                    <h4 class="highlight-text sx107">Pedra do Mar (Kairouseki)</h4>
+                    <ul class="sx116">
+                        <li class="sx101">Material extremamente raro.</li>
+                        <li class="sx101">Utilizado em aplicações especiais, como revestimentos específicos de embarcações.</li>
+                    </ul>
+                    <h4 class="highlight-text sx107">Regras para aquisição dos materiais</h4>
+                    <ol class="sx116">
+                        <li class="sx101">O jogador ou Carpinteiro escolhido deverá reunir 100% dos materiais necessários antes de iniciar a construção.</li>
+                        <li class="sx101">Materiais podem ser comprados, encontrados, recebidos como recompensa ou obtidos por exploração.</li>
+                        <li class="sx101">Madeiras especiais precisam ser adquiridas separadamente.</li>
+                        <li class="sx101">Materiais excedentes podem ser armazenados para futuras reformas.</li>
+                        <li class="sx101">Caso o projeto seja ampliado, será necessário reunir os materiais adicionais.</li>
+                        <li class="sx101">O carpinteiro deverá possuir qualificação compatível com a complexidade da embarcação.</li>
+                    </ol>
+                    <p class="sx37"><strong>Regra fundamental:</strong> os materiais representam a estrutura física do navio, enquanto os Pontos de Construção representam a complexidade dos equipamentos, instalações e melhorias. Portanto, são dois custos diferentes e ambos precisam ser respeitados. Um navio colossal não será construído apenas porque o jogador possui dinheiro e pontos suficientes. Ele também precisará reunir toneladas de recursos e organizar uma verdadeira operação de construção naval.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/naval-dados.js"></script>
+    <script src="assets/js/naval-calculo.js"></script>
+    <script src="assets/js/construcao-naval.js"></script>
+</body>
+</html>

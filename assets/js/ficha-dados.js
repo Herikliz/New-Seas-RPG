@@ -4,117 +4,140 @@ var NS=window.NSF=window.NSF||{};
 NS.dados={
  "navios": {
   "Bote": {
-   "hp": 3,
+   "hp": 80,
+   "vidasAntigas": 3,
    "gender": "m",
    "grupo": "Navios comuns"
   },
   "Barco Pesqueiro": {
-   "hp": 5,
+   "hp": 140,
+   "vidasAntigas": 5,
    "gender": "m",
    "grupo": "Navios comuns"
   },
   "Escuna": {
-   "hp": 7,
+   "hp": 160,
+   "vidasAntigas": 7,
    "gender": "f",
    "grupo": "Navios comuns"
   },
   "Brigue": {
-   "hp": 8,
+   "hp": 180,
+   "vidasAntigas": 8,
    "gender": "m",
    "grupo": "Navios comuns"
   },
   "Caravela": {
-   "hp": 9,
+   "hp": 260,
+   "vidasAntigas": 9,
    "gender": "f",
    "grupo": "Navios comuns"
   },
   "Fragata": {
-   "hp": 10,
+   "hp": 320,
+   "vidasAntigas": 10,
    "gender": "f",
    "grupo": "Navios comuns"
   },
   "Gran General": {
-   "hp": 12,
+   "hp": 340,
+   "vidasAntigas": 12,
    "gender": "m",
    "grupo": "Navios comuns"
   },
   "C-15 Kenpachi": {
-   "hp": 5,
+   "hp": 140,
+   "vidasAntigas": 5,
    "gender": "m",
    "grupo": "Navios do Governo"
   },
   "Z-10 Perci": {
-   "hp": 7,
+   "hp": 220,
+   "vidasAntigas": 7,
    "gender": "m",
    "grupo": "Navios do Governo"
   },
   "B-47 Hajime": {
-   "hp": 10,
+   "hp": 320,
+   "vidasAntigas": 10,
    "gender": "m",
    "grupo": "Navios do Governo"
   },
   "T-33 Apollo": {
-   "hp": 10,
+   "hp": 320,
+   "vidasAntigas": 10,
    "gender": "m",
    "grupo": "Navios do Governo"
   },
   "K-55 Mereoleona": {
-   "hp": 15,
+   "hp": 360,
+   "vidasAntigas": 15,
    "gender": "m",
    "grupo": "Navios do Governo"
   },
   "A-1 Atlas": {
-   "hp": 20,
+   "hp": 400,
+   "vidasAntigas": 20,
    "gender": "m",
    "grupo": "Navios do Governo"
   },
   "5-01 Sparkle": {
-   "hp": 7,
+   "hp": 220,
+   "vidasAntigas": 7,
    "gender": "m",
    "grupo": "Navios da Vanguarda"
   },
   "4-01 Dream": {
-   "hp": 10,
+   "hp": 320,
+   "vidasAntigas": 10,
    "gender": "m",
    "grupo": "Navios da Vanguarda"
   },
   "3-01 Scream": {
-   "hp": 10,
+   "hp": 330,
+   "vidasAntigas": 10,
    "gender": "m",
    "grupo": "Navios da Vanguarda"
   },
   "2-01 Liberty": {
-   "hp": 15,
+   "hp": 370,
+   "vidasAntigas": 15,
    "gender": "m",
    "grupo": "Navios da Vanguarda"
   },
   "1-01 Hope": {
-   "hp": 20,
+   "hp": 400,
+   "vidasAntigas": 20,
    "gender": "m",
    "grupo": "Navios da Vanguarda"
   },
   "Pérola Negra": {
-   "hp": null,
+   "hp": 290,
+   "vidasAntigas": null,
    "gender": "m",
    "grupo": "Navios especiais"
   },
   "Holandês Voador": {
-   "hp": null,
+   "hp": 400,
+   "vidasAntigas": null,
    "gender": "m",
    "grupo": "Navios especiais"
   },
   "Vingança da Rainha Ana": {
-   "hp": null,
+   "hp": 380,
+   "vidasAntigas": null,
    "gender": "f",
    "grupo": "Navios especiais"
   },
   "Silent Mary": {
-   "hp": null,
+   "hp": 380,
+   "vidasAntigas": null,
    "gender": "f",
    "grupo": "Navios especiais"
   },
   "Pequod": {
-   "hp": null,
+   "hp": 410,
+   "vidasAntigas": null,
    "gender": "m",
    "grupo": "Navios especiais"
   }

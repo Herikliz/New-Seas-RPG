@@ -5944,3 +5944,396 @@ body .toggle-all-wrapper .copy-btn {
     .admin-generator-box .sa-marca { gap: 8px; }
     .admin-generator-box input[type="text"].sa-data { width: 78px; }
 }
+
+.naval-rolagem {
+    overflow-x: auto;
+    margin: 0 0 15px;
+}
+.naval-rolagem table {
+    margin: 10px 0 5px;
+    min-width: 420px;
+}
+.naval-rolagem td,
+.naval-rolagem th {
+    vertical-align: top;
+}
+.naval-secao-calc {
+    overflow: visible;
+}
+.naval-calc {
+    text-align: left;
+}
+.naval-barra {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: flex-end;
+    margin-bottom: 12px;
+}
+.naval-barra .naval-campo {
+    flex: 1 1 280px;
+}
+.naval-status {
+    margin: 0 0 18px;
+    padding: 8px 12px;
+    border-left: 4px solid var(--accent-color);
+    background: var(--bg-color);
+    border-radius: 6px;
+    font-size: 14px;
+}
+.naval-botao {
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: 2px solid var(--accent-color);
+    background: var(--accent-color);
+    color: var(--button-text);
+    font-family: 'Quantico', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+    transition: filter 0.2s;
+}
+.naval-botao:hover {
+    filter: brightness(1.1);
+}
+.naval-botao-sec {
+    background: transparent;
+    color: var(--accent-color);
+}
+.naval-botao-largo {
+    width: 100%;
+    margin-top: 10px;
+}
+.naval-botao-perigo {
+    background: #d32f2f;
+    border-color: #d32f2f;
+    color: #ffffff;
+}
+.naval-grupo {
+    border: 1px solid var(--sidebar-border);
+    border-radius: var(--border-radius);
+    margin-bottom: 16px;
+    background: var(--bg-color);
+}
+.naval-grupo > summary {
+    cursor: pointer;
+    padding: 14px 18px;
+    font-family: 'Quantico', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--accent-color);
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+.naval-grupo > summary::-webkit-details-marker {
+    display: none;
+}
+.naval-grupo > summary::after {
+    content: '▼';
+    font-size: 0.7em;
+    transition: transform 0.2s ease;
+}
+.naval-grupo:not([open]) > summary::after {
+    transform: rotate(-90deg);
+}
+.naval-grupo[open] > summary {
+    border-bottom: 1px solid var(--sidebar-border);
+}
+.naval-grupo-corpo {
+    padding: 16px 18px;
+}
+.naval-grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 14px;
+    margin-bottom: 12px;
+}
+.naval-grade-larga {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+.naval-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+.naval-campo > label:not(.naval-opcao) {
+    color: var(--accent-color);
+    font-family: 'Quantico', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+}
+.naval-calc input[type="text"],
+.naval-calc input[type="number"],
+.naval-calc select,
+.naval-ficha-texto {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 2px solid var(--sidebar-border);
+    background: var(--sidebar-bg);
+    color: var(--text-color);
+    font-family: inherit;
+    font-size: 16px;
+    outline: none;
+}
+.naval-calc input[type="text"]:focus,
+.naval-calc input[type="number"]:focus,
+.naval-calc select:focus,
+.naval-ficha-texto:focus {
+    border-color: var(--accent-color);
+}
+.naval-passo {
+    display: flex;
+    align-items: stretch;
+    gap: 6px;
+}
+.naval-calc .naval-passo input[type="number"] {
+    width: 72px;
+    text-align: center;
+    padding: 8px 4px;
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+.naval-passo input::-webkit-outer-spin-button,
+.naval-passo input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+.naval-passo-btn {
+    width: 42px;
+    min-height: 42px;
+    border-radius: 8px;
+    border: 2px solid var(--accent-color);
+    background: transparent;
+    color: var(--accent-color);
+    font-family: 'Quantico', sans-serif;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+.naval-passo-btn:hover {
+    background: var(--accent-color);
+    color: var(--button-text);
+}
+.naval-opcoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 10px;
+    margin-bottom: 12px;
+}
+.naval-opcao,
+.naval-linha {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 12px;
+    border: 1px solid var(--sidebar-border);
+    border-radius: 8px;
+    background: var(--sidebar-bg);
+    cursor: pointer;
+}
+.naval-opcao:has(input:checked) {
+    border-color: var(--accent-color);
+}
+.naval-linha {
+    cursor: default;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.naval-opcao input[type="checkbox"] {
+    margin-top: 3px;
+    width: 18px;
+    height: 18px;
+    accent-color: var(--accent-color);
+    flex: 0 0 auto;
+}
+.naval-opcao-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex: 1 1 auto;
+    min-width: 0;
+}
+.naval-opcao-nome {
+    font-weight: bold;
+}
+.naval-dica {
+    color: var(--link-color);
+    font-size: 12px;
+    line-height: 1.4;
+}
+.naval-custo {
+    color: var(--accent-color);
+    font-family: 'Quantico', sans-serif;
+    font-size: 13px;
+    white-space: nowrap;
+    flex: 0 0 auto;
+}
+.naval-desativada {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+.naval-duplo {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+.naval-explica {
+    font-size: 14px;
+    margin: 0 0 12px;
+    opacity: 0.9;
+}
+.naval-subtitulo {
+    font-family: 'Quantico', sans-serif;
+    color: var(--accent-color);
+    font-size: 16px;
+    margin: 16px 0 8px;
+}
+.naval-pers {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr auto;
+    gap: 10px;
+    align-items: end;
+    margin-bottom: 10px;
+}
+.naval-alertas {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px 0;
+}
+.naval-alerta {
+    border-left: 4px solid var(--sidebar-border);
+    padding: 10px 14px;
+    border-radius: 8px;
+    background: var(--bg-color);
+    font-size: 14px;
+}
+.naval-alerta strong {
+    display: block;
+    font-family: 'Quantico', sans-serif;
+    margin-bottom: 4px;
+}
+.naval-alerta ul {
+    margin: 0 0 0 20px;
+}
+.naval-alerta li {
+    margin-bottom: 4px;
+}
+.naval-erro {
+    border-left-color: #d32f2f;
+}
+.naval-aviso {
+    border-left-color: #f9a825;
+}
+.naval-info {
+    border-left-color: #1e88e5;
+}
+.naval-ok {
+    border-left-color: #43a047;
+}
+.naval-resultados {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+.naval-bloco {
+    min-width: 0;
+}
+.naval-total td {
+    font-weight: bold;
+    background-color: rgba(103, 58, 183, 0.1);
+}
+.naval-ficha-texto {
+    min-height: 260px;
+    resize: vertical;
+    line-height: 1.5;
+    text-align: left;
+    margin-bottom: 8px;
+}
+.naval-resumo {
+    position: sticky;
+    bottom: 0;
+    z-index: 40;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 8px;
+    padding: 10px 12px;
+    margin-top: 18px;
+    background: var(--sidebar-bg);
+    border: 2px solid var(--accent-color);
+    border-radius: var(--border-radius);
+    box-shadow: 0 -6px 18px rgba(0, 0, 0, 0.35);
+}
+.naval-chip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 4px 6px;
+    border-radius: 8px;
+    background: var(--bg-color);
+    border: 1px solid var(--sidebar-border);
+    min-width: 0;
+}
+.naval-chip small {
+    font-size: 11px;
+    color: var(--link-color);
+}
+.naval-chip strong {
+    font-family: 'Quantico', sans-serif;
+    font-size: 18px;
+    color: var(--text-color);
+}
+body.pg-construcao-naval .toggle-all-wrapper {
+    bottom: 160px;
+}
+.naval-chip.naval-excedido {
+    border-color: #d32f2f;
+}
+.naval-chip.naval-excedido strong {
+    color: #ff5252;
+}
+@media (max-width: 768px) {
+    .naval-grade,
+    .naval-grade-larga,
+    .naval-opcoes {
+        grid-template-columns: 1fr;
+    }
+    .naval-pers {
+        grid-template-columns: 1fr;
+    }
+    .naval-secao-calc {
+        padding: 14px 12px;
+    }
+    .naval-grupo-corpo {
+        padding: 12px;
+    }
+    .naval-resumo {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 5px;
+        padding: 6px;
+        margin-left: -4px;
+        margin-right: -4px;
+    }
+    .naval-chip {
+        flex-direction: row;
+        flex-wrap: nowrap;
+        white-space: nowrap;
+        gap: 4px;
+        padding: 6px 2px;
+    }
+    .naval-chip small {
+        font-size: 10px;
+    }
+    .naval-chip strong {
+        font-size: 13px;
+    }
+}

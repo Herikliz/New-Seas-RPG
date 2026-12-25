@@ -1056,6 +1056,7 @@ if (mapGrids.length > 0) {
                 <option value="0" disabled selected>Carregando barcos...</option>
             </select>
             <input type="number" id="tempo-custom" placeholder="Horas por quadrado" min="1" style="display: none; margin-top: 10px; width: 100%; padding: 10px; border-radius: var(--border-radius); border: 1px solid var(--sidebar-border); background: var(--bg-color); color: var(--text-color); font-family: 'Comfortaa', sans-serif; box-sizing: border-box;">
+            <a id="tempo-custom-dica" href="construcao-naval.html" style="display: none; margin-top: 8px; font-size: 12px;">Descubra o Tempo por Quadrado do seu navio na Construção Naval</a>
         </div>
 
         <div class="input-group" id="navegador-container">
@@ -1253,8 +1254,8 @@ if (mapGrids.length > 0) {
                                 uls.forEach(ul => {
                                     const lis = ul.querySelectorAll('li');
                                     lis.forEach(li => {
-                                        if (li.textContent.includes('Velocidade:')) {
-                                            const match = li.textContent.match(/Velocidade:\s*(\d+)/);
+                                        if (li.textContent.includes('Tempo por Quadrado:')) {
+                                            const match = li.textContent.match(/Tempo por Quadrado:\s*(\d+)/);
                                             if (match && match[1]) speed = parseInt(match[1]);
                                         }
                                     });
@@ -2139,11 +2140,14 @@ if (mapGrids.length > 0) {
     }
 
     selectBarco.addEventListener('change', function() {
+        const dicaCustom = document.getElementById('tempo-custom-dica');
         if (this.value === 'custom') {
             tempoCustomInput.style.display = 'block';
+            if (dicaCustom) dicaCustom.style.display = 'block';
         } else {
             tempoCustomInput.style.display = 'none';
             tempoCustomInput.value = '';
+            if (dicaCustom) dicaCustom.style.display = 'none';
         }
         calcularTempo();
     });

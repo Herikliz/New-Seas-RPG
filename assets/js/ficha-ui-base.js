@@ -65,6 +65,22 @@
     function novoDocumento(senha) {
         return { password: senha, pcs: [{ pc: novoPersonagem(false), npcs: [] }], saveMode: "auto" };
     }
+    function migrarNavio(nv) {
+        if (!nv || nv.escala === "pi") return;
+        nv.escala = "pi";
+        var d = D.navios[nv.tipo], at = parseInt(nv.hpAtual, 10), mx = parseInt(nv.hpMax, 10);
+        if (d) {
+            if (d.vidasAntigas) {
+                if (!isNaN(at)) nv.hpAtual = Math.max(0, Math.round(at / d.vidasAntigas * d.hp));
+            } else {
+                nv.hpAtual = "";
+            }
+            nv.hpMax = d.hp;
+        } else if (nv.tipo === "Personalizado" && !isNaN(mx) && mx > 0 && mx <= 40) {
+            nv.hpMax = mx * 20;
+            if (!isNaN(at)) nv.hpAtual = at * 20;
+        }
+    }
     function completar(c) {
         if (!c) return;
         var base = novoPersonagem(c.isNPC);
@@ -78,6 +94,7 @@
         c.info.lockHArm = false; c.info.lockHObs = false; c.info.lockHRei = false;
         ["habilidadesExclusivas", "armasEquipadasList", "naviosList", "npcsComunsList", "npcsEspeciaisList", "alcunhasList"]
             .forEach(function (k) { if (!Array.isArray(c.info[k])) c.info[k] = []; });
+        c.info.naviosList.forEach(migrarNavio);
         if (c.info.alcunhasList.length > 1) {
             var at = c.info.alcunhasList.filter(function (a) { return a.nome === c.info.alcunhaAtiva; })[0];
             c.info.alcunhasList = at ? [at] : [];

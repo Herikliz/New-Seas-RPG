@@ -453,12 +453,12 @@
             ult.itens.push(k);
         });
         var tiposNavio = gruposNavio.concat(["Personalizado"]);
-        var navios = listaGenerica("naviosList", "NAVIOS", "Nenhum navio.", function () { return { tipo: "Bote", nomeCustom: "", hpAtual: "", hpMax: "" }; }, function (nv, k, c, render) {
+        var navios = listaGenerica("naviosList", "NAVIOS", "Nenhum navio.", function () { return { tipo: "Bote", nomeCustom: "", hpAtual: "", hpMax: "", escala: "pi" }; }, function (nv, k, c, render) {
             var cx = G([
                 mini("TIPO", "sel", nv.tipo, function (v) { nv.tipo = v; var d = D.navios[v]; if (d && d.hp) { nv.hpMax = d.hp; nv.hpAtual = d.hp; } render(); U.atualizar("navio"); }, tiposNavio),
                 mini("NOME DO NAVIO", "txt", nv.nomeCustom, function (v) { nv.nomeCustom = v; U.atualizar("navio"); }, null, { max: 60 }),
-                mini("HP ATUAL", "num", nv.hpAtual, function (v) { nv.hpAtual = v === "" ? "" : parseInt(v, 10) || 0; U.atualizar("navio"); }),
-                mini("HP MÁXIMO", "num", nv.hpMax, function (v) { nv.hpMax = v === "" ? "" : parseInt(v, 10) || 0; U.atualizar("navio"); }),
+                mini("INTEGRIDADE ATUAL", "num", nv.hpAtual, function (v) { nv.hpAtual = v === "" ? "" : parseInt(v, 10) || 0; U.atualizar("navio"); }),
+                mini("INTEGRIDADE MÁXIMA", "num", nv.hpMax, function (v) { nv.hpMax = v === "" ? "" : parseInt(v, 10) || 0; U.atualizar("navio"); }),
             ]);
             return cx;
         }, "+ Adicionar navio");
