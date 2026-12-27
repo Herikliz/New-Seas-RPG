@@ -503,7 +503,6 @@ NS.dados={
    "Potencial Extraordinário"
   ],
   "Silvers": [
-   "O Escolhido",
    "Pensamento Acelerado"
   ],
   "Tenryūbito: Família Donquixote": [
