@@ -66,6 +66,7 @@
                         <li class="sx101"><strong>Sem Akuma no Mi:</strong> 35.000 pontos de Haki.</li>
                         <li class="sx101"><strong>Com Akuma no Mi:</strong> 30.000 pontos de Haki.</li>
                     </ul>
+                    <p class="sx17"><strong>Limite de Haki do Rei:</strong> O limite base máximo de Haki do Rei de um personagem é de 10.000 pontos.</p>
                     <p class="sx17"><strong>Gasto de Estamina:</strong></p>
                     <ul class="sx201">
                         <li class="sx101">O uso contínuo de Haki exige maior esforço dependendo da técnica. Verifique a descrição de cada Haki nas seções abaixo para os valores exatos.</li>
@@ -196,6 +197,7 @@
                     <p class="sx37">O Haki mais poderoso, raro e desejado do RPG. Não pode ser despertado através de treino; a administração decide se o personagem é digno, avaliando sua personalidade e situação narrativa. Ele permite emitir sua vontade de forma tão intensa que adversários com vontade mais fraca desmaiam.</p>
                     <p class="sx37">Para despertar, é necessário presenciar a morte de alguém importante ou estar em situação de morte certa. Está ligado à intimidação e pode causar danos a objetos inanimados.</p>
                     <p class="sx184">O simples despertar desse espírito supremo prova a magnitude do indivíduo. Portanto, todos aqueles que despertam o Haki do Rei automaticamente <strong>aumentam seu teto máximo de Espírito em 5.000 pontos</strong>. Se o seu limite era 30.000 pontos, ele será permanentemente expandido para 35.000, e assim por diante.</p>
+                    <p class="sx184"><strong>Limite de Haki do Rei:</strong> O limite base máximo de Haki do Rei de um personagem é de 10.000 pontos.</p>
                     <p class="sx184"><strong>Requerimentos de Despertar:</strong> Merecimento | Feitos | Boa personalidade | Situação de quase morte/trauma presenciado</p>
                     <p class="sx184"><strong>Após Despertar:</strong> É necessário treinar o Haki do Rei para controlá-lo (4 treinos de domínio).</p>
 
@@ -279,14 +281,48 @@
                         DIFERENÇA DE ESPÍRITO
                     </h3>
 
-                    <div class="sx117">
+                    <p class="sx17"><strong>Defesa com Espírito:</strong> Quando o Espírito for usado para se defender do Haki do Rei, seu valor é dividido por 4 antes de calcular a diferença. Exemplo: 40.000 de Espírito ÷ 4 = 10.000, o que deixa o confronto em 10.000 contra 10.000.</p>
+
+                    <div class="calc-box sx204">
+                        <h4 class="sx205">Calculadora de Defesa contra o Haki do Rei</h4>
+
+                        <div class="input-group">
+                            <label for="dif-haki-rei">Haki do Rei do usuário (Total com buffs):</label>
+                            <input type="text" inputmode="numeric" autocomplete="off" id="dif-haki-rei" placeholder="Exemplo: 10.000">
+                        </div>
+                        <div class="input-group">
+                            <label for="dif-espirito">Espírito do alvo (Total com buffs):</label>
+                            <input type="text" inputmode="numeric" autocomplete="off" id="dif-espirito" placeholder="Exemplo: 40.000">
+                        </div>
+
+                        <div class="result-display sx206" id="dif-valores" hidden>
+                            Haki do Rei: <span id="dif-out-rei" class="sx209">0</span><br>
+                            Espírito ÷ 4: <span id="dif-out-esp" class="sx209">0</span><span id="dif-out-arred" hidden> (arredondado)</span><br>
+                            Diferença: <span id="dif-out-dif" class="sx209">0</span> pontos
+                        </div>
+
+                        <p class="sx17" id="dif-aviso">Preencha os dois campos para ver o resultado.</p>
+                        <div id="dif-faixa"></div>
+
+                        <template id="dif-negativa">
+                            <div class="sx117">
+                                <h4 class="highlight-text sx107">Diferença negativa</h4>
+                                <p class="sx17">O Espírito do alvo, já dividido por 4, é maior que o Haki do Rei do usuário. A vontade do usuário não consegue se impor sobre a do alvo.</p>
+                                <p class="sx31"><strong>Efeito:</strong> Apenas narrativo.</p>
+                            </div>
+                        </template>
+                    </div>
+
+                    <hr class="sx377">
+
+                    <div class="sx117" data-dif-min="0">
                         <h4 class="highlight-text sx107">Diferença de 0 a 999 pontos</h4>
                         <p class="sx17">As vontades se chocam, mas nenhuma delas é forte o bastante para subjugar a outra. O alvo sente a presença esmagadora do conquistador, percebendo instintivamente que está diante de alguém de espírito excepcional, porém mantém sua determinação intacta.</p>
                         <p class="sx31"><strong>Efeito:</strong> Apenas narrativo.</p>
                     </div>
 
                     <hr class="sx377">
-                    <div class="sx117">
+                    <div class="sx117" data-dif-min="1000">
                         <h4 class="highlight-text sx107">Diferença de 1.000 a 2.499 pontos</h4>
                         <p class="sx17">A vontade do usuário começa a se impor sobre a do alvo. A pressão invisível exercida pelo Haki do Rei faz com que seus movimentos se tornem ligeiramente mais hesitantes, enquanto sua confiança vacila diante da presença dominante do adversário.</p>
                         <p class="sx101"><strong>Debuff:</strong> -5% em Reflexo | -5% em Velocidade Corporal</p>
@@ -294,7 +330,7 @@
                     </div>
 
                     <hr class="sx377">
-                    <div class="sx117">
+                    <div class="sx117" data-dif-min="2500">
                         <h4 class="highlight-text sx107">Diferença de 2.500 a 4.999 pontos</h4>
                         <p class="sx17">A pressão espiritual torna-se sufocante. O alvo sente o próprio instinto de sobrevivência alertá-lo constantemente do perigo que está à sua frente, dificultando sua capacidade de reagir e executar ações com precisão.</p>
                         <p class="sx101"><strong>Debuff:</strong> -10% em Reflexo | -10% em Velocidade Corporal</p>
@@ -302,7 +338,7 @@
                     </div>
 
                     <hr class="sx377">
-                    <div class="sx117">
+                    <div class="sx117" data-dif-min="5000">
                         <h4 class="highlight-text sx107">Diferença de 5.000 a 7.499 pontos</h4>
                         <p class="sx17">A presença do conquistador pesa sobre a mente do alvo como uma montanha. Manter-se consciente e focado passa a exigir um enorme esforço mental, enquanto pensamentos de derrota e insegurança tentam se infiltrar em sua vontade.</p>
                         <p class="sx101"><strong>Debuff:</strong> -15% em Reflexo | -15% em Velocidade Corporal | -10% em Força/Destreza</p>
@@ -310,7 +346,7 @@
                     </div>
 
                     <hr class="sx377">
-                    <div class="sx117">
+                    <div class="sx117" data-dif-min="7500">
                         <h4 class="highlight-text sx107">Diferença de 7.500 a 9.999 pontos</h4>
                         <p class="sx17">A diferença entre as vontades torna-se brutal. O ambiente parece ser dominado pela presença do usuário, e aqueles afetados sentem como se estivessem lutando contra uma força inevitável. Cada movimento exige mais esforço, enquanto a própria determinação é constantemente pressionada.</p>
                         <p class="sx101"><strong>Debuff:</strong> -20% em Reflexo | -20% em Velocidade Corporal | -15% em Força/Destreza | Consome 25% mais Estamina para utilizar técnicas.</p>
@@ -318,7 +354,7 @@
                     </div>
 
                     <hr class="sx377">
-                    <div class="sx117">
+                    <div class="sx117" data-dif-min="10000">
                         <h4 class="highlight-text sx107">Diferença de 10.000 a 14.999 pontos</h4>
                         <p class="sx17">A vontade do usuário alcança um nível capaz de esmagar completamente espíritos inferiores. Para pessoas comuns, permanecer consciente diante dessa pressão torna-se impossível. Mesmo combatentes experientes precisam reunir toda sua força mental para resistir.</p>
                         <p class="sx17">Os jogadores deverão jogar <strong>2d20</strong> utilizando <a href="https://www.rolldicewithfriends.com/rooms/newseas" target="_blank">o link usado para as navegações</a> e usarão o <strong>menor resultado</strong>:</p>
@@ -331,7 +367,7 @@
                     </div>
 
                     <hr class="sx377">
-                    <div class="sx31">
+                    <div class="sx31" data-dif-min="15000">
                         <h4 class="highlight-text sx107">Diferença de 15.000 pontos ou mais</h4>
                         <p class="sx17">A supremacia da vontade do conquistador torna-se absoluta. A mera presença do usuário é suficiente para esmagar espíritos inferiores sem qualquer esforço consciente. Poucos são capazes de permanecer de pé diante de uma diferença tão absurda de poder.</p>
                         <p class="sx31"><strong>Efeito:</strong> Desmaiam automaticamente.</p>

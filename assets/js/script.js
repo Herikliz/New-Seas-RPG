@@ -5102,6 +5102,84 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    const difRei = document.getElementById('dif-haki-rei');
+    const difEsp = document.getElementById('dif-espirito');
+    if (difRei && difEsp) {
+        const difValores = document.getElementById('dif-valores');
+        const difAviso = document.getElementById('dif-aviso');
+        const difFaixa = document.getElementById('dif-faixa');
+        const difNegativa = document.getElementById('dif-negativa');
+        const difNumero = typeof BigInt === 'function' ? BigInt : Number;
+        const difZero = difNumero(0);
+        const difDois = difNumero(2);
+        const difQuatro = difNumero(4);
+        const difBlocos = Array.from(document.querySelectorAll('[data-dif-min]'))
+            .map(el => ({ minimo: difNumero(el.getAttribute('data-dif-min')), el: el }))
+            .sort((a, b) => (a.minimo > b.minimo ? -1 : a.minimo < b.minimo ? 1 : 0));
+
+        const difSomenteDigitos = texto => texto.replace(/\D/g, '').replace(/^0+(?=\d)/, '');
+        const difComPontos = texto => texto.replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+        const difMostrar = valor => (valor < difZero ? '-' : '') + difComPontos((valor < difZero ? -valor : valor).toString());
+
+        const difFormatarCampo = campo => {
+            const digitosAntes = campo.value.slice(0, campo.selectionStart).replace(/\D/g, '').length;
+            campo.value = difComPontos(difSomenteDigitos(campo.value));
+            let posicao = 0;
+            let contados = 0;
+            while (posicao < campo.value.length && contados < digitosAntes) {
+                if (/\d/.test(campo.value.charAt(posicao))) contados++;
+                posicao++;
+            }
+            campo.setSelectionRange(posicao, posicao);
+        };
+
+        const difExibirBloco = bloco => {
+            bloco.classList.remove('sx117');
+            bloco.classList.add('sx31', 'sx210');
+            difFaixa.appendChild(bloco);
+        };
+
+        const difCalcular = () => {
+            const digitosRei = difSomenteDigitos(difRei.value);
+            const digitosEsp = difSomenteDigitos(difEsp.value);
+            difFaixa.textContent = '';
+            if (digitosRei === '' || digitosEsp === '') {
+                difValores.hidden = true;
+                difAviso.hidden = false;
+                return;
+            }
+            const rei = difNumero(digitosRei);
+            const esp = difNumero(digitosEsp);
+            const resto = esp % difQuatro;
+            const quociente = (esp - resto) / difQuatro;
+            const espDividido = resto > difDois ? quociente + difNumero(1) : quociente;
+            const diferenca = rei - espDividido;
+            document.getElementById('dif-out-rei').textContent = difMostrar(rei);
+            document.getElementById('dif-out-esp').textContent = difMostrar(espDividido);
+            document.getElementById('dif-out-arred').hidden = resto === difZero;
+            document.getElementById('dif-out-dif').textContent = difMostrar(diferenca);
+            difValores.hidden = false;
+            difAviso.hidden = true;
+            if (diferenca < difZero) {
+                if (difNegativa && difNegativa.content.firstElementChild) difExibirBloco(difNegativa.content.firstElementChild.cloneNode(true));
+                return;
+            }
+            const faixa = difBlocos.find(b => diferenca >= b.minimo);
+            if (faixa) {
+                const copia = faixa.el.cloneNode(true);
+                copia.removeAttribute('data-dif-min');
+                difExibirBloco(copia);
+            }
+        };
+
+        [difRei, difEsp].forEach(campo => {
+            campo.addEventListener('input', () => {
+                difFormatarCampo(campo);
+                difCalcular();
+            });
+        });
+    }
+
     const calcHpTotal = document.getElementById('calc-hp-total');
     const calcTipoFerimento = document.getElementById('calc-tipo-ferimento');
     const calcHpLimite = document.getElementById('calc-hp-limite');

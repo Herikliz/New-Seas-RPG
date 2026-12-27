@@ -1507,7 +1507,8 @@ NS.dados={
    "padrao": 35000,
    "comAkuma": 30000,
    "silvers": 45000,
-   "bonusHakiDoRei": 5000
+   "bonusHakiDoRei": 5000,
+   "maximoHakiDoRei": 10000
   },
   "akumaPorAtributo": 10000
  }

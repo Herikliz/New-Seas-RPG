@@ -513,6 +513,12 @@
                 st.ami = teto;
                 return "Limite de " + fmt(lim.ami) + " pontos de Akuma no Mi (" + fmt(LIM.akumaPorAtributo) + " por atributo). O valor foi ajustado.";
             }
+        } else if (foco === "hRei") {
+            teto = Math.max(base, LIM.espirito.maximoHakiDoRei);
+            if (n(char.substats.hRei) > teto) {
+                char.substats.hRei = teto;
+                return "Limite de " + fmt(LIM.espirito.maximoHakiDoRei) + " pontos base de Haki do Rei. O valor foi ajustado.";
+            }
         } else if (foco === "estaminaHakiObsMetros") {
             teto = Math.floor(R.HO / 10);
             if (n(char.info.estaminaHakiObsMetros) > teto) {
