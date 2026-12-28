@@ -155,7 +155,7 @@
     async function escolherPassivoAtivo(nomeAtributo, passivo, ativo, proporcao) {
         if (ativo === passivo || !(ativo > 0)) return passivo;
         var valorAtivo = proporcao == null ? ativo : Math.floor(ativo * proporcao);
-        var r = await U.perguntar("Este atributo possui um buff de item ativo. Deseja puxar " + nomeAtributo + " baseada no valor passivo (" + fmt(passivo) + ") ou ativo (" + fmt(valorAtivo) + ")? Digite 1 para Passivo ou 2 para Ativo:", "text");
+        var r = await U.perguntar("Este atributo possui um buff ativo. Deseja puxar " + nomeAtributo + " baseada no valor passivo (" + fmt(passivo) + ") ou ativo (" + fmt(valorAtivo) + ")? Digite 1 para Passivo ou 2 para Ativo:", "text");
         if (r === "2") return valorAtivo;
         if (r === "1") return passivo;
         return null;

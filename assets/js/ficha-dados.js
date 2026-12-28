@@ -430,7 +430,7 @@ NS.dados={
   "Constituição Demoníaca": "+5% de Força e Resistência desde o início. Aos 10.000 pontos base: +10% e redução de 5% dos danos físicos recebidos. Aos 20.000: +15% e redução de 10%. Aos 30.000: +20% e redução de 15%.",
   "Constituição Única": "+10% de Força e +15% de Resistência.",
   "Contração Muscular": "+10% de Força e Resistência aos 5.000 pontos base (20% aos 15.000).",
-  "Espírito Contagiante": "Aos 5.000 pontos base: Aliados e Usuário +5% em todos os atributos, -10% de Estamina. Aos 15.000: +10% em todos os atributos, Usuário +10% de Resistência. Aos 25.000: +15% em todos os atributos, Usuário +10% de Redução de Dano.",
+  "Espírito Contagiante": "Aos 5.000 pontos base: +5% em todos os atributos (passivo para o Usuário, ativo para os Aliados) e -10% de Estamina para ambos. Aos 15.000: +10% em todos os atributos, Usuário +10% de Resistência. Aos 25.000: +15% em todos os atributos, Usuário +10% de Redução de Dano.",
   "Estoque Negro": "Até duas Akuma no Mi em estoque (se o usuário já tiver comido uma) e compra de Akuma no Mi fora da ilha onde foram sorteadas. Descontos no Submundo: 30% em Akuma no Mi de ฿1.000.000.000 a ฿1.999.999.999, 25% de ฿2.000.000.000 a ฿2.999.999.999 e 20% a partir de ฿3.000.000.000. Itens da loja que não sejam Akuma no Mi: 10%.",
   "Favoritismo Armista": "Aos 5.000 pontos base: arma favorita (+10% em Resistência e em Força ou Destreza). Aos 15.000: criações próprias (+10% em Resistência, Velocidade e em Força ou Destreza). Aos 25.000: bônus massivos de Resistência, Velocidade, Dano e Redução de Dano.",
   "Filho do Mar": "+5% em Reflexo e Resistência aos 5.000 pontos base (10% aos 15.000, 15% aos 25.000).",

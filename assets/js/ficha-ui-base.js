@@ -300,6 +300,7 @@
         social: { cor: "verde", info: "Recompensa, berries, organização e patente, além dos estilos de luta do personagem." },
         habilidades: { cor: "azul", info: "Habilidades únicas do personagem e as opções de cada uma." },
         atributos: { info: "Pontos base de Destreza, Força, Resistência e Velocidade, com os valores finais já calculados." },
+        origem: { cor: "verde", info: "De onde vem cada buff que está somado no personagem, passivo ou ativo, com a explicação de cada um. É só para consulta: nada daqui aparece na Ficha Pronta." },
         espirito: { cor: "roxo", info: "Pontos de Espírito e a distribuição do Haki do Armamento, da Observação e do Rei." },
         akuma: { cor: "vermelho", info: "Akuma no Mi do personagem e a distribuição dos pontos de Akuma." },
         estamina: { info: "Estamina atual e total, descanso e o cálculo do custo de estamina das ações." },

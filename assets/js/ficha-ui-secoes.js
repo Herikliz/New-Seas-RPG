@@ -118,6 +118,7 @@
                 ]),
             ], "nsf-grade-2"),
             G([F({ p: "info.aparencia", r: "REFERÊNCIA DE APARÊNCIA", t: "txt", max: 200, ph: "Exemplo: Roronoa Zoro (One Piece)", classe: "nsf-campo-largo" })]),
+            el("div", { class: "nsf-linha-btn" }, [U.botao("Detalhar Lore", function () { U.abrirLore(); }, "nsf-btn-roxo", "Árvore genealógica, passado, relações e outros detalhes da história")]),
         ]);
     });
 
@@ -459,7 +460,6 @@
                     ao: function (v, c2) { c2.info.habEstagios = c2.info.habEstagios || {}; c2.info.habEstagios[h] = parseInt(v, 10) || 0; return false; } }));
             });
         }
-        if (has("Espírito Contagiante")) out.push(F({ p: "info.aliadosEspiritoContagiante", r: "ESPÍRITO CONTAGIANTE: ALIADOS RECEBENDO O BÔNUS", t: "num", mostrarZero: true }));
         return out;
     }
     reg(function () {
@@ -523,6 +523,10 @@
             lista,
             el("div", { class: "nsf-linha-add" }, [el("div", { class: "nsf-campo" }, [el("label", { for: "nsf-hab-add", text: "NOVA HABILIDADE" }), addSel]), btnAdd]),
             caixaAtivos,
+            el("div", { class: "nsf-caixa" }, [["Basico", "Básico", 5], ["Intermediario", "Intermediário", 10], ["Avancado", "Avançado", 15]].map(function (a) {
+                return F({ p: "info.aliadosContagiante" + a[0], r: "Quantos Aliados com Espírito Contagiante " + a[1] + " você possui que estão na mesma ilha que você?", t: "num", mostrarZero: true, classe: "nsf-campo-pergunta",
+                    ajuda: "Cada aliado dá +" + a[2] + "% de buff ativo em Destreza, Força, Resistência e Velocidade." });
+            })),
         ]);
     });
 

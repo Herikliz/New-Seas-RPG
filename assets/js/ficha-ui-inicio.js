@@ -108,7 +108,7 @@
         grupoSecoes("nsf-sec-topo", ["identidade", "mecanica", "social"]),
         el("div", { class: "nsf-sec-colunas" }, [
             grupoSecoes("nsf-sec-col", ["habilidades", "atributos", "espirito", "akuma", "estamina", "dano", "historia"]),
-            grupoSecoes("nsf-sec-col", ["log", "inventario", "tecnicas", "resultado"]),
+            grupoSecoes("nsf-sec-col", ["log", "inventario", "tecnicas", "resultado", "origem"]),
         ]),
     ]));
     var resNome = el("b"), resSub = el("span");
@@ -134,7 +134,7 @@
         el("div", { class: "nsf-res-nome" }, [resNome, resSub]), attrsEl, el("div", { class: "nsf-res-barras" }, [barraHp, barraEst]),
     ]);
     var nav = el("nav", { class: "nsf-nav", "aria-label": "Seções da ficha" });
-    [["identidade", "IDENTIDADE"], ["mecanica", "MECÂNICAS"], ["social", "SOCIAL E ESTILOS"], ["habilidades", "HABILIDADES"], ["atributos", "ATRIBUTOS"], ["espirito", "ESPÍRITO"], ["akuma", "AKUMA"], ["estamina", "ESTAMINA"], ["dano", "DANO"], ["historia", "HISTÓRIA"], ["log", "LOG"], ["inventario", "INVENTÁRIO"], ["tecnicas", "TÉCNICAS"], ["resultado", "FICHA PRONTA"]].forEach(function (s) {
+    [["identidade", "IDENTIDADE"], ["mecanica", "MECÂNICAS"], ["social", "SOCIAL E ESTILOS"], ["habilidades", "HABILIDADES"], ["atributos", "ATRIBUTOS"], ["espirito", "ESPÍRITO"], ["akuma", "AKUMA"], ["estamina", "ESTAMINA"], ["dano", "DANO"], ["historia", "HISTÓRIA"], ["log", "LOG"], ["inventario", "INVENTÁRIO"], ["tecnicas", "TÉCNICAS"], ["resultado", "FICHA PRONTA"], ["origem", "ORIGEM DOS BUFFS"]].forEach(function (s) {
         nav.appendChild(el("a", { href: "#sec-" + s[0], text: s[1], onclick: function (ev) {
             ev.preventDefault();
             var d = document.getElementById("sec-" + s[0]); if (!d) return;
@@ -158,7 +158,7 @@
     var corpoIden = form.querySelector("#sec-identidade .nsf-secao-corpo");
     if (corpoIden) corpoIden.appendChild(U.caixaCondicoesAlcunha());
     var toast = el("div", { id: "nsf-toast", class: "nsf-toast", role: "status", "aria-live": "polite" });
-    app.appendChild(topo); app.appendChild(wrapAbas); app.appendChild(form); document.body.appendChild(toast);
+    app.appendChild(topo); app.appendChild(wrapAbas); app.appendChild(form); app.appendChild(U.paginaLore(form)); document.body.appendChild(toast);
 
     function nomeAba(c, padrao) { return (c.name || "").trim() || padrao; }
     var arrasto = null;
@@ -285,7 +285,7 @@
     function fecharFicha() {
         clearTimeout(S.temporizador);
         S.doc = null; S.docId = null; S.sujo = false; S.somenteLeitura = true; S.sincronizado = null; S.admSenha = false;
-        topoDoc.hidden = true; wrapAbas.hidden = true; form.hidden = true; fecharMenus();
+        topoDoc.hidden = true; wrapAbas.hidden = true; U.fecharLore(true); form.hidden = true; fecharMenus();
         document.body.classList.remove("nsf-colunas");
         U.mostrarEstadoSalvar();
     }
@@ -362,7 +362,7 @@
         selSalvar.value = doc.saveMode === "manual" ? "manual" : "auto";
         selSalvar.disabled = S.somenteLeitura;
         aplicarLayout(especial(id) ? "vertical" : detectarModo());
-        topoDoc.hidden = false; wrapAbas.hidden = false; form.hidden = false;
+        topoDoc.hidden = false; wrapAbas.hidden = false; U.fecharLore(true); form.hidden = false;
         Object.keys(btns).forEach(function (k) { if (["layout", "exportT", "exportA", "puxar"].indexOf(k) < 0) btns[k].disabled = S.somenteLeitura; });
         btns.mudarId.disabled = S.somenteLeitura || especial(id);
         msg(avisoAberta(), "nsf-ok");
