@@ -93,7 +93,7 @@
         var def = D.linhagens[ln];
         if (def.req && def.req.indexOf(info.raca) < 0 && !(ehNPC && info.raca === "Outra")) return "";
         if (["Bucaneiro", "Oni", "Lunariano"].indexOf(info.raca) >= 0) return "";
-        if (ln === "Charlotte" && info.raca === "Wotan") return "";
+        if (ln === "Charlotte" && ["Wotan", "Meio-Gigante"].indexOf(info.raca) >= 0) return "";
         return ln;
     }
 
@@ -267,7 +267,7 @@
             if (r === "Outra") return ehNPC;
             return buffsEscolhiveis(r).some(function (o) { return o.k === escolha; });
         }
-        var segundaValida = ln === "Charlotte" && rc2 && ["Bucaneiro", "Oni", "Lunariano", "Wotan"].indexOf(rc2) < 0 && (rc2 !== rc || rc2 === "Outra");
+        var segundaValida = ln === "Charlotte" && rc2 && ["Bucaneiro", "Oni", "Lunariano", "Wotan", "Meio-Gigante"].indexOf(rc2) < 0 && (rc2 !== rc || rc2 === "Outra");
         var charlotteCompleto = false;
         if (ln === "Charlotte") {
             aplicarRacaCharlotte(rc, i.selCharR1, i.customRaceBuffs);
@@ -702,6 +702,7 @@
         var ln = linhagemEfetiva(i, ehNPC);
 
         if (ln === "Charlotte") {
+            if (["Wotan", "Meio-Gigante"].indexOf(i.raca2) >= 0) i.raca2 = "";
             if (i.selCharR1 && buffsEscolhiveis(i.raca).every(function (o) { return o.k !== i.selCharR1; })) i.selCharR1 = "";
             if (i.selCharR2 && buffsEscolhiveis(i.raca2).every(function (o) { return o.k !== i.selCharR2; })) i.selCharR2 = "";
             if (i.selCharExtra1 && ATTR4.indexOf(i.selCharExtra1) < 0) i.selCharExtra1 = "";

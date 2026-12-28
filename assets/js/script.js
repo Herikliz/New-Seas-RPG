@@ -5207,7 +5207,6 @@ document.addEventListener('DOMContentLoaded', () => {
     if (window.location.pathname.includes('area-restrita')) {
 
         const textoAniv = document.getElementById('textoAniversario');
-        const checkCompartilhou = document.getElementById('checkCompartilhouAniversario');
         const preResultadoAniv = document.getElementById('resultadoAniversario');
         const btnCopiarAniv = document.getElementById('btn-copiar-resultado-aniversario');
 
@@ -5221,18 +5220,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 return;
             }
 
-            let textoFinal = `${texto}\n\n*Recompensas do Aniversariante:*\n* 2.000 pontos\n* 1.500 pontos em Haki e Akuma no Mi (caso possua)\n* ฿1.000.000.000\n* 2 Vales Navegação`;
-
-            if (checkCompartilhou && checkCompartilhou.checked) {
-                textoFinal += `\n\n*Recompensas dos Demais:*\n* 200 pontos\n* 150 pontos em Haki e Akuma no Mi (caso possua)`;
-            }
+            const textoFinal = `${texto}\n\n*Recompensas do Aniversariante:*\n* 500 pontos\n* ฿400.000.000`;
 
             preResultadoAniv.textContent = textoFinal;
             preResultadoAniv.style.display = 'block';
         }
 
         if (textoAniv) textoAniv.addEventListener('input', gerarTextoAniversario);
-        if (checkCompartilhou) checkCompartilhou.addEventListener('change', gerarTextoAniversario);
 
         if (btnCopiarAniv) {
             btnCopiarAniv.addEventListener('click', () => {

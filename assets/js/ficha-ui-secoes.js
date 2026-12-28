@@ -125,7 +125,7 @@
     function opcoesRaca(c, outra) {
         var l = Object.keys(D.racas).slice();
         if (c.isNPC) l.push("Outra");
-        if (ehCharlotte(c)) l = l.filter(function (r) { return r !== outra && ["Bucaneiro", "Oni", "Lunariano", "Wotan"].indexOf(r) < 0; });
+        if (ehCharlotte(c)) l = l.filter(function (r) { return r !== outra && ["Bucaneiro", "Oni", "Lunariano", "Wotan", "Meio-Gigante"].indexOf(r) < 0; });
         return l;
     }
     function linhagensPara(c) {
@@ -135,7 +135,7 @@
             var def = D.linhagens[k];
             var ok = !def.req || def.req.indexOf(i.raca) >= 0 || (c.isNPC && i.raca === "Outra");
             if (k === "Chinjao" && i.orgTipo === "Pirata" && i.raca === "Humano") ok = true;
-            if (k === "Charlotte" && i.raca === "Wotan") ok = false;
+            if (k === "Charlotte" && ["Wotan", "Meio-Gigante"].indexOf(i.raca) >= 0) ok = false;
             if (ok) l.push(k);
         });
         if (c.isNPC && i.raca === "Outra") l.push("Outra");

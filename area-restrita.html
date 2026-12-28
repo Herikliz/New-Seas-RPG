@@ -37,6 +37,8 @@
                                     <option value="akuma-fichas">Akuma no Mi</option>
                                     <option value="ranking">Ranking de Personagens</option>
                                     <option value="metragem-recompensas">Metragem de Recompensas</option>
+                                    <option value="armas-perdidas">Armas Perdidas pelo Mundo</option>
+                                    <option value="frutas-perdidas">Frutas Perdidas pelo Mundo</option>
                                     <option value="salario-adm">Salário: Semana de ADM</option>
                                 </select>
                             </div>
@@ -205,6 +207,16 @@
                                         </ul>
                                     </div>
                                 </div>
+                            </div>
+
+                            <div id="container-coisas-guardadas-armas-perdidas" class="category-section-coisas-guardadas" style="display: none; text-align: left;">
+                                <h3 class="mr-titulo">Armas Perdidas pelo Mundo</h3>
+                                <div id="lista-armas-perdidas" class="mr-grid"></div>
+                            </div>
+
+                            <div id="container-coisas-guardadas-frutas-perdidas" class="category-section-coisas-guardadas" style="display: none; text-align: left;">
+                                <h3 class="mr-titulo">Frutas Perdidas pelo Mundo</h3>
+                                <div id="lista-frutas-perdidas" class="mr-grid"></div>
                             </div>
 
                             <div id="container-coisas-guardadas-salario-adm" class="category-section-coisas-guardadas" style="display: none; text-align: left;">
@@ -504,9 +516,6 @@
                                     <div class="input-group">
                                         <label for="textoAniversario">Texto de Aniversário</label>
                                         <textarea id="textoAniversario" class="contador-textarea sx179" placeholder="Escreva o texto aqui..." rows="1"></textarea>
-                                    </div>
-                                    <div class="admin-checkbox-group sx37">
-                                        <label><input type="checkbox" id="checkCompartilhouAniversario" class="sx32"> Compartilhou?</label>
                                     </div>
                                     <div class="output-container">
                                         <pre id="resultadoAniversario" class="active" style="display: none;"></pre>
@@ -948,8 +957,11 @@
     <script src="assets/js/akuma-dados.js"></script>
     <script src="assets/js/akuma-fichas.js"></script>
     <script src="assets/js/script.js"></script>
-<script src="assets/js/ranking.js"></script>
+<script src="assets/js/meito-donos.js"></script>
+<script src="assets/js/locais-perdidos.js"></script>
+<script src="assets/js/locais-perdidos-pagina.js"></script>
 <script src="assets/js/herikliz.js"></script>
+<script src="assets/js/ranking.js"></script>
 <script src="assets/js/salario-adm.js"></script>
 </body>
 </html>

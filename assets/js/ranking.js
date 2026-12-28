@@ -1,5 +1,3 @@
-const FERRAMENTAS_ADM_LIBERADAS = false;
-
 (function () {
     'use strict';
     const SCRIPT_SRC = (document.currentScript && document.currentScript.src) || '';
@@ -7,7 +5,7 @@ const FERRAMENTAS_ADM_LIBERADAS = false;
     const painel = document.getElementById('container-coisas-guardadas-ranking');
     if (!painel) return;
 
-    if (!FERRAMENTAS_ADM_LIBERADAS) {
+    if (!HERIKLIZ_LIBERADO) {
         painel.remove();
         const opcaoRanking = document.querySelector('#select-coisas-guardadas option[value="ranking"]');
         if (opcaoRanking) opcaoRanking.remove();

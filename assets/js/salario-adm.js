@@ -49,7 +49,7 @@
 
     function ferramentaLiberada() {
         try {
-            return FERRAMENTAS_ADM_LIBERADAS === true;
+            return HERIKLIZ_LIBERADO === true;
         } catch (e) {
             return false;
         }
