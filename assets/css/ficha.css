@@ -79,7 +79,7 @@ body.pg-ficha.nsf-colunas .nsf-wrapper { max-width: 1900px; }
 .nsf-campo input[type="text"], .nsf-campo input[type="password"], .nsf-campo select, .nsf-campo textarea,
 .nsf-dialogo input, .nsf-dialogo select, .nsf-dialogo textarea {
     width: 100%; padding: 0 10px; border-radius: 6px; border: 1px solid var(--borda);
-    background: var(--campo); color: var(--texto); font: inherit; font-size: 14px; height: 36px; text-align: left;
+    background: var(--campo); color: var(--texto); font: inherit; font-size: 14px; height: 36px; text-align: justify;
 }
 .nsf-campo select, .nsf-dialogo select { appearance: none; padding-right: 32px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.5L6 6l4.5-4.5' fill='none' stroke='%2398a2ad' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-position: right 12px center; background-size: 12px 8px; background-repeat: no-repeat; text-overflow: ellipsis; }
 .nsf-campo select optgroup, .nsf-dialogo select optgroup { background: #1b1f23; color: var(--amarelo); font-style: normal; font-weight: 700; }
@@ -192,7 +192,7 @@ body.pg-ficha.nsf-colunas .nsf-wrapper { max-width: 1900px; }
 .nsf-chip { display: inline-block; background: rgba(34, 193, 224, .12); color: var(--ciano); border: 1px solid rgba(34, 193, 224, .35); border-radius: 999px; padding: 1px 10px; font-size: 11.5px; font-weight: 600; }
 .nsf-vazio { color: var(--apagado); font-style: italic; font-size: 13px; }
 
-.nsf-res { width: 100%; height: auto !important; min-height: 280px; max-height: 65vh; overflow: auto; white-space: pre-wrap; word-break: break-word; padding: 14px; border: 1px solid var(--borda); border-radius: 8px; background: #0e1114; color: #d5dbe0; font-family: 'Consolas', 'DejaVu Sans Mono', monospace; font-size: 13px; line-height: 1.5; text-align: left; margin: 0; }
+.nsf-res { width: 100%; height: auto !important; min-height: 280px; max-height: 65vh; overflow: auto; white-space: pre-wrap; word-break: break-word; padding: 14px; border: 1px solid var(--borda); border-radius: 8px; background: #0e1114; color: #d5dbe0; font-family: 'Consolas', 'DejaVu Sans Mono', monospace; font-size: 13px; line-height: 1.5; text-align: justify; margin: 0; }
 
 .nsf-dialogo { border: 1px solid var(--borda-2); border-radius: 12px; background: var(--card); color: var(--texto); padding: 20px; width: min(540px, calc(100vw - 32px)); max-height: 90vh; overflow: auto; text-align: left; font-family: var(--f-corpo); font-size: 14px; box-shadow: 0 24px 70px rgba(0, 0, 0, .7); }
 .nsf-dialogo::backdrop { background: rgba(0, 0, 0, .7); }
@@ -277,7 +277,7 @@ body.pg-ficha.nsf-colunas .nsf-wrapper { max-width: 1900px; }
 .nsf-msg-topo, #nsf-msg-topo { text-align: center; }
 .nsf-info { color: var(--suave); }
 
-.nsf-formula { margin: 0; padding: 12px 14px; background: #0e1114; border: 1px solid var(--borda); border-radius: 8px; color: var(--texto); font-family: 'Consolas', 'Courier New', monospace; font-size: 13px; line-height: 1.5; white-space: pre-wrap; word-break: break-word; max-height: 360px; overflow: auto; user-select: text; }
+.nsf-formula { text-align: justify; margin: 0; padding: 12px 14px; background: #0e1114; border: 1px solid var(--borda); border-radius: 8px; color: var(--texto); font-family: 'Consolas', 'Courier New', monospace; font-size: 13px; line-height: 1.5; white-space: pre-wrap; word-break: break-word; max-height: 360px; overflow: auto; user-select: text; }
 .nsf-campo-puxar { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .nsf-campo-puxar > .nsf-btn { align-self: flex-start; }
 

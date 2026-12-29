@@ -1,6 +1,7 @@
 (function () {
     'use strict';
 
+    // Quem está perdido vem de meito-donos.js e akuma-dados.js; onde está vem de locais-perdidos.js
     function montar(idLista, donos, locais) {
         const lista = document.getElementById(idLista);
         if (!lista) return;

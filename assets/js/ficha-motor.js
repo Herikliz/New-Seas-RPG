@@ -35,6 +35,7 @@
     var RACA_ESCOLHA = { Humano: { df: 0.1, rv: 0.1 }, Kuja: { df: 0.15, rv: 0.1 }, Mink: { df: 0.05, rv: 0 } };
     var RACAS_AGUA = ["Sereiano", "Tritão"];
     var BONUS_AGUA = 0.2;
+    var BONUS_CHARLOTTE = 0.05; // somado ao buff escolhido de cada raça da mistura Charlotte
     var NOME_BUFF = { d: "Destreza", f: "Força", r: "Resistência", v: "Velocidade", esp: "Espírito", vAgua: "Velocidade dentro d'água" };
 
     function n(x) { x = Number(x); return isFinite(x) ? x : 0; }
@@ -103,10 +104,10 @@
         var tab = D.racas[r], e = RACA_ESCOLHA[r] || {};
         ATTR4.forEach(function (k) {
             var v = (tab[k] > 0 ? tab[k] : 0) + (k === "d" || k === "f" ? e.df || 0 : e.rv || 0);
-            if (v > 0) out.push({ k: k, v: v });
+            if (v > 0) out.push({ k: k, v: v + BONUS_CHARLOTTE });
         });
-        if (tab.esp > 0) out.push({ k: "esp", v: tab.esp });
-        if (RACAS_AGUA.indexOf(r) >= 0) out.push({ k: "vAgua", v: BONUS_AGUA });
+        if (tab.esp > 0) out.push({ k: "esp", v: tab.esp + BONUS_CHARLOTTE });
+        if (RACAS_AGUA.indexOf(r) >= 0) out.push({ k: "vAgua", v: BONUS_AGUA + BONUS_CHARLOTTE });
         return out;
     }
     function opcoesBuffRaca(r) {
@@ -262,26 +263,12 @@
             else if (ehNPC && r === "Outra") buffsCustom(custom);
             buffsEscolhiveis(r).forEach(function (o) { if (o.k === escolha && o.k !== "vAgua") bon[o.k] += o.v; });
         }
-        function escolhaFeita(r, escolha) {
-            if (!r) return false;
-            if (r === "Outra") return ehNPC;
-            return buffsEscolhiveis(r).some(function (o) { return o.k === escolha; });
-        }
         var segundaValida = ln === "Charlotte" && rc2 && ["Bucaneiro", "Oni", "Lunariano", "Wotan", "Meio-Gigante"].indexOf(rc2) < 0 && (rc2 !== rc || rc2 === "Outra");
-        var charlotteCompleto = false;
         if (ln === "Charlotte") {
             aplicarRacaCharlotte(rc, i.selCharR1, i.customRaceBuffs);
-            marcar("Raça", nomeDaRaca(rc, i.racaNomeCustom), "Primeira raça da mistura Charlotte: o buff escolhido e os debuffs da raça.");
+            marcar("Raça", nomeDaRaca(rc, i.racaNomeCustom), "Primeira raça da mistura Charlotte: o buff escolhido, já com os +5% da linhagem, e os debuffs da raça.");
             if (segundaValida) aplicarRacaCharlotte(rc2, i.selCharR2, i.customRaceBuffs2);
-            marcar("Raça", nomeDaRaca(rc2, i.racaNomeCustom2), "Segunda raça da mistura Charlotte: o buff escolhido e os debuffs da raça.");
-            charlotteCompleto = !!segundaValida && escolhaFeita(rc, i.selCharR1) && escolhaFeita(rc2, i.selCharR2);
-            if (charlotteCompleto) {
-                var x1 = ATTR4.indexOf(i.selCharExtra1) >= 0 ? i.selCharExtra1 : "";
-                var x2 = ATTR4.indexOf(i.selCharExtra2) >= 0 && i.selCharExtra2 !== x1 ? i.selCharExtra2 : "";
-                if (x1) bon[x1] += 0.05;
-                if (x2) bon[x2] += 0.05;
-                marcar("Linhagem", "Charlotte", "+5% em dois atributos à sua escolha.");
-            }
+            marcar("Raça", nomeDaRaca(rc2, i.racaNomeCustom2), "Segunda raça da mistura Charlotte: o buff escolhido, já com os +5% da linhagem, e os debuffs da raça.");
         } else {
             aplicarRaca(rc, i.selDF, i.selRV, i.customRaceBuffs);
             marcar("Raça", nomeDaRaca(rc, i.racaNomeCustom), "Buffs e debuffs fixos da raça" + (RACA_ESCOLHA[rc] ? ", já com os atributos que você escolheu." : "."));
@@ -424,8 +411,8 @@
 
         var agua = 0;
         if (ln === "Charlotte") {
-            if (RACAS_AGUA.indexOf(rc) >= 0 && i.selCharR1 === "vAgua") agua += BONUS_AGUA;
-            if (segundaValida && RACAS_AGUA.indexOf(rc2) >= 0 && i.selCharR2 === "vAgua") agua += BONUS_AGUA;
+            if (RACAS_AGUA.indexOf(rc) >= 0 && i.selCharR1 === "vAgua") agua += BONUS_AGUA + BONUS_CHARLOTTE;
+            if (segundaValida && RACAS_AGUA.indexOf(rc2) >= 0 && i.selCharR2 === "vAgua") agua += BONUS_AGUA + BONUS_CHARLOTTE;
         } else {
             if (RACAS_AGUA.indexOf(rc) >= 0) agua += BONUS_AGUA;
             if (rc === "Wotan") agua += 0.1;
@@ -493,7 +480,7 @@
 
         R = {
             base: base, totalBase: totalBase, ln: ln, fem: fem, bon: bon, bonPre: bonPre, flat: flat, ib: ib, ifl: ifl, zb: zb,
-            segundaValida: !!segundaValida, charlotteCompleto: charlotteCompleto,
+            segundaValida: !!segundaValida,
             forma: forma, controle: controle, nBaseAmi: nBaseAmi,
             passivo: passivo, total: total, totalPassivo: totalPassivo, totalAtivo: totalAtivo, totalFinal: totalPassivo,
             agua: agua, temAgua: temAgua, totalVAgua: totalVAgua, zoanVPontos: zoanVPontos,
@@ -684,6 +671,8 @@
         char.substats = char.substats || {};
         var sa = !!op.superAdmin, ehNPC = !!char.isNPC;
         i.hasAmiDur = true;
+        // buffs extras avulsos dos Charlotte não existem mais: os +5% vão direto nos buffs das raças
+        delete i.selCharExtra1; delete i.selCharExtra2;
         // fichas antigas tinham um campo só, que dava 15% por aliado: o número vai para o Avançado
         if (i.aliadosEspiritoContagiante !== undefined) {
             var alAntigo = Math.max(0, parseInt(i.aliadosEspiritoContagiante, 10) || 0);
@@ -705,13 +694,9 @@
             if (["Wotan", "Meio-Gigante"].indexOf(i.raca2) >= 0) i.raca2 = "";
             if (i.selCharR1 && buffsEscolhiveis(i.raca).every(function (o) { return o.k !== i.selCharR1; })) i.selCharR1 = "";
             if (i.selCharR2 && buffsEscolhiveis(i.raca2).every(function (o) { return o.k !== i.selCharR2; })) i.selCharR2 = "";
-            if (i.selCharExtra1 && ATTR4.indexOf(i.selCharExtra1) < 0) i.selCharExtra1 = "";
-            if (i.selCharExtra2 && (ATTR4.indexOf(i.selCharExtra2) < 0 || i.selCharExtra2 === i.selCharExtra1)) i.selCharExtra2 = "";
         } else {
             if (i.selCharR1) i.selCharR1 = "";
             if (i.selCharR2) i.selCharR2 = "";
-            if (i.selCharExtra1) i.selCharExtra1 = "";
-            if (i.selCharExtra2) i.selCharExtra2 = "";
         }
 
         var mand = habilidadesObrigatorias(i, ln);
