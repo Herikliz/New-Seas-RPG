@@ -450,6 +450,9 @@ NS.dados={
   "Augur": [
    "Caminho do Atirador"
   ],
+  "Barnum": [
+   "Constituição Única"
+  ],
   "Beckman": [
    "QI Avançado"
   ],
