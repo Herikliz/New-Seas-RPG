@@ -146,11 +146,14 @@
                 return ["+5% Força e Resistência.", "+10% Força e Resistência, -5% de dano físico recebido.", "+15% Força e Resistência, -10% de dano físico recebido.", "+20% Força e Resistência, -15% de dano físico recebido."][est - 1];
             case "Constituição Única": return "+10% Força, +15% Resistência.";
             case "Contração Muscular": return tb >= 15000 ? "+20% Força e Resistência." : tb >= 5000 ? "+10% Força e Resistência." : "";
-            case "Espírito Contagiante": return f("+5% em todos os atributos, -10% gasto de Estamina.", "+10% em todos os atributos (+20% em Resistência), -10% gasto de Estamina.", "+15% em todos os atributos (+25% em Resistência), -10% gasto de Estamina, +10% Redução de Dano.");
+            case "Corpo da Caça": return tb >= 25000 ? "+20% Destreza ou Força, +10% Resistência ou Velocidade." : "+10% Destreza ou Força.";
+            case "Espírito Contagiante": return f("-10% gasto de Estamina. Aliados: +5% em todos os atributos.", "+10% Resistência, -10% gasto de Estamina. Aliados: +10% em todos os atributos.", "+10% Resistência, -10% gasto de Estamina, +10% Redução de Dano. Aliados: +15% em todos os atributos.");
+            case "Estilo de Luta Aprimorado": return tb >= 5000 ? "+10% Velocidade Corporal lutando com o Bōjutsu." : "";
+            case "Golpe de Ponta": return "+15% Força e +15% Dano Final usando o Hasshoken.";
             case "Estoque Negro": return "Até duas Akuma no Mi em estoque, compra fora da ilha do sorteio e descontos no Submundo.";
             case "Favoritismo Armista": return tb >= 5000 ? "Atributos dinâmicos por arma selecionada." : "";
             case "Filho do Mar": return f("+5% Reflexo e Resistência.", "+10% Reflexo e Resistência.", "+15% Reflexo e Resistência.");
-            case "Herança Celestial": return est >= 1 ? "+10% Força ou Destreza, +15% Resistência, +15% Velocidade Corporal." : "";
+            case "Herança Celestial": return est >= 1 ? "+10% Destreza ou Força, +15% Resistência, +15% Velocidade Corporal." : "";
             case "Herança dos Gigantes":
                 return ["+5% Força e Resistência.", "+10% Força e Resistência, +5% de HP.", "+15% Força, +20% Resistência, +10% de HP."][est - 1];
             case "O Escolhido": return f("+5% em todos os Hakis.", "+10% em todos os Hakis.", "+15% em todos os Hakis.");
@@ -541,12 +544,12 @@
         if (i.npcsComunsList && i.npcsComunsList.length) npcsTxt += "\n  : ᓩ _𝐍𝐏𝐂s ᴄᴏᴍᴜɴꜱ:_\n" + npcs.c + "\n";
         if (i.npcsEspeciaisList && i.npcsEspeciaisList.length) npcsTxt += "\n  : ᓩ _𝐍𝐏𝐂s ᴇꜱᴘᴇᴄɪᴀɪꜱ:_\n" + npcs.e + "\n";
 
-        var alCont = NS.motor.aliadosContagiante(i);
+        var alCont = NS.motor.aliadoContagiante(i);
         var extraAp = "";
         if (!i.recrutadoPor || i.recrutadoPor.trim() === "") extraAp += ""; else extraAp += "\n\n  : ᓩ _𝐑ᴇᴄʀᴜᴛᴀᴅᴏ ᴘᴏʀ:_\n> " + i.recrutadoPor;
         if (i.apadrinhado === true && i.padrinhoNome && i.padrinhoNome.trim() !== "") extraAp += "\n\n  : ᓩ _" + tituloDiscipulo(i) + ":_\n> " + i.padrinhoNome;
         if (!(docId === "NPCS" || docId === "NPCI")) extraAp += "\n\n  : ᓩ _𝐈ᴅ:_\n> " + (docId || "");
-        if (alCont.total > 0) extraAp += "\n\n  : ᓩ _𝐀ʟɪᴀᴅᴏs ᴄᴏᴍ 𝐄sᴘɪ́ʀɪᴛᴏ 𝐂ᴏɴᴛᴀɢɪᴀɴᴛᴇ:_\n> " + alCont.niveis.map(function (a) { return a.nome + ": " + a.qtd; }).join(" | ");
+        if (alCont) extraAp += "\n\n  : ᓩ _𝐀ʟɪᴀᴅᴏs ᴄᴏᴍ 𝐄sᴘɪ́ʀɪᴛᴏ 𝐂ᴏɴᴛᴀɢɪᴀɴᴛᴇ:_\n> " + "Sim, " + alCont.nome;
 
         var out =
             "*Nᴇᴡ sᴇᴀs*\n" +

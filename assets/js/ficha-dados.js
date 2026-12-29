@@ -263,8 +263,8 @@ NS.dados={
    ]
   },
   "Capone": {
-   "d": 0.05,
-   "v": 0.1,
+   "d": 0.1,
+   "r": 0.05,
    "req": [
     "Humano"
    ]
@@ -288,9 +288,8 @@ NS.dados={
    ]
   },
   "Drole": {
-   "f": 0.05,
-   "v": 0.05,
-   "r": 0.05,
+   "f": 0.1,
+   "r": 0.1,
    "req": [
     "Gigante",
     "Meio-Gigante",
@@ -298,8 +297,7 @@ NS.dados={
    ]
   },
   "Família do Sol": {
-   "f": 0.05,
-   "r": 0.1,
+   "f": 0.15,
    "req": [
     "Tritão",
     "Sereiano",
@@ -329,8 +327,8 @@ NS.dados={
    ]
   },
   "Kurozumi": {
-   "d": 0.05,
-   "f": 0.05,
+   "d": 0.1,
+   "f": 0.1,
    "req": [
     "Humano"
    ]
@@ -409,15 +407,15 @@ NS.dados={
    ]
   },
   "Tom": {
-   "f": 0.1,
-   "r": 0.05,
+   "f": 0.15,
+   "r": 0.1,
    "req": [
     "Tritão"
    ]
   },
   "Vega": {
-   "v": 0.05,
-   "d": 0.05,
+   "d": 0.1,
+   "v": 0.1,
    "req": [
     "Humano"
    ]
@@ -430,13 +428,16 @@ NS.dados={
   "Constituição Demoníaca": "+5% de Força e Resistência desde o início. Aos 10.000 pontos base: +10% e redução de 5% dos danos físicos recebidos. Aos 20.000: +15% e redução de 10%. Aos 30.000: +20% e redução de 15%.",
   "Constituição Única": "+10% de Força e +15% de Resistência.",
   "Contração Muscular": "+10% de Força e Resistência aos 5.000 pontos base (20% aos 15.000).",
-  "Espírito Contagiante": "Aos 5.000 pontos base: +5% em todos os atributos (passivo para o Usuário, ativo para os Aliados) e -10% de Estamina para ambos. Aos 15.000: +10% em todos os atributos, Usuário +10% de Resistência. Aos 25.000: +15% em todos os atributos, Usuário +10% de Redução de Dano.",
+  "Corpo da Caça": "+10% em Destreza ou Força. Aos 25.000 pontos base: +20% em Destreza ou Força e +10% em Resistência ou Velocidade. Aos 40.000: desbloqueia com Missão Secreta.",
+  "Espírito Contagiante": "Aos 5.000 pontos base: Aliados +5% em todos os atributos (ativo, não se acumula) e -10% de Estamina para ambos. Aos 15.000: Aliados +10% em todos os atributos, Usuário +10% de Resistência. Aos 25.000: Aliados +15% em todos os atributos, Usuário +10% de Redução de Dano.",
+  "Estilo de Luta Aprimorado": "Aos 5.000 pontos base: +10% em Velocidade Corporal ao lutar com o Bōjutsu. Aos 15.000: pode personalizar o bastão com um treinamento específico com um NPC da Marinha. Aos 40.000: o bastão se torna lendário. (...) ???",
   "Estoque Negro": "Até duas Akuma no Mi em estoque (se o usuário já tiver comido uma) e compra de Akuma no Mi fora da ilha onde foram sorteadas. Descontos no Submundo: 30% em Akuma no Mi de ฿1.000.000.000 a ฿1.999.999.999, 25% de ฿2.000.000.000 a ฿2.999.999.999 e 20% a partir de ฿3.000.000.000. Itens da loja que não sejam Akuma no Mi: 10%.",
-  "Favoritismo Armista": "Aos 5.000 pontos base: arma favorita (+10% em Resistência e em Força ou Destreza). Aos 15.000: criações próprias (+10% em Resistência, Velocidade e em Força ou Destreza). Aos 25.000: bônus massivos de Resistência, Velocidade, Dano e Redução de Dano.",
+  "Favoritismo Armista": "Aos 5.000 pontos base: arma favorita (+10% em Destreza ou Força e em Resistência). Aos 15.000: criações próprias (+10% em Destreza ou Força, Resistência e Velocidade). Aos 25.000: bônus massivos de Resistência, Velocidade, Dano e Redução de Dano.",
   "Filho do Mar": "+5% em Reflexo e Resistência aos 5.000 pontos base (10% aos 15.000, 15% aos 25.000).",
   "Flexibilidade": "+10% em Velocidade aos 5.000 pontos base (20% aos 15.000).",
-  "Fúria Ardente": "+5% em Força ou Destreza aos 5.000 pontos base (10% aos 15.000, 15% aos 25.000).",
-  "Herança Celestial": "Aos 20.000 pontos base: +10% em Força ou Destreza (à escolha), +15% em Resistência e +15% em Velocidade Corporal.",
+  "Fúria Ardente": "+5% em Destreza ou Força aos 5.000 pontos base (10% aos 15.000, 15% aos 25.000).",
+  "Golpe de Ponta": "+15% em Força e +15% de Dano Final ao usar o Hasshoken.",
+  "Herança Celestial": "Aos 20.000 pontos base: +10% em Destreza ou Força (à escolha), +15% em Resistência e +15% em Velocidade Corporal.",
   "Herança dos Gigantes": "+5% de Força e Resistência desde o início. Aos 10.000 pontos base: +10% de Força e Resistência e +5% de HP. Aos 20.000: +15% de Força, +20% de Resistência e +10% de HP.",
   "O Escolhido": "+5% em todos os tipos de Haki aos 5.000 pontos base (10% aos 15.000, 15% aos 25.000).",
   "Pensamento Acelerado": "+20% em Reflexo aos 5.000 pontos base (25% aos 15.000).",
@@ -451,7 +452,7 @@ NS.dados={
    "Caminho do Atirador"
   ],
   "Barnum": [
-   "Constituição Única"
+   "Corpo da Caça"
   ],
   "Beckman": [
    "QI Avançado"
@@ -461,6 +462,9 @@ NS.dados={
   ],
   "Capone": [
    "Batedor de Carteiras"
+  ],
+  "Chinjao": [
+   "Golpe de Ponta"
   ],
   "D.": [
    "Espírito Contagiante",
@@ -477,6 +481,9 @@ NS.dados={
   ],
   "Gan": [
    "Treinamento de Cavaleiro"
+  ],
+  "Kong": [
+   "Estilo de Luta Aprimorado"
   ],
   "Kozuki": [
    "Favoritismo Armista"
@@ -1471,6 +1478,9 @@ NS.dados={
  "habilidadesRequisito": {
   "Constituição Demoníaca": {
    "raca": "Oni"
+  },
+  "Estilo de Luta Aprimorado": {
+   "linhagem": "Kong"
   },
   "Estoque Negro": {
    "raca": "Humano",

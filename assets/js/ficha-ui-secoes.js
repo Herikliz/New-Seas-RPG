@@ -424,6 +424,12 @@
     function ativos(c, R) {
         var i = c.info, has = function (h) { return i.habilidadesExclusivas.indexOf(h) >= 0; }, out = [];
         if (has("Caminho do Atirador")) out.push(F({ p: "info.habCaminhoAtiradorAtivo", r: "Caminho do Atirador: estou atirando", t: "chk" }));
+        if (has("Corpo da Caça")) {
+            out.push(F({ p: "info.habCorpoCacaDF", r: "CORPO DA CAÇA: DESTREZA OU FORÇA", t: "sel", semVazio: true, op: ATTRS_DF, ler: function (c2) { return c2.info.habCorpoCacaDF || "f"; } }));
+            if (R.totalBase >= 25000) out.push(F({ p: "info.habCorpoCacaRV", r: "CORPO DA CAÇA: RESISTÊNCIA OU VELOCIDADE", t: "sel", semVazio: true, op: ATTRS_RV, ler: function (c2) { return c2.info.habCorpoCacaRV || "r"; } }));
+        }
+        if (has("Estilo de Luta Aprimorado")) out.push(F({ p: "info.habEstiloAprimoradoAtivo", r: "Estilo de Luta Aprimorado: estou lutando com o Bōjutsu (a partir de 5.000 pontos base)", t: "chk" }));
+        if (has("Golpe de Ponta")) out.push(F({ p: "info.habGolpeDePontaAtivo", r: "Golpe de Ponta: estou usando o Hasshoken", t: "chk" }));
         if (has("QI Avançado")) out.push(F({ p: "info.habQIAvancadoAtivo", r: "QI Avançado: ativo (+5% Reflexo se durar mais de 3 turnos)", t: "chk" }));
         if (has("Favoritismo Armista")) {
             out.push(F({ p: "info.habFavArmistaAtivo", r: "FAVORITISMO ARMISTA: ARMA EM USO", t: "sel", semVazio: true,
@@ -440,7 +446,7 @@
             out.push(F({ p: "info.habPotencialAtivo", r: "Potencial Extraordinário: +5% ativo (uma vez por combate)", t: "chk" }));
         }
         if (has("Fúria Ardente")) out.push(F({ p: "info.habFuriaArdenteAttr", r: "FÚRIA ARDENTE: ATRIBUTO", t: "sel", semVazio: true, op: ATTRS_DF, ler: function (c2) { return c2.info.habFuriaArdenteAttr || "f"; } }));
-        if (has("Herança Celestial")) out.push(F({ p: "info.habHerancaCelestialAttr", r: "HERANÇA CELESTIAL: FORÇA OU DESTREZA", t: "sel", semVazio: true, op: ATTRS_DF, ler: function (c2) { return c2.info.habHerancaCelestialAttr || "f"; } }));
+        if (has("Herança Celestial")) out.push(F({ p: "info.habHerancaCelestialAttr", r: "HERANÇA CELESTIAL: DESTREZA OU FORÇA", t: "sel", semVazio: true, op: ATTRS_DF, ler: function (c2) { return c2.info.habHerancaCelestialAttr || "f"; } }));
         if (has("Treinamento de Cavaleiro")) out.push(F({ p: "info.habCavaleiroAttr", r: "TREINAMENTO DE CAVALEIRO: ATRIBUTO", t: "sel", semVazio: true, op: ATTRS, ler: function (c2) { return c2.info.habCavaleiroAttr || "f"; } }));
         if (S.adm || S.admSenha) {
             Object.keys(D.habilidadesEstagios).forEach(function (h) {
@@ -519,10 +525,12 @@
             lista,
             el("div", { class: "nsf-linha-add" }, [el("div", { class: "nsf-campo" }, [el("label", { for: "nsf-hab-add", text: "NOVA HABILIDADE" }), addSel]), btnAdd]),
             caixaAtivos,
-            el("div", { class: "nsf-caixa" }, [["Basico", "Básico", 5], ["Intermediario", "Intermediário", 10], ["Avancado", "Avançado", 15]].map(function (a) {
-                return F({ p: "info.aliadosContagiante" + a[0], r: "Quantos Aliados com Espírito Contagiante " + a[1] + " você possui que estão na mesma ilha que você?", t: "num", mostrarZero: true, classe: "nsf-campo-pergunta",
-                    ajuda: "Cada aliado dá +" + a[2] + "% de buff ativo em Destreza, Força, Resistência e Velocidade." });
-            })),
+            el("div", { class: "nsf-caixa" }, [
+                F({ p: "info.aliadoContagiante", r: "Você tem Aliados com Espírito Contagiante na mesma ilha que você?", t: "sel", semVazio: true, classe: "nsf-campo-pergunta",
+                    op: [["", "Não"], ["basico", "Sim, Básico"], ["intermediario", "Sim, Intermediário"], ["avancado", "Sim, Avançado"]],
+                    ler: function (c) { return c.info.aliadoContagiante || ""; },
+                    ajuda: "Buff ativo em Destreza, Força, Resistência e Velocidade: +5% no Básico, +10% no Intermediário e +15% no Avançado. Não se acumula: se tiver mais de um aliado, escolha o de nível mais alto." }),
+            ]),
         ]);
     });
 

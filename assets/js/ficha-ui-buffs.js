@@ -68,8 +68,8 @@
         function por(origem, texto) { out.push([origem, texto]); }
         if (tem("Arte da Esgrima") && tb >= 5000) por("Arte da Esgrima", "-20% de gasto de Estamina.");
         if (tem("Espírito Contagiante") && tb >= 5000) por("Espírito Contagiante", "-10% de gasto de Estamina.");
-        var al = M.aliadosContagiante(i).total;
-        if (al > 0 && tb >= 5000) por("Espírito Contagiante de aliados", "-" + al * 10 + "% de gasto de Estamina (10% por aliado).");
+        if (M.aliadoContagiante(i) && tb >= 5000) por("Espírito Contagiante de aliados", "-10% de gasto de Estamina.");
+        if (tem("Golpe de Ponta") && i.habGolpeDePontaAtivo) por("Golpe de Ponta", "+15% de Dano Final.");
         if (tem("QI Avançado")) por("QI Avançado", "-50% de gasto de Estamina.");
         if (tem("Espírito Contagiante") && tb >= 25000) por("Espírito Contagiante", "+10% de Redução de Dano.");
         if (tem("Constituição Demoníaca")) {
