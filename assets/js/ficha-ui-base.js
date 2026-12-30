@@ -305,7 +305,7 @@
         akuma: { cor: "vermelho", info: "Akuma no Mi do personagem e a distribuição dos pontos de Akuma." },
         estamina: { info: "Estamina atual e total, descanso e o cálculo do custo de estamina das ações." },
         dano: { info: "HP atual e a calculadora do dano recebido e causado." },
-        historia: { info: "Digite sua biografia e comportamento nessas caixas, além da referência de aparência. Caso seu passado envolva dados sigilosos na trama do RPG que não podem ser vistos por metagaming em resumos, deixe marcada a opção Ocultar na ficha. Dessa forma o texto fica salvo, mas é ignorado ao pressionar o botão Copiar Ficha." },
+        historia: { info: "Digite sua biografia e comportamento nessas caixas, além da referência de aparência. Caso seu passado envolva dados sigilosos na trama do RPG que não podem ser vistos por metagaming em resumos, marque Ocultar personalidade ou Ocultar história, embaixo da Ficha Pronta. Dessa forma o texto fica salvo, mas é ignorado ao pressionar o botão Copiar Ficha." },
         log: { cor: "amarelo", info: "Ao final de toda semana, clique em Adicionar entrada. Use o título para indicar a numeração da semana e a caixa maior para listar os treinos feitos, dinheiro conquistado e NPCs recrutados. Para aprovação da sua ficha com os ADMs, não mande prints, use o botão Copiar Tudo para exportar perfeitamente a lista de evolução." },
         inventario: { info: "Inventário, itens, navios e NPCs do personagem." },
         tecnicas: { info: "Técnicas do personagem e a ordem em que aparecem na ficha." },

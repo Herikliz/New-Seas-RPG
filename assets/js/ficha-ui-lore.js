@@ -12,7 +12,7 @@
             ["criacao", "Quem criou o personagem", "Pais, avós, um orfanato, a rua..."],
             ["virada", "O acontecimento que mudou tudo", "O dia que dividiu a vida do personagem em antes e depois."],
             ["partida", "Por que foi para o mar", "O que fez o personagem partir."],
-        ]],
+        ], "passado"],
         ["POR DENTRO", [
             ["sonho", "Sonho", "O que o personagem quer alcançar."],
             ["motivacao", "O que o move no dia a dia", ""],
@@ -20,7 +20,7 @@
             ["codigo", "Código de honra", "O que ele nunca faria, e o que faria sem pensar."],
             ["arrependimento", "Arrependimentos", ""],
             ["segredo", "Segredos", "O que ele não conta para ninguém."],
-        ]],
+        ], "dentro"],
         ["JEITO DE SER", [
             ["gostos", "Do que gosta", ""],
             ["desgostos", "Do que não gosta", ""],
@@ -28,17 +28,21 @@
             ["frase", "Frase marcante", ""],
             ["marcas", "Cicatrizes, tatuagens e marcas", "E a história por trás de cada uma."],
             ["objeto", "Objeto de valor sentimental", ""],
-        ]],
-        ["ANOTAÇÕES LIVRES", [["livre", "Qualquer outra coisa sobre a história", ""]]],
+        ], "jeito"],
+        ["ANOTAÇÕES LIVRES", [["livre", "Qualquer outra coisa sobre a história", ""]], "livre"],
     ];
 
-    function novaLore() { return { pessoas: [{ id: EU, nome: "", parentesco: "", situacao: "", nota: "", pais: [], parceiros: [], linha: "" }], eventos: [], relacoes: [], textos: {} }; }
+    function novaLore() { return { pessoas: [{ id: EU, nome: "", parentesco: "", situacao: "", nota: "", pais: [], parceiros: [], linha: "" }], eventos: [], relacoes: [], textos: {}, extras: {}, secoes: [] }; }
     function texto(v) { return v == null ? "" : String(v); }
+    function objetos(v) { return Array.isArray(v) ? v.filter(function (x) { return x && typeof x === "object"; }) : []; }
+    function arrumarCampos(v) { return objetos(v).map(function (o) { o.nome = texto(o.nome); o.texto = texto(o.texto); return o; }); }
     function arrumar(l) {
         var b = novaLore();
         if (!l || typeof l !== "object" || Array.isArray(l)) return b;
-        ["pessoas", "eventos", "relacoes"].forEach(function (k) { l[k] = Array.isArray(l[k]) ? l[k].filter(function (x) { return x && typeof x === "object"; }) : []; });
-        if (!l.textos || typeof l.textos !== "object" || Array.isArray(l.textos)) l.textos = {};
+        ["pessoas", "eventos", "relacoes", "secoes"].forEach(function (k) { l[k] = objetos(l[k]); });
+        ["textos", "extras"].forEach(function (k) { if (!l[k] || typeof l[k] !== "object" || Array.isArray(l[k])) l[k] = {}; });
+        BLOCOS.forEach(function (b) { if (l.extras[b[2]]) l.extras[b[2]] = arrumarCampos(l.extras[b[2]]); });
+        l.secoes.forEach(function (s) { s.titulo = texto(s.titulo); s.campos = arrumarCampos(s.campos); });
         if (!l.pessoas.some(function (p) { return p.id === EU; })) l.pessoas.unshift(b.pessoas[0]);
         var ids = {};
         l.pessoas = l.pessoas.filter(function (p) { if (!p.id || ids[p.id]) return false; ids[p.id] = 1; return true; });
@@ -363,50 +367,93 @@
 
     // ---------- listas ----------
     function trocar(l, a, b) { var t = l[a]; l[a] = l[b]; l[b] = t; }
-    function listaEditavel(chave, vazio, rotulo, novo, campos) {
+    function acoes(pegar, k, cheio, refazer) {
+        var l = pegar(), o = l[k];
+        function mover(d) { return function () { trocar(l, k, k + d); mudou(); refazer(k + d); }; }
+        var sobe = U.botao("↑", mover(-1), "nsf-btn-mini"), desce = U.botao("↓", mover(1), "nsf-btn-mini");
+        sobe.disabled = k === 0; desce.disabled = k === l.length - 1;
+        sobe.setAttribute("aria-label", "Mover para cima"); desce.setAttribute("aria-label", "Mover para baixo");
+        return el("div", { class: "nsf-linha-btn nsf-lore-acoes" }, [sobe, desce, U.botao("Remover", async function () {
+            if (cheio(o) && !(await U.confirmar("Remover \"" + (o.titulo || o.nome || "este item") + "\"?", "Remover"))) return;
+            var at = pegar(), ix = at.indexOf(o); if (ix >= 0) at.splice(ix, 1);
+            mudou(); refazer();
+        }, "nsf-btn-mini nsf-btn-perigo")]);
+    }
+    function listaEditavel(pegar, vazio, rotulo, novo, campos) {
         var ul = el("ul", { class: "nsf-lista" });
         var add = U.botao(rotulo, function () {
             if (S.somenteLeitura) return;
-            lore()[chave].push(novo()); mudou(); render();
+            pegar().push(novo()); mudou(); render();
             var e = ul.lastChild && ul.lastChild.querySelector("input"); if (e) e.focus();
         }, "nsf-btn-pri");
         function render() {
-            var l = lore()[chave], ro = S.somenteLeitura;
-            ul.textContent = ""; add.hidden = ro;
-            if (!l.length) ul.appendChild(el("li", { class: "nsf-vazio", text: vazio }));
+            var l = pegar(), ro = S.somenteLeitura;
+            ul.textContent = ""; add.hidden = ro; ul.hidden = !l.length && !vazio;
+            if (!l.length && vazio) ul.appendChild(el("li", { class: "nsf-vazio", text: vazio }));
             l.forEach(function (o, k) {
-                function mover(d) { return function () { trocar(l, k, k + d); mudou(); render(); }; }
-                var sobe = U.botao("↑", mover(-1), "nsf-btn-mini"), desce = U.botao("↓", mover(1), "nsf-btn-mini");
-                sobe.disabled = k === 0; desce.disabled = k === l.length - 1;
-                sobe.setAttribute("aria-label", "Mover para cima"); desce.setAttribute("aria-label", "Mover para baixo");
                 ul.appendChild(el("li", { class: "nsf-item" }, [
-                    ro ? null : el("div", { class: "nsf-linha-btn nsf-lore-acoes" }, [sobe, desce, U.botao("Remover", async function () {
-                        if ((o.titulo || o.nome || o.texto) && !(await U.confirmar("Remover \"" + (o.titulo || o.nome || "este item") + "\"?", "Remover"))) return;
-                        var at = lore()[chave], ix = at.indexOf(o); if (ix >= 0) at.splice(ix, 1);
-                        mudou(); render();
-                    }, "nsf-btn-mini nsf-btn-perigo")]),
+                    ro ? null : acoes(pegar, k, function (x) { return x.titulo || x.nome || x.texto; }, render),
                 ].concat(campos(o))));
             });
         }
         return { ul: ul, add: add, render: render };
     }
     function liga(o, k) { return function (v) { o[k] = v; mudou(); }; }
-    var eventos = listaEditavel("eventos", "Nenhum acontecimento ainda.", "Adicionar acontecimento", function () { return { quando: "", titulo: "", texto: "" }; }, function (o) {
+    var eventos = listaEditavel(function () { return lore().eventos; }, "Nenhum acontecimento ainda.", "Adicionar acontecimento", function () { return { quando: "", titulo: "", texto: "" }; }, function (o) {
         return [U.grade([
             U.mini("QUANDO", "txt", o.quando, liga(o, "quando"), null, { max: 60, ph: "Exemplo: aos 8 anos" }),
             U.mini("ACONTECIMENTO", "txt", o.titulo, liga(o, "titulo"), null, { max: 120 }),
         ], "nsf-grade-2"), U.mini("O QUE ACONTECEU", "area", o.texto, liga(o, "texto"), null, { linhas: 3 })];
     });
-    var relacoes = listaEditavel("relacoes", "Nenhuma relação ainda.", "Adicionar relação", function () { return { nome: "", tipo: TIPOS_RELACAO[0], texto: "" }; }, function (o) {
+    var relacoes = listaEditavel(function () { return lore().relacoes; }, "Nenhuma relação ainda.", "Adicionar relação", function () { return { nome: "", tipo: TIPOS_RELACAO[0], texto: "" }; }, function (o) {
         return [U.grade([
             U.mini("NOME", "txt", o.nome, liga(o, "nome"), null, { max: 80 }),
             U.mini("RELAÇÃO", "sel", o.tipo, liga(o, "tipo"), TIPOS_RELACAO),
         ], "nsf-grade-2"), U.mini("COMO SE CONHECERAM E O QUE SENTE POR ESSA PESSOA", "area", o.texto, liga(o, "texto"), null, { linhas: 3 })];
     });
 
+    // ---------- seções e campos criados pelo jogador ----------
+    function camposProprios(pegar) {
+        return listaEditavel(pegar, "", "Adicionar campo", function () { return { nome: "", texto: "" }; }, function (o) {
+            if (S.somenteLeitura) return [U.mini((o.nome.trim() || "Sem nome").toUpperCase(), "area", o.texto, null, null, { linhas: 4 })];
+            return [
+                U.mini("NOME DO CAMPO", "txt", o.nome, liga(o, "nome"), null, { max: 80, ph: "Exemplo: Comida favorita" }),
+                U.mini("TEXTO", "area", o.texto, liga(o, "texto"), null, { linhas: 4 }),
+            ];
+        });
+    }
+    var proprias = el("div"), fechadas = new WeakSet();
+    var btnSecao = U.botao("Criar seção", function () {
+        if (S.somenteLeitura) return;
+        lore().secoes.push({ campos: [{ nome: "", texto: "" }], titulo: "" }); mudou(); renderSecoes();
+        rolarPara(proprias.lastChild); proprias.lastChild.querySelector("input").focus({ preventScroll: true });
+    }, "nsf-btn-roxo");
+    function renderSecoes(irPara) {
+        var l = lore().secoes, ro = S.somenteLeitura;
+        proprias.textContent = "";
+        l.forEach(function (s, k) {
+            function nome() { return (s.titulo.trim() || "Nova seção").toUpperCase(); }
+            var campos = camposProprios(function () { return s.campos; });
+            var d = U.secao("lore-p" + k, nome(), [
+                ro ? null : el("div", { class: "nsf-linha-add" }, [
+                    U.mini("NOME DA SEÇÃO", "txt", s.titulo, function (v) { s.titulo = v; mudou(); d.querySelector("summary span").textContent = nome(); }, null, { max: 60, ph: "Exemplo: Diário de bordo" }),
+                    acoes(function () { return lore().secoes; }, k, function (x) { return x.titulo || x.campos.some(function (o) { return o.nome || o.texto; }); }, renderSecoes),
+                ]),
+                campos.ul, el("div", { class: "nsf-linha-btn" }, [campos.add]),
+            ], !fechadas.has(s));
+            d.addEventListener("toggle", function () { if (d.open) fechadas.delete(s); else fechadas.add(s); });
+            campos.render();
+            proprias.appendChild(d);
+        });
+        proprias.hidden = !l.length; criar.hidden = ro;
+        if (irPara !== undefined) rolarPara(proprias.children[irPara]);
+    }
+    var criar = el("div", null, [btnSecao, el("p", { class: "nsf-aviso-linha", text: "Crie seções com o nome que quiser e coloque nelas os campos que precisar." })]);
+
     // ---------- página ----------
     var form = null, aberta = false, personagem = null, titulo = el("h2", { class: "title-quantico", tabindex: "-1" });
     var gradesTexto = BLOCOS.map(function () { return el("div", { class: "nsf-grade nsf-grade-2" }); });
+    var extras = BLOCOS.map(function (b) { return camposProprios(function () { var e = lore().extras; return e[b[2]] || (e[b[2]] = []); }); });
     var btnSolta = U.botao("Adicionar pessoa sem ligação", function () { parente("solta"); }, "nsf-btn-pri");
 
     function textoCompleto() {
@@ -426,7 +473,16 @@
         }
         if (l.eventos.length) { L.push("", "*Linha do tempo*"); l.eventos.forEach(function (o) { L.push("- " + [o.quando, o.titulo, o.texto].filter(Boolean).join(": ")); }); }
         if (l.relacoes.length) { L.push("", "*Relações*"); l.relacoes.forEach(function (o) { L.push("- " + (o.nome || "Sem nome") + " (" + o.tipo + ")" + (o.texto ? ": " + o.texto : "")); }); }
-        BLOCOS.forEach(function (b) { b[1].forEach(function (t) { var v = texto(l.textos[t[0]]).trim(); if (v) L.push("", "*" + t[1] + "*", v); }); });
+        function campo(nome, v) { v = texto(v).trim(); if (v) L.push.apply(L, nome.trim() ? ["", "*" + nome.trim() + "*", v] : ["", v]); }
+        BLOCOS.forEach(function (b) {
+            b[1].forEach(function (t) { campo(t[1], l.textos[t[0]]); });
+            (l.extras[b[2]] || []).forEach(function (o) { campo(o.nome, o.texto); });
+        });
+        l.secoes.forEach(function (s) {
+            var c = s.campos.filter(function (o) { return o.texto.trim(); });
+            if (c.length) L.push("", "*" + (s.titulo.trim() || "Sem nome") + "*");
+            c.forEach(function (o) { L.push("- " + (o.nome.trim() ? o.nome.trim() + ": " : "") + o.texto.trim()); });
+        });
         return L.join("\n");
     }
 
@@ -442,14 +498,15 @@
         ]),
         U.secao("lore-tempo", "LINHA DO TEMPO", [eventos.ul, el("div", { class: "nsf-linha-btn" }, [eventos.add])]),
         U.secao("lore-relacoes", "RELAÇÕES", [relacoes.ul, el("div", { class: "nsf-linha-btn" }, [relacoes.add])]),
-    ].concat(BLOCOS.map(function (b, k) { return U.secao("lore-t" + k, b[0], [gradesTexto[k]]); })));
+    ].concat(BLOCOS.map(function (b, k) { return U.secao("lore-t" + k, b[0], [gradesTexto[k], extras[k].ul, el("div", { class: "nsf-linha-btn" }, [extras[k].add])]); }), [proprias, criar]));
     pagina.hidden = true;
 
     function render() {
         personagem = U.char(); selecionado = "";
         titulo.textContent = "Lore de " + nomeDe(achar(EU) || { id: EU });
         btnSolta.hidden = S.somenteLeitura;
-        desenhar(); renderPainel(); eventos.render(); relacoes.render();
+        desenhar(); renderPainel(); eventos.render(); relacoes.render(); renderSecoes();
+        extras.forEach(function (x) { x.render(); });
         var tx = lore().textos;
         BLOCOS.forEach(function (b, k) {
             var g = gradesTexto[k]; g.textContent = "";

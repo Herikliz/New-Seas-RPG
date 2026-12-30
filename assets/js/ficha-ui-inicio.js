@@ -372,6 +372,12 @@
     function vazia(doc) {
         return doc.pcs.every(function (l) { return !(l.pc.name || "").trim() && l.npcs.every(function (c) { return !(c.name || "").trim(); }); });
     }
+    // O banco devolve as chaves em ordem alfabética: mesmo conteúdo em outra ordem não conta como mudança.
+    function conteudo(o) {
+        return JSON.stringify(o, function (k, v) {
+            return v && typeof v === "object" && !Array.isArray(v) ? Object.keys(v).sort().reduce(function (r, x) { r[x] = v[x]; return r; }, {}) : v;
+        });
+    }
     U.salvar = async function (auto) {
         if (!S.doc || S.somenteLeitura || S.salvando) return;
         if (vazia(S.doc) && !especial(S.docId)) { if (!auto) U.toast("Dê um nome ao personagem antes de salvar.", true); return; }
@@ -379,9 +385,9 @@
         var foto = JSON.stringify(S.doc);
         try {
             var novo = await N.salvar(S.docId, S.doc, S.sincronizado);
-            S.sincronizado = copiaProfunda(novo);
-            if (JSON.stringify(novo) !== foto && JSON.stringify(S.doc) === foto) {
-                S.doc = novo; U.completarDocumento(S.doc);
+            S.sincronizado = copiaProfunda(novo); U.completarDocumento(novo);
+            if (JSON.stringify(S.doc) === foto && conteudo(novo) !== conteudo(S.doc)) {
+                S.doc = novo;
                 S.pc = Math.min(S.pc, S.doc.pcs.length - 1); renderAbas(); U.renderListas(); U.atualizar(null, true);
             }
             S.sujo = JSON.stringify(S.doc) !== foto;

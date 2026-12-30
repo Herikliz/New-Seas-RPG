@@ -289,7 +289,6 @@ body.pg-ficha.nsf-colunas .nsf-wrapper { max-width: 1900px; }
 .nsf-dialogo .nsf-campo-chk > label { text-transform: none; letter-spacing: 0; color: var(--texto); font-size: 13px; font-weight: 500; }
 .nsf-dialogo input[type="checkbox"] { width: 16px; height: 16px; accent-color: var(--ciano); padding: 0; }
 .nsf-campo-largo { grid-column: 1 / -1; }
-.nsf-bloco-campo { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .nsf-estilo-bloco { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 
 .nsf-linha-add { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 14px; }

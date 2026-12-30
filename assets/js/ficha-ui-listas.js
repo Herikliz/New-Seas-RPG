@@ -556,6 +556,8 @@
         var ocultar = G([
             F({ p: "info.hideSexo", r: "Ocultar sexo", t: "chk", ao: function (v, c) { if (v) c.info.hideGenero = false; } }),
             F({ p: "info.hideGenero", r: "Ocultar gênero", t: "chk", ao: function (v, c) { if (v) c.info.hideSexo = false; } }),
+            F({ p: "info.hidePersonality", r: "Ocultar personalidade", t: "chk" }),
+            F({ p: "info.hideHistoria", r: "Ocultar história", t: "chk" }),
             F({ p: "info.hideNaoTreinadas", r: "Ocultar técnicas não treinadas", t: "chk" }),
             F({ p: "info.showApenasNaoTreinadas", r: "Mostrar só as não treinadas", t: "chk" }),
             F({ p: "info.hideTecNome", r: "Ocultar nomes das técnicas", t: "chk" }),

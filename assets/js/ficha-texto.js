@@ -87,11 +87,18 @@
         return s + " = " + fmt(active);
     }
     function semResultado(s) { return s.indexOf("=") >= 0 ? s.substring(0, s.lastIndexOf(" = ")) : s; }
+    // Um parágrafo por linha, sem linhas vazias, sempre com "> " no começo e pontuação no fim.
+    var INVISIVEL = "\\s\\u200B-\\u200F\\u2060\\u2800\\u3164";
+    var INICIO_PAR = new RegExp("^[>" + INVISIVEL + "]+"), FIM_PAR = new RegExp("[" + INVISIVEL + "]+$");
+    function paragrafo(l) {
+        var x = l.replace(INICIO_PAR, "").replace(FIM_PAR, "");
+        // Aspas, parênteses e marcas de negrito ou itálico podem vir depois da pontuação.
+        var fim = x.replace(/["'”’»)\]*_~\s]+$/, "");
+        var pronto = /[.!?;:,…–—-]$/.test(fim) || /https?:\/\/\S+$/.test(x) || !/[\p{L}\p{N}]/u.test(x);
+        return x && "> " + x + (pronto ? "" : ".");
+    }
     function histPers(t) {
-        if (String(t || "").trim() === "") return "> ";
-        return String(t).split("\n").map(function (l) {
-            var x = l.trim(); return x === "" ? "" : "> " + x.replace(/^>\s*/, "");
-        }).join("\n");
+        return String(t || "").split(/[\r\n\u2028\u2029]+/).map(paragrafo).filter(Boolean).join("\n") || "> ";
     }
     function nomeEstilo(i, k) {
         var st = i["estilo" + k];

@@ -108,17 +108,11 @@
     reg(function () {
         return U.secao("historia", "HISTÓRIA E PERSONALIDADE", [
             G([
-                el("div", { class: "nsf-bloco-campo" }, [
-                    F({ p: "info.personalidade", r: "PERSONALIDADE", t: "area", linhas: 6, classe: "nsf-campo-largo" }),
-                    F({ p: "info.hidePersonality", r: "OCULTAR NA FICHA", t: "chk" }),
-                ]),
-                el("div", { class: "nsf-bloco-campo" }, [
-                    F({ p: "info.historia", r: "HISTÓRIA", t: "area", linhas: 6, classe: "nsf-campo-largo" }),
-                    F({ p: "info.hideHistoria", r: "OCULTAR NA FICHA", t: "chk" }),
-                ]),
+                F({ p: "info.personalidade", r: "PERSONALIDADE", t: "area", linhas: 6 }),
+                F({ p: "info.historia", r: "HISTÓRIA", t: "area", linhas: 6 }),
             ], "nsf-grade-2"),
             G([F({ p: "info.aparencia", r: "REFERÊNCIA DE APARÊNCIA", t: "txt", max: 200, ph: "Exemplo: Roronoa Zoro (One Piece)", classe: "nsf-campo-largo" })]),
-            el("div", { class: "nsf-linha-btn" }, [U.botao("Detalhar Lore", function () { U.abrirLore(); }, "nsf-btn-roxo", "Árvore genealógica, passado, relações e outros detalhes da história")]),
+            el("div", { class: "nsf-linha-btn" }, [U.botao("Detalhar Lore", function () { U.abrirLore(); }, "nsf-btn-roxo", "Árvore genealógica, passado, relações, seções próprias e outros detalhes da história")]),
         ]);
     });
 
