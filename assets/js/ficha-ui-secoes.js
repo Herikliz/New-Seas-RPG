@@ -419,8 +419,8 @@
         var i = c.info, has = function (h) { return i.habilidadesExclusivas.indexOf(h) >= 0; }, out = [];
         if (has("Caminho do Atirador")) out.push(F({ p: "info.habCaminhoAtiradorAtivo", r: "Caminho do Atirador: estou atirando", t: "chk" }));
         if (has("Corpo da Caça")) {
-            out.push(F({ p: "info.habCorpoCacaDF", r: "CORPO DA CAÇA: DESTREZA OU FORÇA", t: "sel", semVazio: true, op: ATTRS_DF, ler: function (c2) { return c2.info.habCorpoCacaDF || "f"; } }));
-            if (R.totalBase >= 25000) out.push(F({ p: "info.habCorpoCacaRV", r: "CORPO DA CAÇA: RESISTÊNCIA OU VELOCIDADE", t: "sel", semVazio: true, op: ATTRS_RV, ler: function (c2) { return c2.info.habCorpoCacaRV || "r"; } }));
+            out.push(F({ p: "info.habCorpoCacaDF", r: "CORPO DA CAÇA: DESTREZA OU FORÇA", t: "sel", op: ATTRS_DF }));
+            if (R.totalBase >= 25000) out.push(F({ p: "info.habCorpoCacaRV", r: "CORPO DA CAÇA: RESISTÊNCIA OU VELOCIDADE", t: "sel", op: ATTRS_RV }));
         }
         if (has("Estilo de Luta Aprimorado")) out.push(F({ p: "info.habEstiloAprimoradoAtivo", r: "Estilo de Luta Aprimorado: estou lutando com o Bōjutsu (a partir de 5.000 pontos base)", t: "chk" }));
         if (has("Golpe de Ponta")) out.push(F({ p: "info.habGolpeDePontaAtivo", r: "Golpe de Ponta: estou usando o Hasshoken", t: "chk" }));
@@ -433,15 +433,31 @@
                     if (R2.totalBase >= 25000) l.push(["criacao_favorita", "Arma de criação própria e favorita"]);
                     return l;
                 }, ler: function (c2) { return c2.info.habFavArmistaAtivo || "sem"; } }));
-            out.push(F({ p: "info.habFavArmistaAttr", r: "FAVORITISMO ARMISTA: ATRIBUTO", t: "sel", semVazio: true, op: ATTRS_DF, ler: function (c2) { return c2.info.habFavArmistaAttr || "d"; } }));
+            if (R.totalBase < 25000) out.push(F({ p: "info.habFavArmistaAttr", r: "FAVORITISMO ARMISTA: ATRIBUTO", t: "sel", op: ATTRS_DF }));
         }
         if (has("Potencial Extraordinário")) {
-            out.push(F({ p: "info.habPotencialAttr", r: "POTENCIAL EXTRAORDINÁRIO: ATRIBUTO", t: "sel", semVazio: true, op: ATTRS, ler: function (c2) { return c2.info.habPotencialAttr || "f"; } }));
+            out.push(F({ p: "info.habPotencialAttr", r: "POTENCIAL EXTRAORDINÁRIO: ATRIBUTO", t: "sel", op: ATTRS }));
             out.push(F({ p: "info.habPotencialAtivo", r: "Potencial Extraordinário: +5% ativo (uma vez por combate)", t: "chk" }));
         }
-        if (has("Fúria Ardente")) out.push(F({ p: "info.habFuriaArdenteAttr", r: "FÚRIA ARDENTE: ATRIBUTO", t: "sel", semVazio: true, op: ATTRS_DF, ler: function (c2) { return c2.info.habFuriaArdenteAttr || "f"; } }));
-        if (has("Herança Celestial")) out.push(F({ p: "info.habHerancaCelestialAttr", r: "HERANÇA CELESTIAL: DESTREZA OU FORÇA", t: "sel", semVazio: true, op: ATTRS_DF, ler: function (c2) { return c2.info.habHerancaCelestialAttr || "f"; } }));
-        if (has("Treinamento de Cavaleiro")) out.push(F({ p: "info.habCavaleiroAttr", r: "TREINAMENTO DE CAVALEIRO: ATRIBUTO", t: "sel", semVazio: true, op: ATTRS, ler: function (c2) { return c2.info.habCavaleiroAttr || "f"; } }));
+        if (has("Fúria Ardente")) out.push(F({ p: "info.habFuriaArdenteAttr", r: "FÚRIA ARDENTE: ATRIBUTO", t: "sel", op: ATTRS_DF }));
+        if (has("Herança Celestial")) out.push(F({ p: "info.habHerancaCelestialAttr", r: "HERANÇA CELESTIAL: DESTREZA OU FORÇA", t: "sel", op: ATTRS_DF }));
+        if (has("Treinamento de Cavaleiro")) {
+            out.push(F({ p: "info.habCavaleiroAttr", r: "TREINAMENTO DE CAVALEIRO: ATRIBUTO", t: "sel", op: ATTRS }));
+            if (R.totalBase >= 15000) {
+                out.push(F({ p: "info.habCavaleiroEspec", r: "TREINAMENTO DE CAVALEIRO: ESPECIALIZAÇÃO", t: "sel", op: [["ofensiva", "Ofensiva"], ["defensiva", "Defensiva"]] }));
+                out.push(F({ p: "info.habCavaleiroOfensivaAtivo", r: "Cavaleiro Ofensivo: estou atacando com arma branca (-20% de Estamina)", t: "chk",
+                    vis: function (c2, R2) { return M.especCavaleiro(c2.info, R2.totalBase) === "ofensiva"; } }));
+                out.push(F({ p: "info.habCavaleiroDefensivaAtivo", r: "Cavaleiro Defensivo: estou bloqueando com escudo ou arma (+15% de dano absorvido)", t: "chk",
+                    vis: function (c2, R2) { return M.especCavaleiro(c2.info, R2.totalBase) === "defensiva"; } }));
+            }
+            if (R.totalBase >= 25000) {
+                out.push(F({ p: "info.habPelaHonraAtivo", r: "Pela Honra: ativo (+15% em dois atributos por 3 turnos)", t: "chk" }));
+                [["habPelaHonraAttr1", "habPelaHonraAttr2", "PRIMEIRO"], ["habPelaHonraAttr2", "habPelaHonraAttr1", "SEGUNDO"]].forEach(function (h) {
+                    out.push(F({ p: "info." + h[0], r: "PELA HONRA: " + h[2] + " ATRIBUTO", t: "sel", vis: function (c2) { return !!c2.info.habPelaHonraAtivo; },
+                        op: function (c2) { return ATTRS.map(function (a) { return [a[0], a[1], a[0] === c2.info[h[1]]]; }); } }));
+                });
+            }
+        }
         if (S.adm || S.admSenha) {
             Object.keys(D.habilidadesEstagios).forEach(function (h) {
                 if (!has(h)) return;
@@ -470,7 +486,7 @@
         }, "nsf-btn-pri");
         aoRedesenhar(function (c, R) {
             var i = c.info, mand = M.habilidadesObrigatorias(i, R.ln), fem = R.fem;
-            var chave = JSON.stringify([i.habilidadesExclusivas, mand, Math.min(6, Math.floor(R.totalBase / 5000)), fem, S.somenteLeitura, i.habEstagios || null]);
+            var chave = JSON.stringify([i.habilidadesExclusivas, mand, Math.min(6, Math.floor(R.totalBase / 5000)), fem, S.somenteLeitura, i.habEstagios || null, i.habCavaleiroEspec || null]);
             reconstruirSe(lista, chave, function (ul) {
                 if (!i.habilidadesExclusivas.length) ul.appendChild(el("li", { class: "nsf-vazio", text: "Nenhuma habilidade ainda." }));
                 i.habilidadesExclusivas.forEach(function (h) {
@@ -513,6 +529,7 @@
                 if (a.length) { caixaAtivos.appendChild(el("h4", { class: "nsf-sub-titulo", text: "OPÇÕES DAS HABILIDADES" })); caixaAtivos.appendChild(G(a, "nsf-grade-2")); }
                 caixaAtivos.hidden = !a.length;
                 S.campos.forEach(function (r) { if (document.body.contains(r.entrada)) U.sincronizarCampo(r); });
+                S.visiveis.forEach(function (v) { if (caixaAtivos.contains(v.el)) v.el.hidden = !v.f(c, R); });
             }
         });
         return U.secao("habilidades", "HABILIDADES ÚNICAS", [

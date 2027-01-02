@@ -356,6 +356,12 @@ body.pg-ficha.nsf-colunas .nsf-wrapper { max-width: 1900px; }
 .nsf-orig-tag.nsf-orig-ativo { color: var(--amarelo); }
 .nsf-orig-conta { margin: 4px 0 0; padding-top: 6px; border-top: 1px dashed var(--borda); font-size: 12.5px; overflow-wrap: anywhere; }
 .nsf-orig-item { gap: 4px; }
+.nsf-orig-falta { border: 1px solid rgba(255, 193, 7, .55); border-radius: 8px; background: rgba(255, 193, 7, .08); padding: 10px 12px; }
+.nsf-orig-falta .nsf-sub-titulo { color: var(--amarelo); margin: 0; }
+.nsf-orig-falta .nsf-sub-titulo::after { border-top-color: rgba(255, 193, 7, .35); }
+.nsf-orig-falta .nsf-orig-lista li { align-items: center; }
+.nsf-orig-falta .nsf-orig-lista li + li { border-top-color: rgba(255, 193, 7, .25); }
+.nsf-orig-falta .nsf-btn { flex: 0 0 auto; }
 
 .nsf-lore-topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
 .nsf-lore-topo h2 { flex: 1 1 200px; margin: 0; text-align: center; font-family: var(--f-titulo); font-size: 18px; color: var(--roxo); outline: none; overflow-wrap: anywhere; }

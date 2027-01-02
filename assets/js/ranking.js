@@ -114,7 +114,8 @@
             .filter(Boolean)
             .map((x) => String(x).replace(/\s*\d+\s*$/, '').trim())
             .filter(Boolean);
-        const akumaNome = info.akumaNome && info.akumaNome !== 'nenhuma' ? String(info.akumaNome) : '';
+        // fichas salvas antes da correção ainda trazem "Tigre-de-BengalaBengala"
+        const akumaNome = info.akumaNome && info.akumaNome !== 'nenhuma' ? String(info.akumaNome).replace('BengalaBengala', 'Bengala') : '';
         return {
             id: idDoc,
             tipo,

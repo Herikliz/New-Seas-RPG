@@ -300,7 +300,7 @@
         social: { cor: "verde", info: "Recompensa, berries, organização e patente, além dos estilos de luta do personagem." },
         habilidades: { cor: "azul", info: "Habilidades únicas do personagem e as opções de cada uma." },
         atributos: { info: "Pontos base de Destreza, Força, Resistência e Velocidade, com os valores finais já calculados." },
-        origem: { cor: "verde", info: "De onde vem cada buff que está somado no personagem, passivo ou ativo, com a explicação de cada um. É só para consulta: nada daqui aparece na Ficha Pronta." },
+        origem: { cor: "verde", info: "De onde vem cada buff que está somado no personagem, passivo ou ativo, com a explicação de cada um. Quando falta escolher o atributo de algum buff, um aviso aparece no topo. É só para consulta: nada daqui aparece na Ficha Pronta." },
         espirito: { cor: "roxo", info: "Pontos de Espírito e a distribuição do Haki do Armamento, da Observação e do Rei." },
         akuma: { cor: "vermelho", info: "Akuma no Mi do personagem e a distribuição dos pontos de Akuma." },
         estamina: { info: "Estamina atual e total, descanso e o cálculo do custo de estamina das ações." },
@@ -332,6 +332,12 @@
     function visivelSe(elemento, f) { S.visiveis.push({ el: elemento, f: f }); return elemento; }
     function botao(texto, ao, classe, titulo) {
         return el("button", { type: "button", class: "nsf-btn" + (classe ? " " + classe : ""), onclick: ao, title: titulo, text: texto });
+    }
+    function irParaCampo(p) {
+        var reg = S.campos.filter(function (r) { return r.def.p === p && document.body.contains(r.entrada); })[0]; if (!reg) return;
+        for (var e = reg.caixa.parentElement; e; e = e.parentElement) if (e.tagName === "DETAILS") e.open = true;
+        reg.caixa.scrollIntoView({ block: "center" }); // direto: a rolagem animada se perde quando uma seção abre acima
+        reg.entrada.focus({ preventScroll: true });
     }
     function aviso(id, classe) { return el("p", { id: id, class: "nsf-aviso-linha" + (classe ? " " + classe : ""), role: "status" }); }
     function saida(rotulo, id) {
@@ -463,6 +469,6 @@
         toast: toast, copiar: copiar, atualizar: atualizar, redesenhar: redesenhar, char: char, opcoes: opcoes,
         novoPersonagem: novoPersonagem, novoDocumento: novoDocumento, completar: completar, completarDocumento: completarDocumento,
         marcarSujo: marcarSujo, mostrarEstadoSalvar: mostrarEstadoSalvar, fmt: fmt, novoId: novoId, obter: obter, definir: definir,
-        opcoesSelect: opcoesSelect, sincronizarCampo: sincronizarCampo, mascaraNumero: mascaraNumero,
+        opcoesSelect: opcoesSelect, sincronizarCampo: sincronizarCampo, mascaraNumero: mascaraNumero, irParaCampo: irParaCampo,
     };
 })();

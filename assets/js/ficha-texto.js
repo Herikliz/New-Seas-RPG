@@ -167,6 +167,10 @@
             case "Pensamento Acelerado": return tb >= 15000 ? "+25% Reflexos." : tb >= 5000 ? "+20% Reflexos." : "";
             case "Potencial Extraordinário": return "+10% no atributo escolhido, limite passivo +5%, +5% ativo uma vez por combate.";
             case "QI Avançado": return "-50% gasto de Estamina. +5% Reflexos se durar >3 turnos.";
+            case "Treinamento de Cavaleiro":
+                var espec = M.especCavaleiro(info || {}, tb);
+                return !espec ? "" : (tb >= 25000 ? "+20%" : "+15%") + " no atributo escolhido. " +
+                    (espec === "ofensiva" ? "Ofensiva: -20% gasto de Estamina com armas brancas." : "Defensiva: +15% de dano absorvido em bloqueios.");
         }
         return "";
     }

@@ -23,7 +23,7 @@
         { id: "classe8", req: 80000, prev: "classe7" },
     ];
     var CONFLITO_CLASSE = { Combatente: "Atirador", Atirador: "Combatente" };
-    var ATTR4 = ["d", "f", "r", "v"];
+    var ATTR4 = ["d", "f", "r", "v"], DF = ["d", "f"], RV = ["r", "v"];
     var AMI5 = ["amiAlc", "amiDur", "amiPot", "amiVel", "amiDesp"];
     var CHAVES = ["d", "f", "r", "v", "esp", "ha", "ho", "hr", "ami", "refl", "vcorp",
         "amiAlc", "amiDur", "amiPot", "amiVel", "amiDesp", "vAgua", "reflAgua", "vcorpAgua", "dano", "ignRes"];
@@ -31,7 +31,7 @@
     var RACAS_AGUA = ["Sereiano", "Tritão"];
     var BONUS_AGUA = 0.2;
     var BONUS_CHARLOTTE = 0.05; // somado ao buff escolhido de cada raça da mistura Charlotte
-    var NOME_BUFF = { d: "Destreza", f: "Força", r: "Resistência", v: "Velocidade", esp: "Espírito", vAgua: "Velocidade dentro d'água" };
+    var NOME_BUFF = { d: "Destreza", f: "Força", r: "Resistência", v: "Velocidade", esp: "Espírito", ami: "Akuma no Mi", vAgua: "Velocidade dentro d'água" };
 
     function n(x) { x = Number(x); return isFinite(x) ? x : 0; }
     function arredondar(x) {
@@ -69,9 +69,6 @@
         if (classeDominada(info)) CLASSES_EXTRAS.forEach(function (s, idx) { if (info[s.id]) add(info[s.id], idx + 1); });
         return lv;
     }
-    function fasePadrinho(info) {
-        return info && info.apadrinhado === true && ATTR4.indexOf(info.padrinhoAttr) >= 0 ? info.padrinhoAttr : "";
-    }
     function faseCiborgue(info) {
         var f = parseInt(info && info.ciborgue, 10);
         return CIBORGUE[f] ? f : 0;
@@ -81,7 +78,21 @@
         if (!a) return false;
         return ["Zoan", "Zoan Ancestral", "Zoan Mítica"].some(function (t) { return (D.akumas[t] || []).indexOf(a) >= 0; });
     }
+    // com "Destreza/Força" na página da fruta, o jogador decide em qual dos dois o bônus entra; as Zoans sem essa escolha ficam em zoanSemEscolha
+    function zoanTemEscolha(info) { return ehZoan(info) && D.zoanSemEscolha.indexOf(info.akumaNome) < 0; }
     function temAkuma(info) { return !!(info.akumaNome && info.akumaNome !== "nenhuma" && String(info.akumaNome).trim() !== ""); }
+
+    // especialização do Treinamento de Cavaleiro: só existe a partir de 15.000 pontos base
+    function especCavaleiro(info, tb) {
+        if (n(tb) < 15000 || (info.habilidadesExclusivas || []).indexOf("Treinamento de Cavaleiro") < 0) return "";
+        return ["ofensiva", "defensiva"].indexOf(info.habCavaleiroEspec) >= 0 ? info.habCavaleiroEspec : "";
+    }
+
+    // Pela Honra: +15% ativo em dois atributos diferentes, a partir de 25.000 pontos base, só enquanto estiver ligado
+    function atributosPelaHonra(info) {
+        if (!info.habPelaHonraAtivo) return [];
+        return [info.habPelaHonraAttr1, info.habPelaHonraAttr2].filter(function (k, x, l) { return ATTR4.indexOf(k) >= 0 && l.indexOf(k) === x; });
+    }
 
     function linhagemEfetiva(info, ehNPC) {
         var ln = info.linhagem;
@@ -169,7 +180,7 @@
         var ln = linhagemEfetiva(i, ehNPC);
         var fem = ehFeminino(i);
         var bon = zeros(), flat = zeros(), ib = zeros(), ifl = zeros();
-        var fontes = [], foto = null;
+        var fontes = [], pendentes = [], foto = null;
         function fotografar() {
             foto = { bon: {}, flat: {}, ib: {}, ifl: {} };
             CHAVES.forEach(function (k) { foto.bon[k] = bon[k]; foto.flat[k] = flat[k]; foto.ib[k] = ib[k]; foto.ifl[k] = ifl[k]; });
@@ -184,9 +195,20 @@
                 if (ifl[k] !== foto.ifl[k]) itens.push({ k: k, ativo: true, pct: false, v: ifl[k] - foto.ifl[k] });
             });
             if (itens.length) fontes.push({ grupo: grupo, origem: origem, motivo: motivo || "", itens: itens });
+            pendentes.forEach(function (p) { if (!p.origem) { p.grupo = grupo; p.origem = origem; } });
             fotografar();
         }
         fotografar();
+        // escolhas que o jogador ainda não fez; "usa" é o atributo em que o buff entra enquanto isso, se houver
+        function conferirEscolha(campo, opcoes, usa) {
+            if (opcoes.every(function (o) { return o.k !== i[campo]; })) pendentes.push({ campo: campo, opcoes: opcoes, usa: usa || "" });
+        }
+        function escolher(campo, atributos, v, padrao) {
+            if (!v) return;
+            var k = atributos.indexOf(i[campo]) >= 0 ? i[campo] : padrao;
+            if (k) bon[k] += v;
+            conferirEscolha(campo, atributos.map(function (a) { return { k: a, v: v }; }), k);
+        }
 
         if (i.alcunhasList && i.alcunhaAtiva) {
             var at = i.alcunhasList.filter(function (a) { return a.nome === i.alcunhaAtiva; })[0];
@@ -231,10 +253,9 @@
         fotografar();
 
         var lvComb = niveisDeClasse(i).Combatente || 0;
-        if (lvComb > 0 && bon[i.selClasseDF] !== undefined) bon[i.selClasseDF] += lvComb * 0.05;
+        escolher("selClasseDF", DF, lvComb * 0.05);
         marcar("Classe", "Combatente " + lvComb, "+5% por nível de Combatente, no atributo que você escolheu.");
-        var pad = fasePadrinho(i);
-        if (pad) bon[pad] += PADRINHO_BONUS;
+        if (i.apadrinhado === true) escolher("padrinhoAttr", ATTR4, PADRINHO_BONUS);
         marcar("Padrinho", "Apadrinhamento", "+10% no atributo que você escolheu.");
         var cib = faseCiborgue(i);
         if (cib) ATTR4.forEach(function (t) { bon[t] += CIBORGUE[cib].bonus; });
@@ -247,39 +268,41 @@
                 else if (flat[b.stat] !== undefined) flat[b.stat] += v;
             });
         }
-        function add(k, v) { if (bon[k] !== undefined) bon[k] += v; }
-        function aplicarRaca(r, sDF, sRV, custom) {
+        function aplicarRaca(r, custom) {
             if (D.racas[r]) { ATTR4.forEach(function (t) { bon[t] += D.racas[r][t] || 0; }); bon.esp += D.racas[r].esp || 0; }
             else if (ehNPC && r === "Outra") buffsCustom(custom);
             var e = RACA_ESCOLHA[r];
-            if (e) { if (e.df) add(sDF, e.df); if (e.rv) add(sRV, e.rv); }
+            if (e) { escolher("selDF", DF, e.df); escolher("selRV", RV, e.rv); }
         }
-        function aplicarRacaCharlotte(r, escolha, custom) {
+        function aplicarRacaCharlotte(r, campo, custom) {
             if (D.racas[r]) { ATTR4.forEach(function (t) { var v = D.racas[r][t] || 0; if (v < 0) bon[t] += v; }); }
             else if (ehNPC && r === "Outra") buffsCustom(custom);
-            buffsEscolhiveis(r).forEach(function (o) { if (o.k === escolha && o.k !== "vAgua") bon[o.k] += o.v; });
+            var opcoes = buffsEscolhiveis(r);
+            opcoes.forEach(function (o) { if (o.k === i[campo] && o.k !== "vAgua") bon[o.k] += o.v; });
+            if (opcoes.length) conferirEscolha(campo, opcoes);
         }
         var segundaValida = ln === "Charlotte" && rc2 && ["Bucaneiro", "Oni", "Lunariano", "Wotan", "Meio-Gigante"].indexOf(rc2) < 0 && (rc2 !== rc || rc2 === "Outra");
         if (ln === "Charlotte") {
-            aplicarRacaCharlotte(rc, i.selCharR1, i.customRaceBuffs);
+            aplicarRacaCharlotte(rc, "selCharR1", i.customRaceBuffs);
             marcar("Raça", nomeDaRaca(rc, i.racaNomeCustom), "Primeira raça da mistura Charlotte: o buff escolhido, já com os +5% da linhagem, e os debuffs da raça.");
-            if (segundaValida) aplicarRacaCharlotte(rc2, i.selCharR2, i.customRaceBuffs2);
+            if (segundaValida) aplicarRacaCharlotte(rc2, "selCharR2", i.customRaceBuffs2);
+            else pendentes.push({ grupo: "Linhagem", origem: ln, campo: "raca2", opcoes: [], usa: "", motivo: "falta a segunda raça da mistura. O buff dela só entra depois que você escolher." });
             marcar("Raça", nomeDaRaca(rc2, i.racaNomeCustom2), "Segunda raça da mistura Charlotte: o buff escolhido, já com os +5% da linhagem, e os debuffs da raça.");
         } else {
-            aplicarRaca(rc, i.selDF, i.selRV, i.customRaceBuffs);
+            aplicarRaca(rc, i.customRaceBuffs);
             marcar("Raça", nomeDaRaca(rc, i.racaNomeCustom), "Buffs e debuffs fixos da raça" + (RACA_ESCOLHA[rc] ? ", já com os atributos que você escolheu." : "."));
         }
 
         if (ln && D.linhagens[ln]) {
             var L = D.linhagens[ln];
             ["d", "f", "r", "v", "esp", "ha", "ho", "hr", "ami"].forEach(function (k) { bon[k] += L[k] || 0; });
-            if (ln === "Barnum") { add(i.selLinDF, 0.05); add(i.selLinRV, 0.1); }
-            else if (ln === "D.") { add(i.selLin4, 0.15); add(i.selLinEspAmi, 0.1); }
-            else if (ln === "Gan") add(i.selLinDF, 0.1);
-            else if (ln === "Shinryoku") add(i.selLinDF, 0.1);
-            else if (ln === "Kong") add(i.selLin4, 0.1);
-            else if (ln === "Silvers") add(i.selLin4, 0.1);
-            else if (ln === "Nico") { add(i.selLinDF, 0.1); add(i.selLinRV, 0.15); }
+            if (ln === "Barnum") { escolher("selLinDF", DF, 0.05); escolher("selLinRV", RV, 0.1); }
+            else if (ln === "D.") { escolher("selLin4", ATTR4, 0.15); escolher("selLinEspAmi", ["esp", "ami"], 0.1); }
+            else if (ln === "Gan") escolher("selLinDF", DF, 0.1);
+            else if (ln === "Shinryoku") escolher("selLinDF", DF, 0.1);
+            else if (ln === "Kong") escolher("selLin4", ATTR4, 0.1);
+            else if (ln === "Silvers") escolher("selLin4", ATTR4, 0.1);
+            else if (ln === "Nico") { escolher("selLinDF", DF, 0.1); escolher("selLinRV", RV, 0.15); }
             marcar("Linhagem", ln, "Buffs da linhagem, já com os atributos que você escolheu quando há escolha.");
         }
 
@@ -301,6 +324,7 @@
             else if (h === "Golpe de Ponta") motivo = i.habGolpeDePontaAtivo ? "Usando o Hasshoken" : "";
             else if (h === "Estilo de Luta Aprimorado") motivo = totalBase >= 5000 && i.habEstiloAprimoradoAtivo ? "Usando o Bōjutsu" : "";
             else if (h === "Caminho do Atirador" && i.habCaminhoAtiradorAtivo) motivo += ", já com o bônus de atirar";
+            else if (h === "Treinamento de Cavaleiro" && f3 === 3 && atributosPelaHonra(i).length) motivo += ", com Pela Honra ligado";
             else if (h === "Favoritismo Armista") motivo += ", com a arma marcada na ficha";
             marcar("Habilidade", nomeHabilidade(h, fem), motivo + ".");
             var u = fontes[fontes.length - 1];
@@ -328,8 +352,8 @@
         }
         marcarHab("Contração Muscular");
         if (tem("Corpo da Caça")) {
-            add(i.habCorpoCacaDF === "d" ? "d" : "f", totalBase >= 25000 ? 0.2 : 0.1);
-            if (totalBase >= 25000) add(i.habCorpoCacaRV === "v" ? "v" : "r", 0.1);
+            escolher("habCorpoCacaDF", DF, totalBase >= 25000 ? 0.2 : 0.1, "f");
+            if (totalBase >= 25000) escolher("habCorpoCacaRV", RV, 0.1, "r");
         }
         marcarHab("Corpo da Caça");
         // o bônus em todos os atributos é só dos aliados; do usuário, fica a Resistência do nível intermediário
@@ -341,6 +365,7 @@
         marcarHab("Golpe de Ponta");
         if (tem("Favoritismo Armista")) {
             var fav = i.habFavArmistaAtivo, ac = i.habFavArmistaAttr === "f" ? "f" : "d";
+            if (f3 === 1 || f3 === 2) conferirEscolha("habFavArmistaAttr", [{ k: "d", v: 0.1 }, { k: "f", v: 0.1 }], ac);
             if (f3 === 3) {
                 if (fav === "generica") ATTR4.forEach(function (t) { bon[t] -= 0.9; });
                 else if (fav === "favorita") { bon.r += 0.15; bon.v += 0.15; }
@@ -358,10 +383,10 @@
         marcarHab("Filho do Mar");
         if (tem("Flexibilidade")) bon.v += totalBase >= 15000 ? 0.2 : totalBase >= 5000 ? 0.1 : 0;
         marcarHab("Flexibilidade");
-        if (tem("Fúria Ardente")) add(i.habFuriaArdenteAttr || "f", pick(f3, [0.05, 0.1, 0.15]));
+        if (tem("Fúria Ardente")) escolher("habFuriaArdenteAttr", DF, pick(f3, [0.05, 0.1, 0.15]), "f");
         marcarHab("Fúria Ardente");
         if (tem("Herança Celestial") && estagioHab(i, "Herança Celestial", totalBase) >= 1) {
-            add(i.habHerancaCelestialAttr === "d" ? "d" : "f", 0.1);
+            escolher("habHerancaCelestialAttr", DF, 0.1, "f");
             bon.r += 0.15; bon.vcorp += 0.15;
         }
         marcarHab("Herança Celestial");
@@ -370,7 +395,11 @@
             bon.f += [0.05, 0.1, 0.15][fg]; bon.r += [0.05, 0.1, 0.2][fg]; hpPct = [0, 5, 10][fg];
         }
         marcarHab("Herança dos Gigantes");
-        if (tem("Treinamento de Cavaleiro")) add(i.habCavaleiroAttr || "f", pick(f3, [0.1, 0.15, 0.2]));
+        if (tem("Treinamento de Cavaleiro")) {
+            escolher("habCavaleiroAttr", ATTR4, pick(f3, [0.1, 0.15, 0.2]), "f");
+            if (f3 >= 2 && !especCavaleiro(i, totalBase)) pendentes.push({ campo: "habCavaleiroEspec", opcoes: [], usa: "", motivo: "falta a especialização, Ofensiva (-20% de Estamina em ataques com armas brancas) ou Defensiva (+15% de dano absorvido em bloqueios com escudos ou armas)." });
+            if (f3 === 3) atributosPelaHonra(i).forEach(function (k) { ib[k] += 0.15; });
+        }
         marcarHab("Treinamento de Cavaleiro");
         if (tem("O Escolhido")) { var oe = pick(f3, [0.05, 0.1, 0.15]); bon.ha += oe; bon.ho += oe; bon.hr += oe; }
         marcarHab("O Escolhido");
@@ -383,7 +412,7 @@
         var limitePotencial = null;
         if (tem("Potencial Extraordinário")) {
             var atributoPotencial = ATTR4.indexOf(i.habPotencialAttr) >= 0 ? i.habPotencialAttr : "f";
-            bon[atributoPotencial] += 0.1;
+            escolher("habPotencialAttr", ATTR4, 0.1, atributoPotencial);
             limitePotencial = atributoPotencial;
             if (i.habPotencialAtivo) ib[atributoPotencial] += 0.05;
             marcarHab("Potencial Extraordinário");
@@ -473,6 +502,8 @@
             });
             if (itensZoan.length) fontes.push({ grupo: "Akuma no Mi", origem: i.akumaNome, motivo: "Forma " + forma + ". Multiplica o valor passivo, antes de itens e aliados.", itens: itensZoan });
         }
+        if (zoanTemEscolha(i) && !(n(i.zoanBuffD) > 0) && !(n(i.zoanBuffF) > 0))
+            pendentes.push({ grupo: "Akuma no Mi", origem: i.akumaNome, campo: "zoanBuffF", opcoes: [], usa: "", motivo: "a fruta deixa você escolher entre Destreza e Força. Preencha o bônus dela no atributo escolhido. Ainda não está somando." });
 
         var ranking = {
             v: RANKING_VERSAO, base: totalBase, total: totalPassivo,
@@ -493,7 +524,7 @@
             AMI: AMI, sub: sub, despertar: despertar, ak: ak, potResTotal: potResTotal, velAkuma: velAkuma, velAdicional: velAdicional,
             estTotal: estTotal, hpTotal: hpTotal, hpMult: mult, ranking: ranking,
             lim: { base: LIM.maximoRpg, esp: maxEsp, ami: temAkuma(i) ? (nBaseAmi || 4) * LIM.akumaPorAtributo : 0 },
-            lvComb: lvComb, zoan: zoan, sujiSuji: sujiSuji, fontes: fontes, hpPct: hpPct, habsAtivas: habs,
+            lvComb: lvComb, zoan: zoan, sujiSuji: sujiSuji, fontes: fontes, pendentes: pendentes, hpPct: hpPct, habsAtivas: habs,
         };
         return R;
     }
@@ -676,6 +707,8 @@
         char.substats = char.substats || {};
         var sa = !!op.superAdmin, ehNPC = !!char.isNPC;
         i.hasAmiDur = true;
+        // a lista de frutas trazia este nome com "Bengala" repetido
+        ["akumaNome", "akumaId"].forEach(function (k) { if (i[k] === "Neko Neko no Mi, Modelo: Tigre-de-BengalaBengala") i[k] = "Neko Neko no Mi, Modelo: Tigre-de-Bengala"; });
         // buffs extras avulsos dos Charlotte não existem mais: os +5% vão direto nos buffs das raças
         delete i.selCharExtra1; delete i.selCharExtra2;
         // fichas antigas guardavam a quantidade de aliados: fica só o nível mais alto entre eles
@@ -918,6 +951,7 @@
         if (hs.indexOf("Espírito Contagiante") >= 0 && tb >= 5000) { red += 10; fontes.push("Espírito Contagiante"); }
         if (aliadoContagiante(i) && tb >= 5000) { red += 10; fontes.push("Aliado com Espírito"); }
         if (hs.indexOf("QI Avançado") >= 0) { red += 50; fontes.push("QI Avançado"); }
+        if (i.habCavaleiroOfensivaAtivo && especCavaleiro(i, tb) === "ofensiva") { red += 20; fontes.push("Treinamento de Cavaleiro"); }
         fontesBuffs(char, R, "redEstamina").forEach(function (f) {
             if (f.val > 0 || !f.raca) { red += f.val; fontes.push(f.raca ? "Raça Personalizada" : f.origem); }
         });
@@ -981,6 +1015,7 @@
             fontesBuffs(char, R, "ignDanoGeral").forEach(function (b) { redGeral += b.val; });
             fontesBuffs(char, R, "ignDanoAmi").forEach(function (b) { redAmi += b.val; });
             if (hs.indexOf("Espírito Contagiante") >= 0 && tb >= 25000) redGeral += 10;
+            if (i.habCavaleiroDefensivaAtivo && especCavaleiro(i, tb) === "defensiva") redGeral += 15;
         }
         if (hs.indexOf("Favoritismo Armista") >= 0) {
             var fav = i.habFavArmistaAtivo;
@@ -1037,12 +1072,12 @@
 
     NS.motor = {
         RANKING_VERSAO: RANKING_VERSAO, CIBORGUE: CIBORGUE, CLASSES_EXTRAS: CLASSES_EXTRAS, CONFLITO_CLASSE: CONFLITO_CLASSE,
-        ORDEM: ORDEM, ATTR4: ATTR4, AMI5: AMI5,
+        ORDEM: ORDEM, ATTR4: ATTR4, AMI5: AMI5, NOME_BUFF: NOME_BUFF,
         calcular: calcular, normalizar: normalizar, aliadoContagiante: aliadoContagiante, infoPatente: infoPatente, exigencia: exigencia, salarioDe: salarioDe,
-        habilidadesObrigatorias: habilidadesObrigatorias, estagioHab: estagioHab, nomeHabilidade: nomeHabilidade, linhagemEfetiva: linhagemEfetiva,
+        habilidadesObrigatorias: habilidadesObrigatorias, estagioHab: estagioHab, nomeHabilidade: nomeHabilidade, especCavaleiro: especCavaleiro, linhagemEfetiva: linhagemEfetiva,
         buffsEscolhiveis: buffsEscolhiveis, opcoesBuffRaca: opcoesBuffRaca,
         condicoesHaki: condicoesHaki, calcularEstamina: calcularEstamina, fontesBuffs: fontesBuffs, calcularDano: calcularDano,
         ehFeminino: ehFeminino, ehZoan: ehZoan, temAkuma: temAkuma, classeDominada: classeDominada, niveisDeClasse: niveisDeClasse,
-        faseCiborgue: faseCiborgue, fasePadrinho: fasePadrinho, fmt: fmt, n: n, clone: clone, zeros: zeros, arredondar: arredondar,
+        faseCiborgue: faseCiborgue, fmt: fmt, n: n, clone: clone, zeros: zeros, arredondar: arredondar,
     };
 })();

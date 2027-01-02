@@ -71,6 +71,9 @@
         if (M.aliadoContagiante(i) && tb >= 5000) por("Espírito Contagiante de aliados", "-10% de gasto de Estamina.");
         if (tem("Golpe de Ponta") && i.habGolpeDePontaAtivo) por("Golpe de Ponta", "+15% de Dano Final.");
         if (tem("QI Avançado")) por("QI Avançado", "-50% de gasto de Estamina.");
+        var cavaleiro = M.especCavaleiro(i, tb);
+        if (cavaleiro === "ofensiva" && i.habCavaleiroOfensivaAtivo) por("Treinamento de Cavaleiro", "-20% de gasto de Estamina.");
+        if (cavaleiro === "defensiva" && i.habCavaleiroDefensivaAtivo) por("Treinamento de Cavaleiro", "+15% de dano absorvido no bloqueio.");
         if (tem("Espírito Contagiante") && tb >= 25000) por("Espírito Contagiante", "+10% de Redução de Dano.");
         if (tem("Constituição Demoníaca")) {
             var rd = [0, 5, 10, 15][M.estagioHab(i, "Constituição Demoníaca", tb) - 1];
@@ -91,8 +94,29 @@
         return out;
     }
 
+    function textoEscolha(p) {
+        if (p.motivo) return p.motivo;
+        var op = p.opcoes.map(function (o) { return { nome: M.NOME_BUFF[o.k], v: valor({ v: M.arredondar(o.v * 100), pct: true }) }; });
+        var iguais = op.every(function (o) { return o.v === op[0].v; });
+        var nomes = op.map(function (o) { return iguais ? o.nome : o.nome + " (" + o.v + ")"; });
+        return (iguais ? op[0].v + " em " : "") + nomes.slice(0, -1).join(", ") + " ou " + nomes[nomes.length - 1] +
+            (p.usa ? ". Enquanto você não escolhe, a ficha usa " + M.NOME_BUFF[p.usa] + "." : ". Ainda não está somando.");
+    }
+    function faltaEscolher(R) {
+        return el("div", { class: "nsf-orig-falta" }, [
+            el("h4", { class: "nsf-sub-titulo", text: "FALTA ESCOLHER" }),
+            el("p", { class: "nsf-aviso-linha", text: "Você ainda não fez estas escolhas de buff." }),
+            el("ul", { class: "nsf-orig-lista" }, R.pendentes.map(function (p) {
+                var bt = S.somenteLeitura ? null : U.botao("Escolher", function () { U.irParaCampo("info." + p.campo); }, "nsf-btn-mini nsf-btn-amarelo");
+                if (bt) bt.setAttribute("aria-label", "Escolher o buff de " + p.origem);
+                return el("li", null, [el("span", { class: "nsf-orig-nome" }, [el("b", { text: p.origem }), el("small", { text: p.grupo + ": " + textoEscolha(p) })]), bt]);
+            })),
+        ]);
+    }
+
     function montar(cx, c, R) {
         var fem = R.fem, caixas = porAtributo(R);
+        if (R.pendentes.length) cx.appendChild(faltaEscolher(R));
         if (caixas.length) {
             cx.appendChild(el("h4", { class: "nsf-sub-titulo", text: "SOMA POR ATRIBUTO" }));
             cx.appendChild(el("div", { class: "nsf-orig-grade" }, caixas));
@@ -136,7 +160,7 @@
         var cx = el("div", { class: "nsf-orig" });
         (S.aoRedesenhar = S.aoRedesenhar || []).push(function (c, R) {
             var i = c.info;
-            var chave = JSON.stringify([R.fontes, R.base, R.velAdicional, R.habsAtivas, i.habilidadesExclusivas, outrosEfeitos(c, R)]);
+            var chave = JSON.stringify([R.fontes, R.pendentes, S.somenteLeitura, R.base, R.velAdicional, R.habsAtivas, i.habilidadesExclusivas, outrosEfeitos(c, R)]);
             U.reconstruirSe(cx, chave, function () { montar(cx, c, R); });
         });
         return U.secao("origem", "ORIGEM DOS BUFFS", [

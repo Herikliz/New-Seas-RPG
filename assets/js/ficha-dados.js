@@ -1121,6 +1121,9 @@ NS.dados={
  },
  "akumas": {
   "Paramecia": [
+   "Ami Ami no Mi",
+   "Aro Aro no Mi",
+   "Ato Ato no Mi",
    "Awa Awa no Mi",
    "Baku Baku no Mi",
    "Bane Bane no Mi",
@@ -1204,7 +1207,6 @@ NS.dados={
    "Netsu Netsu no Mi",
    "Nikyu Nikyu no Mi",
    "Noko Noko no Mi",
-   "Noku Noku no Mi",
    "Nomi Nomi no Mi",
    "Nori Nori no Mi",
    "Noro Noro no Mi",
@@ -1219,7 +1221,9 @@ NS.dados={
    "Peto Peto no Mi",
    "Poke Poke no Mi",
    "Rashin Rashin no Mi",
+   "Rēzā Rēzā no Mi",
    "Riki Riki no Mi",
+   "Rokku Rokku no Mi",
    "Sabi Sabi no Mi",
    "Shari Shari no Mi",
    "Shibo Shibo no Mi",
@@ -1283,11 +1287,12 @@ NS.dados={
    "Kame Kame no Mi",
    "Mogu Mogu no Mi",
    "Mushi Mushi no Mi, Modelo: Besouro-Rinoceronte",
+   "Mushi Mushi no Mi, Modelo: Mosca-Varejeira-Verde",
    "Mushi Mushi no Mi, Modelo: Vespa-Mandarina",
    "Neko Neko no Mi, Modelo: Leão",
    "Neko Neko no Mi, Modelo: Leopardo",
    "Neko Neko no Mi, Modelo: Onça-Pintada",
-   "Neko Neko no Mi, Modelo: Tigre-de-BengalaBengala",
+   "Neko Neko no Mi, Modelo: Tigre-de-Bengala",
    "Rako Rako no Mi",
    "Sara Sara no Mi, Modelo: Axolote",
    "Tama Tama no Mi",
@@ -1513,6 +1518,14 @@ NS.dados={
    { "nome": "Estágio III — Legado dos Gigantes", "pontos": 20000 }
   ]
  },
+ "zoanSemEscolha": [
+  "Batto Batto no Mi",
+  "Uma Uma no Mi",
+  "Tori Tori no Mi, Modelo: Albatroz",
+  "Hito Hito no Mi, Modelo: Daibutsu",
+  "Hito Hito no Mi, Modelo: Estátua",
+  "Hito Hito no Mi, Modelo: O Anfitrião"
+ ],
  "limites": {
   "maximoRpg": 100000,
   "espirito": {
